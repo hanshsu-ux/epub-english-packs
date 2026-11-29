@@ -2306,10 +2306,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "d3a57a1381",
-   "size": 2006998,
+   "ver": "d4c45ea9d1",
+   "size": 2013841,
    "file": "packs/celtic-fairy-tales.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "chessmen-of-mars",
@@ -2808,10 +2808,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "c781137b70",
-   "size": 1835223,
+   "ver": "f06351a377",
+   "size": 1842583,
    "file": "packs/diary-of-a-nobody.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "doctor-dolittle-s-post-office",
@@ -4178,10 +4178,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "e01e3030d0",
-   "size": 4705190,
+   "ver": "d7ccdcd149",
+   "size": 4714322,
    "file": "packs/harvester.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "heart",
@@ -4831,10 +4831,10 @@
    "genre": "童話",
    "country": "日本",
    "v": 1,
-   "ver": "7d3827d63c",
-   "size": 2662503,
+   "ver": "865aad60cf",
+   "size": 2671735,
    "file": "packs/japanese-fairy-tales.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "japanese-twins",
@@ -5009,10 +5009,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "ef8b4456a8",
-   "size": 2218706,
+   "ver": "4cda8f2992",
+   "size": 2226373,
    "file": "packs/just-david.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "just-patty",
@@ -5995,10 +5995,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "ecdb52e33a",
-   "size": 1937851,
+   "ver": "9601d61445",
+   "size": 1942694,
    "file": "packs/magic-city.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "magic-of-oz",
@@ -7286,10 +7286,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "eb8a07efd6",
-   "size": 2333641,
+   "ver": "b1d2f27621",
+   "size": 2346665,
    "file": "packs/o-pioneers.json",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "oh-money-money",
