@@ -380,14 +380,14 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 4,
+   "refined": 18,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 16,
    "v": 1,
-   "ver": "6bab962150",
-   "size": 838585,
+   "ver": "23e38f41ca",
+   "size": 859767,
    "file": "packs/adventures-of-old-man-coyote.json",
    "updated": "2026-11-30"
   },
