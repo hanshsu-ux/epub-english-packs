@@ -198,14 +198,14 @@
     "C1": 97.6,
     "C2": 97.7
    },
-   "refined": 7,
+   "refined": 11,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 10,
    "v": 1,
-   "ver": "c121a49a5f",
-   "size": 931479,
+   "ver": "9e7698a480",
+   "size": 939387,
    "file": "packs/adventures-of-grandfather-frog.json",
    "updated": "2026-11-30"
   },
