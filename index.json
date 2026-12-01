@@ -586,14 +586,14 @@
     "C1": 97.7,
     "C2": 97.7
    },
-   "refined": 10,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 4,
    "v": 1,
-   "ver": "c58e3bfc5a",
-   "size": 913487,
+   "ver": "0ada7ce56a",
+   "size": 930971,
    "file": "packs/adventures-of-sammy-jay.json",
    "updated": "2026-12-01"
   },
@@ -822,10 +822,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "ac210bb71a",
-   "size": 14398153,
+   "ver": "958947bd15",
+   "size": 14439743,
    "file": "packs/anna-karenina.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "anne-of-avonlea",
@@ -4851,16 +4851,16 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 0,
+   "refined": 2,
    "genre": "生活",
    "country": "美國",
    "series": "世界雙胞胎",
    "series_no": 2,
    "v": 1,
-   "ver": "313855a2b0",
-   "size": 639088,
+   "ver": "4cba6d3e84",
+   "size": 641849,
    "file": "packs/japanese-twins.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-01"
   },
   {
    "id": "jerry-of-the-islands",
@@ -11555,10 +11555,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "6a61581652",
-   "size": 1694354,
+   "ver": "656ca22f17",
+   "size": 1698783,
    "file": "packs/where-angels-fear-to-tread.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "white-company",
@@ -11885,10 +11885,10 @@
    "genre": "奇幻",
    "country": "瑞典",
    "v": 1,
-   "ver": "9cd5ee8956",
-   "size": 5859456,
+   "ver": "dc2cb0e7df",
+   "size": 5878253,
    "file": "packs/wonderful-adventures-of-nils.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "wonderful-garden",
