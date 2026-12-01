@@ -458,16 +458,16 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 0,
+   "refined": 8,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "6975bd0d1a",
-   "size": 872864,
+   "ver": "3890dcc5af",
+   "size": 886668,
    "file": "packs/adventures-of-peter-cottontail.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "adventures-of-pinocchio",
@@ -6930,14 +6930,14 @@
     "C1": 97.8,
     "C2": 97.9
    },
-   "refined": 10,
+   "refined": 13,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 8,
    "v": 1,
-   "ver": "266e6d55d7",
-   "size": 1181845,
+   "ver": "ca300a3a9a",
+   "size": 1190894,
    "file": "packs/mother-west-wind-where-stories.json",
    "updated": "2026-12-01"
   },
