@@ -534,16 +534,16 @@
     "C1": 97.6,
     "C2": 97.6
    },
-   "refined": 0,
+   "refined": 2,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 7,
    "v": 1,
-   "ver": "e757c355cc",
-   "size": 854833,
+   "ver": "d1913f2545",
+   "size": 857973,
    "file": "packs/adventures-of-prickly-porky.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "adventures-of-reddy-fox",
@@ -7406,14 +7406,14 @@
     "C1": 96.9,
     "C2": 96.9
    },
-   "refined": 3,
+   "refined": 15,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 1,
    "v": 1,
-   "ver": "189f0d975a",
-   "size": 763317,
+   "ver": "fefb61fb7b",
+   "size": 782812,
    "file": "packs/old-mother-west-wind.json",
    "updated": "2026-12-01"
   },
