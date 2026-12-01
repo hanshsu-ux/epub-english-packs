@@ -534,14 +534,14 @@
     "C1": 97.6,
     "C2": 97.6
    },
-   "refined": 2,
+   "refined": 14,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 7,
    "v": 1,
-   "ver": "d1913f2545",
-   "size": 857973,
+   "ver": "fbf5b42ae7",
+   "size": 881038,
    "file": "packs/adventures-of-prickly-porky.json",
    "updated": "2026-12-01"
   },
