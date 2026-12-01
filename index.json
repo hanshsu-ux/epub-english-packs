@@ -2556,10 +2556,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "bc8f4e7fb5",
-   "size": 7022546,
+   "ver": "a582af4760",
+   "size": 7040279,
    "file": "packs/crime-and-punishment.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "crimson-fairy-book",
@@ -4783,10 +4783,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "8f1e1c9e2e",
-   "size": 3608559,
+   "ver": "17fba36e39",
+   "size": 3617657,
    "file": "packs/jack-and-jill.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "jane-eyre",
@@ -6732,10 +6732,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "8096950c82",
-   "size": 3085723,
+   "ver": "e6b0da657f",
+   "size": 3094457,
    "file": "packs/moonfleet.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "moonstone",
@@ -6826,16 +6826,16 @@
     "C1": 97.7,
     "C2": 97.7
    },
-   "refined": 4,
+   "refined": 14,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 6,
    "v": 1,
-   "ver": "2c3d226e4f",
-   "size": 1106830,
+   "ver": "e3524e8d97",
+   "size": 1124311,
    "file": "packs/mother-west-wind-how-stories.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "mother-west-wind-s-animal-friends",
@@ -7334,10 +7334,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "3d610e8c45",
-   "size": 3678790,
+   "ver": "119cb261b6",
+   "size": 3687940,
    "file": "packs/old-fashioned-girl.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "old-granny-fox",
@@ -7406,16 +7406,16 @@
     "C1": 96.9,
     "C2": 96.9
    },
-   "refined": 0,
+   "refined": 3,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 1,
    "v": 1,
-   "ver": "9d8d53780a",
-   "size": 758157,
+   "ver": "189f0d975a",
+   "size": 763317,
    "file": "packs/old-mother-west-wind.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "olive-fairy-book",
@@ -7819,10 +7819,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "fe1199d399",
-   "size": 1799235,
+   "ver": "64702efd3e",
+   "size": 1810020,
    "file": "packs/phil-the-fiddler.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "phoenix-and-the-carpet",
@@ -10847,10 +10847,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "6792b6f139",
-   "size": 2748818,
+   "ver": "adafbb161a",
+   "size": 2756375,
    "file": "packs/trent-s-last-case.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "turn-of-the-screw",
