@@ -4851,14 +4851,14 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 2,
+   "refined": 7,
    "genre": "生活",
    "country": "美國",
    "series": "世界雙胞胎",
    "series_no": 2,
    "v": 1,
-   "ver": "4cba6d3e84",
-   "size": 641849,
+   "ver": "1c0c2611ae",
+   "size": 647757,
    "file": "packs/japanese-twins.json",
    "updated": "2026-12-01"
   },
@@ -6930,16 +6930,16 @@
     "C1": 97.8,
     "C2": 97.9
    },
-   "refined": 0,
+   "refined": 10,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 8,
    "v": 1,
-   "ver": "a3b19a8740",
-   "size": 1167084,
+   "ver": "266e6d55d7",
+   "size": 1181845,
    "file": "packs/mother-west-wind-where-stories.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "id": "mother-west-wind-why-stories",
