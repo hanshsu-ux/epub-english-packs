@@ -22,10 +22,10 @@
    "series": "亞森・羅蘋",
    "series_no": 4,
    "v": 1,
-   "ver": "e451ee4edc",
-   "size": 3456027,
+   "ver": "e3a89c6c2c",
+   "size": 3456039,
    "file": "packs/813.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-bob-white",
@@ -42,16 +42,16 @@
     "C1": 98.2,
     "C2": 98.2
    },
-   "refined": 21,
+   "refined": 18,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 18,
    "v": 1,
-   "ver": "c181c7ee23",
-   "size": 896142,
+   "ver": "2baa85aba5",
+   "size": 896338,
    "file": "packs/adventures-of-bob-white.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-bobby-coon",
@@ -94,16 +94,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 21,
+   "refined": 14,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 14,
    "v": 1,
-   "ver": "869d1dd9e1",
-   "size": 885551,
+   "ver": "0c68fc180a",
+   "size": 886266,
    "file": "packs/adventures-of-buster-bear.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-chatterer-the-red-squirrel",
@@ -126,10 +126,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 9,
    "v": 1,
-   "ver": "309c6641b1",
-   "size": 911348,
+   "ver": "03e0dcddef",
+   "size": 911343,
    "file": "packs/adventures-of-chatterer-the-red-squirrel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-danny-meadow-mouse",
@@ -152,10 +152,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 5,
    "v": 1,
-   "ver": "4e2bd70b03",
-   "size": 872364,
+   "ver": "f3186c52ee",
+   "size": 872372,
    "file": "packs/adventures-of-danny-meadow-mouse.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-gerard",
@@ -178,10 +178,10 @@
    "series": "傑拉德准將",
    "series_no": 2,
    "v": 1,
-   "ver": "a3a2674947",
-   "size": 2263848,
+   "ver": "cb6f858ae0",
+   "size": 2264042,
    "file": "packs/adventures-of-gerard.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-grandfather-frog",
@@ -198,16 +198,16 @@
     "C1": 97.6,
     "C2": 97.7
    },
-   "refined": 22,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 10,
    "v": 1,
-   "ver": "38a4244e3c",
-   "size": 956627,
+   "ver": "bc83d78be5",
+   "size": 957258,
    "file": "packs/adventures-of-grandfather-frog.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-huckleberry-finn",
@@ -230,10 +230,10 @@
    "series": "湯姆歷險記",
    "series_no": 2,
    "v": 1,
-   "ver": "c964412d95",
-   "size": 3868597,
+   "ver": "3ce7205f8f",
+   "size": 3867577,
    "file": "packs/adventures-of-huckleberry-finn.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-jerry-muskrat",
@@ -282,10 +282,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 13,
    "v": 1,
-   "ver": "0552d58797",
-   "size": 874529,
+   "ver": "66c787ff09",
+   "size": 874726,
    "file": "packs/adventures-of-jimmy-skunk.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-johnny-chuck",
@@ -380,16 +380,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 22,
+   "refined": 21,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 16,
    "v": 1,
-   "ver": "7005824882",
-   "size": 865260,
+   "ver": "00b490dc5f",
+   "size": 865371,
    "file": "packs/adventures-of-old-man-coyote.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-old-mr-toad",
@@ -432,16 +432,16 @@
     "C1": 97.9,
     "C2": 97.9
    },
-   "refined": 20,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 1,
    "v": 1,
-   "ver": "5b752bfd6c",
-   "size": 897328,
+   "ver": "10fcd444a1",
+   "size": 899258,
    "file": "packs/adventures-of-paddy-the-beaver.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-peter-cottontail",
@@ -458,14 +458,14 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 23,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "51c86585c7",
-   "size": 910995,
+   "ver": "05be89a641",
+   "size": 910813,
    "file": "packs/adventures-of-peter-cottontail.json",
    "updated": "2026-12-05"
   },
@@ -488,10 +488,10 @@
    "genre": "童話",
    "country": "義大利",
    "v": 1,
-   "ver": "61e4ffdf38",
-   "size": 1782544,
+   "ver": "af52e83b10",
+   "size": 1782688,
    "file": "packs/adventures-of-pinocchio.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-poor-mrs-quack",
@@ -514,10 +514,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 17,
    "v": 1,
-   "ver": "6b22eb99f5",
-   "size": 850748,
+   "ver": "38b3b76598",
+   "size": 851231,
    "file": "packs/adventures-of-poor-mrs-quack.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-prickly-porky",
@@ -534,16 +534,16 @@
     "C1": 97.6,
     "C2": 97.6
    },
-   "refined": 20,
+   "refined": 19,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 7,
    "v": 1,
-   "ver": "0aae16c79a",
-   "size": 889210,
+   "ver": "5a88e71aff",
+   "size": 889219,
    "file": "packs/adventures-of-prickly-porky.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-reddy-fox",
@@ -566,10 +566,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 1,
    "v": 1,
-   "ver": "737894cdbc",
-   "size": 839829,
+   "ver": "a71d5761a5",
+   "size": 839173,
    "file": "packs/adventures-of-reddy-fox.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-sammy-jay",
@@ -586,16 +586,16 @@
     "C1": 97.7,
     "C2": 97.7
    },
-   "refined": 22,
+   "refined": 20,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 4,
    "v": 1,
-   "ver": "1d025aca57",
-   "size": 931525,
+   "ver": "7106f776ae",
+   "size": 931152,
    "file": "packs/adventures-of-sammy-jay.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-sherlock-holmes",
@@ -618,10 +618,10 @@
    "series": "福爾摩斯",
    "series_no": 3,
    "v": 1,
-   "ver": "e9d65f24db",
-   "size": 3480357,
+   "ver": "73a4c91b90",
+   "size": 3480739,
    "file": "packs/adventures-of-sherlock-holmes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-tom-sawyer",
@@ -644,10 +644,10 @@
    "series": "湯姆歷險記",
    "series_no": 1,
    "v": 1,
-   "ver": "8d628a7c6e",
-   "size": 2945506,
+   "ver": "fa0a07e43b",
+   "size": 2945525,
    "file": "packs/adventures-of-tom-sawyer.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-unc-billy-possum",
@@ -670,10 +670,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 11,
    "v": 1,
-   "ver": "2520b8157f",
-   "size": 823636,
+   "ver": "229a1ee9ea",
+   "size": 823631,
    "file": "packs/adventures-of-unc-billy-possum.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "agnes-grey",
@@ -694,10 +694,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "6fe1799998",
-   "size": 2721943,
+   "ver": "5a4051dd01",
+   "size": 2721950,
    "file": "packs/agnes-grey.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "allan-quatermain",
@@ -720,10 +720,10 @@
    "series": "夸特曼",
    "series_no": 2,
    "v": 1,
-   "ver": "8968ffab43",
-   "size": 4003999,
+   "ver": "efc11c4acb",
+   "size": 4004057,
    "file": "packs/allan-quatermain.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "allan-s-wife",
@@ -772,10 +772,10 @@
    "series": "萊佛士",
    "series_no": 1,
    "v": 1,
-   "ver": "bdc47769d5",
-   "size": 1766415,
+   "ver": "acc32c3814",
+   "size": 1766402,
    "file": "packs/amateur-cracksman.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "animal-heroes",
@@ -798,10 +798,10 @@
    "series": "西頓動物記",
    "series_no": 3,
    "v": 1,
-   "ver": "bd19ad74dc",
-   "size": 2053861,
+   "ver": "20509f661e",
+   "size": 2053867,
    "file": "packs/animal-heroes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "anna-karenina",
@@ -822,10 +822,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "63d742eda9",
-   "size": 14509644,
+   "ver": "836a40c942",
+   "size": 14511299,
    "file": "packs/anna-karenina.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "anne-of-avonlea",
@@ -848,10 +848,10 @@
    "series": "清秀佳人",
    "series_no": 2,
    "v": 1,
-   "ver": "0f8ed3ec19",
-   "size": 3320115,
+   "ver": "05ab482ea9",
+   "size": 3320301,
    "file": "packs/anne-of-avonlea.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "anne-of-the-island",
@@ -874,10 +874,10 @@
    "series": "清秀佳人",
    "series_no": 3,
    "v": 1,
-   "ver": "e966694814",
-   "size": 3111669,
+   "ver": "0762a875e4",
+   "size": 3111737,
    "file": "packs/anne-of-the-island.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "anne-s-house-of-dreams",
@@ -900,10 +900,10 @@
    "series": "清秀佳人",
    "series_no": 5,
    "v": 1,
-   "ver": "cd0b275290",
-   "size": 3158894,
+   "ver": "5f7da200ee",
+   "size": 3159033,
    "file": "packs/anne-s-house-of-dreams.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "arabian-nights-entertainments",
@@ -924,10 +924,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "4c1c02819e",
-   "size": 4313756,
+   "ver": "3a77e0198d",
+   "size": 4313751,
    "file": "packs/arabian-nights-entertainments.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "ars-ne-lupin-versus-herlock-sholmes",
@@ -950,10 +950,10 @@
    "series": "亞森・羅蘋",
    "series_no": 2,
    "v": 1,
-   "ver": "6a0d13c02c",
-   "size": 1926970,
+   "ver": "b3109e0247",
+   "size": 1926977,
    "file": "packs/ars-ne-lupin-versus-herlock-sholmes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "at-the-back-of-the-north-wind",
@@ -1000,10 +1000,10 @@
    "series": "佩魯西達",
    "series_no": 1,
    "v": 1,
-   "ver": "cb07f45ee9",
-   "size": 2043876,
+   "ver": "9e1fac2d8e",
+   "size": 2043852,
    "file": "packs/at-the-earth-s-core.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces",
@@ -1026,10 +1026,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 1,
    "v": 1,
-   "ver": "2534678474",
-   "size": 2200873,
+   "ver": "3d4625f81a",
+   "size": 2200939,
    "file": "packs/aunt-jane-s-nieces.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-abroad",
@@ -1052,10 +1052,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 2,
    "v": 1,
-   "ver": "f388dc2007",
-   "size": 2565057,
+   "ver": "e65d0c2c41",
+   "size": 2565049,
    "file": "packs/aunt-jane-s-nieces-abroad.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-and-uncle-john",
@@ -1078,10 +1078,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 6,
    "v": 1,
-   "ver": "d5691791da",
-   "size": 1878414,
+   "ver": "02ba748d1f",
+   "size": 1879311,
    "file": "packs/aunt-jane-s-nieces-and-uncle-john.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-at-millville",
@@ -1104,10 +1104,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 3,
    "v": 1,
-   "ver": "d390064be9",
-   "size": 2148703,
+   "ver": "f037e185a3",
+   "size": 2148894,
    "file": "packs/aunt-jane-s-nieces-at-millville.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-at-work",
@@ -1130,10 +1130,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 4,
    "v": 1,
-   "ver": "c9d02db43b",
-   "size": 1931600,
+   "ver": "21f4184c90",
+   "size": 1931760,
    "file": "packs/aunt-jane-s-nieces-at-work.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-in-society",
@@ -1156,10 +1156,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 5,
    "v": 1,
-   "ver": "8708aad1f8",
-   "size": 1979509,
+   "ver": "51e4d0fd4a",
+   "size": 1979516,
    "file": "packs/aunt-jane-s-nieces-in-society.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-on-the-ranch",
@@ -1182,10 +1182,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 8,
    "v": 1,
-   "ver": "be82852827",
-   "size": 1876353,
+   "ver": "44fe490240",
+   "size": 1876515,
    "file": "packs/aunt-jane-s-nieces-on-the-ranch.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jane-s-nieces-on-vacation",
@@ -1208,10 +1208,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 7,
    "v": 1,
-   "ver": "0526b9b5f0",
-   "size": 2119826,
+   "ver": "fd0cf31e1a",
+   "size": 2119711,
    "file": "packs/aunt-jane-s-nieces-on-vacation.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "aunt-jo-s-scrap-bag",
@@ -1232,10 +1232,10 @@
    "genre": "短篇",
    "country": "美國",
    "v": 1,
-   "ver": "0801d79986",
-   "size": 1638301,
+   "ver": "52186f8062",
+   "size": 1638482,
    "file": "packs/aunt-jo-s-scrap-bag.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ayesha-the-return-of-she",
@@ -1258,10 +1258,10 @@
    "series": "她",
    "series_no": 2,
    "v": 1,
-   "ver": "a2451b60e0",
-   "size": 4097559,
+   "ver": "0da2793787",
+   "size": 4097557,
    "file": "packs/ayesha-the-return-of-she.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "baree-son-of-kazan",
@@ -1284,10 +1284,10 @@
    "series": "卡讚",
    "series_no": 2,
    "v": 1,
-   "ver": "d35cf169db",
-   "size": 2707456,
+   "ver": "d8e84c4a94",
+   "size": 2707789,
    "file": "packs/baree-son-of-kazan.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "beasts-of-tarzan",
@@ -1310,10 +1310,10 @@
    "series": "泰山",
    "series_no": 3,
    "v": 1,
-   "ver": "59a3bc786b",
-   "size": 2751734,
+   "ver": "1e3f0a9c29",
+   "size": 2751471,
    "file": "packs/beasts-of-tarzan.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "beautiful-joe",
@@ -1334,10 +1334,10 @@
    "genre": "動物",
    "country": "加拿大",
    "v": 1,
-   "ver": "d89ddf4a30",
-   "size": 3449857,
+   "ver": "8dca34f8ef",
+   "size": 3450370,
    "file": "packs/beautiful-joe.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "belgian-twins",
@@ -1386,10 +1386,10 @@
    "series": "五個小胡椒",
    "series_no": 8,
    "v": 1,
-   "ver": "980f142946",
-   "size": 3169736,
+   "ver": "c12ae231bc",
+   "size": 3168981,
    "file": "packs/ben-pepper.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ben-the-luggage-boy",
@@ -1412,10 +1412,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 5,
    "v": 1,
-   "ver": "2e7c4199db",
-   "size": 1997189,
+   "ver": "89b907bf44",
+   "size": 1997210,
    "file": "packs/ben-the-luggage-boy.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "beric-the-briton",
@@ -1438,10 +1438,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 8,
    "v": 1,
-   "ver": "ea996df250",
-   "size": 5122358,
+   "ver": "23b2884350",
+   "size": 5122552,
    "file": "packs/beric-the-briton.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "betrothed",
@@ -1462,10 +1462,10 @@
    "genre": "經典",
    "country": "義大利",
    "v": 1,
-   "ver": "ebc9443e21",
-   "size": 6207670,
+   "ver": "5314767aaa",
+   "size": 6207538,
    "file": "packs/betrothed.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "betty-zane",
@@ -1488,10 +1488,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 1,
    "v": 1,
-   "ver": "c138910b62",
-   "size": 3441696,
+   "ver": "c38203bb0e",
+   "size": 3442310,
    "file": "packs/betty-zane.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "billy-mink",
@@ -1514,10 +1514,10 @@
    "series": "伯吉斯動物故事",
    "series_no": 6,
    "v": 1,
-   "ver": "766d2871c6",
-   "size": 1246242,
+   "ver": "a3759b0cda",
+   "size": 1246298,
    "file": "packs/billy-mink.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "blacky-the-crow",
@@ -1540,10 +1540,10 @@
    "series": "伯吉斯動物故事",
    "series_no": 3,
    "v": 1,
-   "ver": "e30ee2ce09",
-   "size": 1256190,
+   "ver": "1961eed7b0",
+   "size": 1256188,
    "file": "packs/blacky-the-crow.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "blue-bird",
@@ -1564,10 +1564,10 @@
    "genre": "童話",
    "country": "比利時",
    "v": 1,
-   "ver": "41b44cee05",
-   "size": 1036164,
+   "ver": "5c432591f2",
+   "size": 1036165,
    "file": "packs/blue-bird.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "blue-fairy-book",
@@ -1590,10 +1590,10 @@
    "series": "彩色童話",
    "series_no": 1,
    "v": 1,
-   "ver": "3a0c203443",
-   "size": 4996955,
+   "ver": "4807bf1d13",
+   "size": 4997059,
    "file": "packs/blue-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins",
@@ -1616,10 +1616,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 1,
    "v": 1,
-   "ver": "228d0c0941",
-   "size": 1344678,
+   "ver": "3977cd827b",
+   "size": 1344485,
    "file": "packs/bobbsey-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-at-home",
@@ -1642,10 +1642,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 8,
    "v": 1,
-   "ver": "adfc10ef3a",
-   "size": 1612664,
+   "ver": "c7cc868a23",
+   "size": 1612843,
    "file": "packs/bobbsey-twins-at-home.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-at-meadow-brook",
@@ -1668,10 +1668,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 7,
    "v": 1,
-   "ver": "b3ecd07bd8",
-   "size": 1556078,
+   "ver": "a20ebd07c3",
+   "size": 1555894,
    "file": "packs/bobbsey-twins-at-meadow-brook.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-at-school",
@@ -1694,10 +1694,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 3,
    "v": 1,
-   "ver": "30701c0d86",
-   "size": 1435379,
+   "ver": "eced7e8823",
+   "size": 1435372,
    "file": "packs/bobbsey-twins-at-school.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-at-snow-lodge",
@@ -1714,16 +1714,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 20,
+   "refined": 18,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 5,
    "v": 1,
-   "ver": "956fcbf054",
-   "size": 1486300,
+   "ver": "8c15837c78",
+   "size": 1486704,
    "file": "packs/bobbsey-twins-at-snow-lodge.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-at-the-seashore",
@@ -1746,10 +1746,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 4,
    "v": 1,
-   "ver": "dca49f8e8b",
-   "size": 1532641,
+   "ver": "f91a65fb76",
+   "size": 1532828,
    "file": "packs/bobbsey-twins-at-the-seashore.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-in-a-great-city",
@@ -1766,16 +1766,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 21,
+   "refined": 18,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 9,
    "v": 1,
-   "ver": "57064b4acd",
-   "size": 1644544,
+   "ver": "8b5ed73876",
+   "size": 1643441,
    "file": "packs/bobbsey-twins-in-a-great-city.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-in-the-country",
@@ -1798,10 +1798,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 2,
    "v": 1,
-   "ver": "09c6f1708b",
-   "size": 1672305,
+   "ver": "e17c98e77f",
+   "size": 1672512,
    "file": "packs/bobbsey-twins-in-the-country.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-in-the-great-west",
@@ -1850,10 +1850,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 6,
    "v": 1,
-   "ver": "5a65a0189c",
-   "size": 1512376,
+   "ver": "c34c2900c2",
+   "size": 1512900,
    "file": "packs/bobbsey-twins-on-a-houseboat.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-on-blueberry-island",
@@ -1902,10 +1902,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 11,
    "v": 1,
-   "ver": "3ebce494e4",
-   "size": 1640924,
+   "ver": "5e556a13ae",
+   "size": 1641012,
    "file": "packs/bobbsey-twins-on-the-deep-blue-sea.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "book-of-dragons",
@@ -1950,10 +1950,10 @@
    "genre": "神話",
    "country": "英國",
    "v": 1,
-   "ver": "b18cbf189b",
-   "size": 3603927,
+   "ver": "b970ec5910",
+   "size": 3604090,
    "file": "packs/book-of-myths.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "botchan",
@@ -1974,10 +1974,10 @@
    "genre": "經典",
    "country": "日本",
    "v": 1,
-   "ver": "3ee3e0104e",
-   "size": 1719878,
+   "ver": "3a911c5e74",
+   "size": 1720062,
    "file": "packs/botchan.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "bowser-the-hound",
@@ -2000,10 +2000,10 @@
    "series": "伯吉斯綠野故事",
    "series_no": 3,
    "v": 1,
-   "ver": "c64fc79733",
-   "size": 1274936,
+   "ver": "b7d50aebd4",
+   "size": 1275341,
    "file": "packs/bowser-the-hound.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "brothers-karamazov",
@@ -2024,10 +2024,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "29daa21efe",
-   "size": 12292412,
+   "ver": "d7450e4810",
+   "size": 12292193,
    "file": "packs/brothers-karamazov.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "brown-fairy-book",
@@ -2050,10 +2050,10 @@
    "series": "彩色童話",
    "series_no": 7,
    "v": 1,
-   "ver": "0307844345",
-   "size": 3695605,
+   "ver": "991e9c8e74",
+   "size": 3696183,
    "file": "packs/brown-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "buddy-and-brighteyes-pigg",
@@ -2076,10 +2076,10 @@
    "series": "睡前故事",
    "series_no": 5,
    "v": 1,
-   "ver": "93c5f63e01",
-   "size": 1631614,
+   "ver": "3b38ddbaee",
+   "size": 1631496,
    "file": "packs/buddy-and-brighteyes-pigg.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "bulfinch-s-mythology-the-age-of-fable",
@@ -2100,10 +2100,10 @@
    "genre": "神話",
    "country": "美國",
    "v": 1,
-   "ver": "623eb03bd0",
-   "size": 5330795,
+   "ver": "b451247970",
+   "size": 5330806,
    "file": "packs/bulfinch-s-mythology-the-age-of-fable.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "burgess-animal-book-for-children",
@@ -2126,10 +2126,10 @@
    "series": "伯吉斯自然書",
    "series_no": 2,
    "v": 1,
-   "ver": "fb4fd74bc3",
-   "size": 2923615,
+   "ver": "8cc414953c",
+   "size": 2923797,
    "file": "packs/burgess-animal-book-for-children.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "burgess-bird-book-for-children",
@@ -2152,10 +2152,10 @@
    "series": "伯吉斯自然書",
    "series_no": 1,
    "v": 1,
-   "ver": "204ad9885b",
-   "size": 2996469,
+   "ver": "0e6bbaf66d",
+   "size": 2996220,
    "file": "packs/burgess-bird-book-for-children.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "buster-bear-s-twins",
@@ -2178,10 +2178,10 @@
    "series": "伯吉斯動物故事",
    "series_no": 5,
    "v": 1,
-   "ver": "f7ec422983",
-   "size": 1237440,
+   "ver": "be1dcb8cce",
+   "size": 1237734,
    "file": "packs/buster-bear-s-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "captain-blood",
@@ -2204,10 +2204,10 @@
    "series": "布拉德船長",
    "series_no": 1,
    "v": 1,
-   "ver": "39b751577d",
-   "size": 4328586,
+   "ver": "8660648e48",
+   "size": 4328647,
    "file": "packs/captain-blood.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "case-book-of-sherlock-holmes",
@@ -2230,10 +2230,10 @@
    "series": "福爾摩斯",
    "series_no": 9,
    "v": 1,
-   "ver": "ae7f83e3d8",
-   "size": 2677530,
+   "ver": "ee95813d34",
+   "size": 2677515,
    "file": "packs/case-book-of-sherlock-holmes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "cat-of-bubastes",
@@ -2256,10 +2256,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 6,
    "v": 1,
-   "ver": "acd020bd15",
-   "size": 4424424,
+   "ver": "28197f1856",
+   "size": 4424761,
    "file": "packs/cat-of-bubastes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "cave-twins",
@@ -2282,10 +2282,10 @@
    "series": "世界雙胞胎",
    "series_no": 14,
    "v": 1,
-   "ver": "a2516ffec7",
-   "size": 847002,
+   "ver": "d45093f26b",
+   "size": 847269,
    "file": "packs/cave-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "celtic-fairy-tales",
@@ -2306,10 +2306,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "bdb1655ffe",
-   "size": 2013841,
+   "ver": "03449d8431",
+   "size": 2013858,
    "file": "packs/celtic-fairy-tales.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "chessmen-of-mars",
@@ -2332,10 +2332,10 @@
    "series": "火星",
    "series_no": 5,
    "v": 1,
-   "ver": "17bfb743a5",
-   "size": 3284991,
+   "ver": "689c0194c5",
+   "size": 3285208,
    "file": "packs/chessmen-of-mars.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "children-of-the-new-forest",
@@ -2356,10 +2356,10 @@
    "genre": "歷史",
    "country": "英國",
    "v": 1,
-   "ver": "2303418dae",
-   "size": 3870071,
+   "ver": "9626be1232",
+   "size": 3869967,
    "file": "packs/children-of-the-new-forest.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "chinese-fairy-book",
@@ -2406,10 +2406,10 @@
    "series": "清秀佳人",
    "series_no": 7,
    "v": 1,
-   "ver": "def89dc064",
-   "size": 2313201,
+   "ver": "4cbc147019",
+   "size": 2313388,
    "file": "packs/chronicles-of-avonlea.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "circular-staircase",
@@ -2430,10 +2430,10 @@
    "genre": "偵探",
    "country": "美國",
    "v": 1,
-   "ver": "e04c2c55c0",
-   "size": 2849466,
+   "ver": "02cace4dc8",
+   "size": 2849202,
    "file": "packs/circular-staircase.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "clover",
@@ -2482,10 +2482,10 @@
    "series": "亞森・羅蘋",
    "series_no": 6,
    "v": 1,
-   "ver": "c0d804a3e2",
-   "size": 2262342,
+   "ver": "fb28f1e7cc",
+   "size": 2262525,
    "file": "packs/confessions-of-ars-ne-lupin.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "coral-island",
@@ -2508,10 +2508,10 @@
    "series": "珊瑚島",
    "series_no": 1,
    "v": 1,
-   "ver": "8bf7d89e08",
-   "size": 4152892,
+   "ver": "00eb38870c",
+   "size": 4152836,
    "file": "packs/coral-island.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "cranford",
@@ -2532,10 +2532,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "291fde7215",
-   "size": 2714261,
+   "ver": "e5195d387d",
+   "size": 2714278,
    "file": "packs/cranford.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "crime-and-punishment",
@@ -2556,10 +2556,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "71afcef8a4",
-   "size": 7040241,
+   "ver": "d67c597d2b",
+   "size": 7040410,
    "file": "packs/crime-and-punishment.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "crimson-fairy-book",
@@ -2582,10 +2582,10 @@
    "series": "彩色童話",
    "series_no": 6,
    "v": 1,
-   "ver": "e624d3cb82",
-   "size": 3719250,
+   "ver": "53a80b8170",
+   "size": 3718443,
    "file": "packs/crimson-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "crystal-stopper",
@@ -2608,10 +2608,10 @@
    "series": "亞森・羅蘋",
    "series_no": 5,
    "v": 1,
-   "ver": "2bce3990c4",
-   "size": 2480898,
+   "ver": "8fcdb1a72a",
+   "size": 2480885,
    "file": "packs/crystal-stopper.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "cuckoo-clock",
@@ -2658,10 +2658,10 @@
    "series": "長腿叔叔",
    "series_no": 1,
    "v": 1,
-   "ver": "7fb2f299a0",
-   "size": 1463249,
+   "ver": "a2d4782c50",
+   "size": 1463232,
    "file": "packs/daddy-long-legs.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "damsel-in-distress",
@@ -2708,10 +2708,10 @@
    "series": "綁架",
    "series_no": 2,
    "v": 1,
-   "ver": "30a3738ccd",
-   "size": 3545224,
+   "ver": "2700a8445b",
+   "size": 3545719,
    "file": "packs/david-balfour.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dawn",
@@ -2732,10 +2732,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "e363f5d53e",
-   "size": 2847061,
+   "ver": "89fade613c",
+   "size": 2847172,
    "file": "packs/dawn.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dear-enemy",
@@ -2758,10 +2758,10 @@
    "series": "長腿叔叔",
    "series_no": 2,
    "v": 1,
-   "ver": "e34934063b",
-   "size": 2759184,
+   "ver": "cd7055ea5d",
+   "size": 2759329,
    "file": "packs/dear-enemy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "deerslayer",
@@ -2784,10 +2784,10 @@
    "series": "皮襪子故事",
    "series_no": 1,
    "v": 1,
-   "ver": "75370d8625",
-   "size": 7734920,
+   "ver": "e53c8a22ed",
+   "size": 7735311,
    "file": "packs/deerslayer.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "diary-of-a-nobody",
@@ -2808,10 +2808,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "c209141370",
-   "size": 1842586,
+   "ver": "7b0eeea50a",
+   "size": 1842580,
    "file": "packs/diary-of-a-nobody.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "doctor-dolittle-s-post-office",
@@ -2834,10 +2834,10 @@
    "series": "杜立德醫生",
    "series_no": 3,
    "v": 1,
-   "ver": "2d84eaa25e",
-   "size": 2751683,
+   "ver": "8b6c6e4f43",
+   "size": 2751638,
    "file": "packs/doctor-dolittle-s-post-office.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "don-quixote",
@@ -2858,10 +2858,10 @@
    "genre": "經典",
    "country": "西班牙",
    "v": 1,
-   "ver": "a8def72fa2",
-   "size": 13654569,
+   "ver": "b036d78953",
+   "size": 13654738,
    "file": "packs/don-quixote.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dorothy-and-the-wizard-in-oz",
@@ -2884,10 +2884,10 @@
    "series": "綠野仙蹤",
    "series_no": 4,
    "v": 1,
-   "ver": "41dbb85012",
-   "size": 1725518,
+   "ver": "aff3d742c2",
+   "size": 1725519,
    "file": "packs/dorothy-and-the-wizard-in-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dot-and-tot-of-merryland",
@@ -2908,10 +2908,10 @@
    "genre": "童話",
    "country": "美國",
    "v": 1,
-   "ver": "eed99e0a4f",
-   "size": 1442305,
+   "ver": "df4636631f",
+   "size": 1442256,
    "file": "packs/dot-and-tot-of-merryland.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dracula",
@@ -2932,10 +2932,10 @@
    "genre": "驚悚",
    "country": "英國",
    "v": 1,
-   "ver": "09a8f55cca",
-   "size": 5444164,
+   "ver": "495dbb0c5d",
+   "size": 5444557,
    "file": "packs/dracula.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dragon-and-the-raven",
@@ -2958,10 +2958,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 3,
    "v": 1,
-   "ver": "98c4009194",
-   "size": 3203866,
+   "ver": "302ecbea4d",
+   "size": 3204105,
    "file": "packs/dragon-and-the-raven.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "dutch-twins",
@@ -2984,10 +2984,10 @@
    "series": "世界雙胞胎",
    "series_no": 1,
    "v": 1,
-   "ver": "bd683b22ab",
-   "size": 652789,
+   "ver": "66eb00e51e",
+   "size": 652990,
    "file": "packs/dutch-twins.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "eight-cousins",
@@ -3010,10 +3010,10 @@
    "series": "八個表兄弟",
    "series_no": 1,
    "v": 1,
-   "ver": "8b2c71e5d4",
-   "size": 2840469,
+   "ver": "4af05e3f5a",
+   "size": 2840609,
    "file": "packs/eight-cousins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "elsie-dinsmore",
@@ -3036,10 +3036,10 @@
    "series": "艾爾西",
    "series_no": 1,
    "v": 1,
-   "ver": "63fb1ba214",
-   "size": 2738600,
+   "ver": "8c90b9fc31",
+   "size": 2738951,
    "file": "packs/elsie-dinsmore.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "elsie-s-girlhood",
@@ -3062,10 +3062,10 @@
    "series": "艾爾西",
    "series_no": 3,
    "v": 1,
-   "ver": "0648e5efb3",
-   "size": 3297125,
+   "ver": "ffba2acc5b",
+   "size": 3296919,
    "file": "packs/elsie-s-girlhood.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "elusive-pimpernel",
@@ -3088,10 +3088,10 @@
    "series": "紅花俠",
    "series_no": 3,
    "v": 1,
-   "ver": "79825a837f",
-   "size": 3635093,
+   "ver": "64ac59d418",
+   "size": 3635294,
    "file": "packs/elusive-pimpernel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "emerald-city-of-oz",
@@ -3114,10 +3114,10 @@
    "series": "綠野仙蹤",
    "series_no": 6,
    "v": 1,
-   "ver": "f01efd5f4c",
-   "size": 2216749,
+   "ver": "724a913e69",
+   "size": 2216743,
    "file": "packs/emerald-city-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "emily-of-new-moon",
@@ -3140,10 +3140,10 @@
    "series": "艾蜜莉",
    "series_no": 1,
    "v": 1,
-   "ver": "c180ad68d7",
-   "size": 4074424,
+   "ver": "97fe89516e",
+   "size": 4074934,
    "file": "packs/emily-of-new-moon.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "emma",
@@ -3164,10 +3164,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "6c619e3ad5",
-   "size": 5838830,
+   "ver": "c4cc081bb1",
+   "size": 5839076,
    "file": "packs/emma.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "enchanted-april",
@@ -3188,10 +3188,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "510255815b",
-   "size": 2937341,
+   "ver": "109a400996",
+   "size": 2937953,
    "file": "packs/enchanted-april.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "enchanted-castle",
@@ -3212,10 +3212,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "457204bcd9",
-   "size": 2350610,
+   "ver": "7339a0e9a6",
+   "size": 2350777,
    "file": "packs/enchanted-castle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "english-fairy-tales",
@@ -3238,10 +3238,10 @@
    "series": "英國童話",
    "series_no": 1,
    "v": 1,
-   "ver": "762688e503",
-   "size": 1967028,
+   "ver": "77852d17ed",
+   "size": 1966956,
    "file": "packs/english-fairy-tales.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "eskimo-twins",
@@ -3264,10 +3264,10 @@
    "series": "世界雙胞胎",
    "series_no": 3,
    "v": 1,
-   "ver": "4178b09b18",
-   "size": 808685,
+   "ver": "c08bc1842a",
+   "size": 808918,
    "file": "packs/eskimo-twins.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "exploits-of-brigadier-gerard",
@@ -3290,10 +3290,10 @@
    "series": "傑拉德准將",
    "series_no": 1,
    "v": 1,
-   "ver": "0943a96e7c",
-   "size": 2520216,
+   "ver": "afeab839cf",
+   "size": 2520396,
    "file": "packs/exploits-of-brigadier-gerard.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "eye-of-osiris",
@@ -3316,10 +3316,10 @@
    "series": "桑代克醫生",
    "series_no": 3,
    "v": 1,
-   "ver": "f56d59bea8",
-   "size": 3533711,
+   "ver": "92fa215bf7",
+   "size": 3533990,
    "file": "packs/eye-of-osiris.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "fairy-tales-of-charles-perrault",
@@ -3390,10 +3390,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 2,
    "v": 1,
-   "ver": "fca573fddb",
-   "size": 1708594,
+   "ver": "00feefe8e7",
+   "size": 1708801,
    "file": "packs/fame-and-fortune.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "fifty-famous-people",
@@ -3436,16 +3436,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 17,
+   "refined": 15,
    "genre": "讀本",
    "country": "美國",
    "series": "鮑德溫故事",
    "series_no": 1,
    "v": 1,
-   "ver": "bb1235f66b",
-   "size": 1242493,
+   "ver": "e1caccee49",
+   "size": 1242527,
    "file": "packs/fifty-famous-stories-retold.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-children-and-it",
@@ -3468,10 +3468,10 @@
    "series": "沙精",
    "series_no": 1,
    "v": 1,
-   "ver": "a87fcaff82",
-   "size": 1799219,
+   "ver": "33d886ebb6",
+   "size": 1799225,
    "file": "packs/five-children-and-it.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-little-peppers-and-how-they-grew",
@@ -3494,10 +3494,10 @@
    "series": "五個小胡椒",
    "series_no": 1,
    "v": 1,
-   "ver": "3f87cbbc2c",
-   "size": 2569848,
+   "ver": "8cbf5547b9",
+   "size": 2570758,
    "file": "packs/five-little-peppers-and-how-they-grew.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-little-peppers-and-their-friends",
@@ -3520,10 +3520,10 @@
    "series": "五個小胡椒",
    "series_no": 7,
    "v": 1,
-   "ver": "3cd05d2756",
-   "size": 3174054,
+   "ver": "a556537ef7",
+   "size": 3174630,
    "file": "packs/five-little-peppers-and-their-friends.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-little-peppers-at-school",
@@ -3546,10 +3546,10 @@
    "series": "五個小胡椒",
    "series_no": 6,
    "v": 1,
-   "ver": "f4419aecea",
-   "size": 3049920,
+   "ver": "deb1333492",
+   "size": 3049207,
    "file": "packs/five-little-peppers-at-school.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-little-peppers-grown-up",
@@ -3572,10 +3572,10 @@
    "series": "五個小胡椒",
    "series_no": 3,
    "v": 1,
-   "ver": "e690dfc3b7",
-   "size": 2782952,
+   "ver": "646f02dea6",
+   "size": 2782679,
    "file": "packs/five-little-peppers-grown-up.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "five-little-peppers-midway",
@@ -3598,10 +3598,10 @@
    "series": "五個小胡椒",
    "series_no": 2,
    "v": 1,
-   "ver": "8b93116c88",
-   "size": 2573454,
+   "ver": "418a746082",
+   "size": 2574262,
    "file": "packs/five-little-peppers-midway.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "flower-fables",
@@ -3646,10 +3646,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "8b36dceccf",
-   "size": 4002417,
+   "ver": "2359e33975",
+   "size": 4002685,
    "file": "packs/four-feathers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "french-twins",
@@ -3698,10 +3698,10 @@
    "series": "月球",
    "series_no": 1,
    "v": 1,
-   "ver": "d43eb2fb76",
-   "size": 2062094,
+   "ver": "bdab969498",
+   "size": 2062025,
    "file": "packs/from-the-earth-to-the-moon.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "further-adventures-of-lad",
@@ -3724,10 +3724,10 @@
    "series": "萊德",
    "series_no": 2,
    "v": 1,
-   "ver": "28c05c6b88",
-   "size": 2702508,
+   "ver": "12ac8568b6",
+   "size": 2702545,
    "file": "packs/further-adventures-of-lad.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "further-chronicles-of-avonlea",
@@ -3750,10 +3750,10 @@
    "series": "清秀佳人",
    "series_no": 7,
    "v": 1,
-   "ver": "099840bf6b",
-   "size": 2410341,
+   "ver": "f2782f0317",
+   "size": 2410689,
    "file": "packs/further-chronicles-of-avonlea.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ghost-stories-of-an-antiquary",
@@ -3798,10 +3798,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "aae5889f02",
-   "size": 3933371,
+   "ver": "3445c9980e",
+   "size": 3933743,
    "file": "packs/girl-of-the-limberlost.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "glinda-of-oz",
@@ -3824,10 +3824,10 @@
    "series": "綠野仙蹤",
    "series_no": 14,
    "v": 1,
-   "ver": "c72c3de803",
-   "size": 1749402,
+   "ver": "9df50bf410",
+   "size": 1749641,
    "file": "packs/glinda-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "gods-of-mars",
@@ -3850,10 +3850,10 @@
    "series": "火星",
    "series_no": 2,
    "v": 1,
-   "ver": "59b5a8bae1",
-   "size": 3247939,
+   "ver": "3647cd63a9",
+   "size": 3247995,
    "file": "packs/gods-of-mars.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "gold-bat",
@@ -3874,10 +3874,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "2bd86d29bc",
-   "size": 1827280,
+   "ver": "ca5627076b",
+   "size": 1828314,
    "file": "packs/gold-bat.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "golden-age",
@@ -3898,10 +3898,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "ff24c8fd6b",
-   "size": 1679267,
+   "ver": "bc4bf8492a",
+   "size": 1679471,
    "file": "packs/golden-age.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "golden-road",
@@ -3924,10 +3924,10 @@
    "series": "說故事的女孩",
    "series_no": 2,
    "v": 1,
-   "ver": "1fafa08b74",
-   "size": 2913037,
+   "ver": "2353357ef5",
+   "size": 2913515,
    "file": "packs/golden-road.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "golden-triangle",
@@ -3950,10 +3950,10 @@
    "series": "亞森・羅蘋",
    "series_no": 8,
    "v": 1,
-   "ver": "dee849ca61",
-   "size": 3038620,
+   "ver": "da694edb2d",
+   "size": 3037444,
    "file": "packs/golden-triangle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "gorilla-hunters",
@@ -3976,10 +3976,10 @@
    "series": "珊瑚島",
    "series_no": 2,
    "v": 1,
-   "ver": "57546ed0be",
-   "size": 3704239,
+   "ver": "26f38c461f",
+   "size": 3705219,
    "file": "packs/gorilla-hunters.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "granny-s-wonderful-chair",
@@ -4024,10 +4024,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "18d4974337",
-   "size": 6913483,
+   "ver": "b22b36142b",
+   "size": 6914329,
    "file": "packs/great-expectations.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "green-fairy-book",
@@ -4050,10 +4050,10 @@
    "series": "彩色童話",
    "series_no": 3,
    "v": 1,
-   "ver": "79d241af5e",
-   "size": 4524975,
+   "ver": "78687a264f",
+   "size": 4525153,
    "file": "packs/green-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "greenmantle",
@@ -4076,10 +4076,10 @@
    "series": "漢內",
    "series_no": 2,
    "v": 1,
-   "ver": "9d318cf3ac",
-   "size": 3557516,
+   "ver": "fa38304dc0",
+   "size": 3557698,
    "file": "packs/greenmantle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "grey-fairy-book",
@@ -4102,10 +4102,10 @@
    "series": "彩色童話",
    "series_no": 4,
    "v": 1,
-   "ver": "d68f81ccbb",
-   "size": 3650967,
+   "ver": "15008198cc",
+   "size": 3651117,
    "file": "packs/grey-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "happy-jack",
@@ -4128,10 +4128,10 @@
    "series": "伯吉斯綠野故事",
    "series_no": 1,
    "v": 1,
-   "ver": "c95b9b146c",
-   "size": 1259161,
+   "ver": "f735493f38",
+   "size": 1259783,
    "file": "packs/happy-jack.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "harding-s-luck",
@@ -4154,10 +4154,10 @@
    "series": "雅頓",
    "series_no": 2,
    "v": 1,
-   "ver": "bc8aefe94c",
-   "size": 2190942,
+   "ver": "24d0c6148c",
+   "size": 2190955,
    "file": "packs/harding-s-luck.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "harvester",
@@ -4178,10 +4178,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "e02e33308d",
-   "size": 4714372,
+   "ver": "6bad04977a",
+   "size": 4714383,
    "file": "packs/harvester.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "heart",
@@ -4226,10 +4226,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "a0489460de",
-   "size": 4772359,
+   "ver": "26ea3b2b72",
+   "size": 4771765,
    "file": "packs/her-father-s-daughter.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "heroes",
@@ -4250,10 +4250,10 @@
    "genre": "神話",
    "country": "英國",
    "v": 1,
-   "ver": "b15de3f24c",
-   "size": 1678828,
+   "ver": "762f429c57",
+   "size": 1678834,
    "file": "packs/heroes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "his-last-bow",
@@ -4302,10 +4302,10 @@
    "series": "亞森・羅蘋",
    "series_no": 3,
    "v": 1,
-   "ver": "f11815b648",
-   "size": 2224932,
+   "ver": "381516c9d5",
+   "size": 2224928,
    "file": "packs/hollow-needle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "hound-of-the-baskervilles",
@@ -4328,10 +4328,10 @@
    "series": "福爾摩斯",
    "series_no": 5,
    "v": 1,
-   "ver": "7fff0e3f17",
-   "size": 2152531,
+   "ver": "5923553bd9",
+   "size": 2152534,
    "file": "packs/hound-of-the-baskervilles.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "house-at-pooh-corner",
@@ -4348,16 +4348,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 9,
+   "refined": 10,
    "genre": "童話",
    "country": "英國",
    "series": "小熊維尼",
    "series_no": 2,
    "v": 1,
-   "ver": "010f3b025a",
-   "size": 856904,
+   "ver": "792225eb3a",
+   "size": 857127,
    "file": "packs/house-at-pooh-corner.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "house-of-arden",
@@ -4380,10 +4380,10 @@
    "series": "雅頓",
    "series_no": 1,
    "v": 1,
-   "ver": "451406d74a",
-   "size": 2451595,
+   "ver": "8fa4165dbc",
+   "size": 2451782,
    "file": "packs/house-of-arden.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "house-without-a-key",
@@ -4406,10 +4406,10 @@
    "series": "陳查理",
    "series_no": 1,
    "v": 1,
-   "ver": "6cfb8a4810",
-   "size": 2800149,
+   "ver": "dc23e9f6bd",
+   "size": 2800335,
    "file": "packs/house-without-a-key.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "hunchback-of-notre-dame",
@@ -4430,8 +4430,8 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "b4515c9546",
-   "size": 7089980,
+   "ver": "887341d056",
+   "size": 7089981,
    "file": "packs/hunchback-of-notre-dame.json",
    "updated": "2026-12-05"
   },
@@ -4456,10 +4456,10 @@
    "series": "紅花俠",
    "series_no": 2,
    "v": 1,
-   "ver": "c08e07391a",
-   "size": 2849033,
+   "ver": "a79f456cc3",
+   "size": 2849359,
    "file": "packs/i-will-repay.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "iliad",
@@ -4480,10 +4480,10 @@
    "genre": "神話",
    "country": "希臘",
    "v": 1,
-   "ver": "263d63f646",
-   "size": 5246096,
+   "ver": "39fed573a3",
+   "size": 5247427,
    "file": "packs/iliad.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "in-freedom-s-cause",
@@ -4506,10 +4506,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 4,
    "v": 1,
-   "ver": "e3dc36684f",
-   "size": 4484549,
+   "ver": "a8109b4fae",
+   "size": 4484958,
    "file": "packs/in-freedom-s-cause.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "in-search-of-the-castaways",
@@ -4531,10 +4531,10 @@
    "country": "法國",
    "series": "尼莫船長",
    "v": 1,
-   "ver": "0bd2800049",
-   "size": 6454322,
+   "ver": "7771a1abb2",
+   "size": 6454742,
    "file": "packs/in-search-of-the-castaways.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "in-the-days-of-the-comet",
@@ -4555,10 +4555,10 @@
    "genre": "科幻",
    "country": "英國",
    "v": 1,
-   "ver": "df7c4926d4",
-   "size": 3050480,
+   "ver": "e0f240be55",
+   "size": 3051036,
    "file": "packs/in-the-days-of-the-comet.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "in-the-high-valley",
@@ -4581,10 +4581,10 @@
    "series": "凱蒂",
    "series_no": 5,
    "v": 1,
-   "ver": "62c16d9e14",
-   "size": 1799803,
+   "ver": "a30e0cceb4",
+   "size": 1799813,
    "file": "packs/in-the-high-valley.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "indian-fairy-tales",
@@ -4605,10 +4605,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "e6f405b773",
-   "size": 2060385,
+   "ver": "cfeabc9d73",
+   "size": 2060572,
    "file": "packs/indian-fairy-tales.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "inimitable-jeeves",
@@ -4631,10 +4631,10 @@
    "series": "吉夫斯",
    "series_no": 2,
    "v": 1,
-   "ver": "7856c05319",
-   "size": 2369955,
+   "ver": "cff4d42759",
+   "size": 2369954,
    "file": "packs/inimitable-jeeves.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "innocence-of-father-brown",
@@ -4657,10 +4657,10 @@
    "series": "布朗神父",
    "series_no": 1,
    "v": 1,
-   "ver": "4ce76c50d6",
-   "size": 2866521,
+   "ver": "97c320f670",
+   "size": 2866891,
    "file": "packs/innocence-of-father-brown.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "invisible-man",
@@ -4681,10 +4681,10 @@
    "genre": "科幻",
    "country": "英國",
    "v": 1,
-   "ver": "e14bbbc2b1",
-   "size": 2148065,
+   "ver": "0260bc051d",
+   "size": 2148063,
    "file": "packs/invisible-man.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "irish-twins",
@@ -4733,10 +4733,10 @@
    "series": "世界雙胞胎",
    "series_no": 10,
    "v": 1,
-   "ver": "b0a2b5e5d0",
-   "size": 822861,
+   "ver": "f1981660f8",
+   "size": 822587,
    "file": "packs/italian-twins.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "ivanhoe",
@@ -4759,10 +4759,10 @@
    "series": "威佛利小說",
    "series_no": 1,
    "v": 1,
-   "ver": "a00b04e0d5",
-   "size": 6594837,
+   "ver": "c688c87f91",
+   "size": 6595330,
    "file": "packs/ivanhoe.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jack-and-jill",
@@ -4783,10 +4783,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "d25a374990",
-   "size": 3617636,
+   "ver": "198aab0921",
+   "size": 3616993,
    "file": "packs/jack-and-jill.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jane-eyre",
@@ -4807,10 +4807,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "f502167891",
-   "size": 6568727,
+   "ver": "78d9fd6664",
+   "size": 6569713,
    "file": "packs/jane-eyre.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "japanese-fairy-tales",
@@ -4831,10 +4831,10 @@
    "genre": "童話",
    "country": "日本",
    "v": 1,
-   "ver": "008ae17613",
-   "size": 2671840,
+   "ver": "243a430d9d",
+   "size": 2671703,
    "file": "packs/japanese-fairy-tales.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "japanese-twins",
@@ -4857,10 +4857,10 @@
    "series": "世界雙胞胎",
    "series_no": 2,
    "v": 1,
-   "ver": "6d6697457b",
-   "size": 647931,
+   "ver": "bd1cc10cf5",
+   "size": 648102,
    "file": "packs/japanese-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jerry-of-the-islands",
@@ -4883,10 +4883,10 @@
    "series": "傑瑞與麥可",
    "series_no": 1,
    "v": 1,
-   "ver": "e07acd8fce",
-   "size": 2909958,
+   "ver": "30b6ab24f0",
+   "size": 2910118,
    "file": "packs/jerry-of-the-islands.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jo-s-boys",
@@ -4909,10 +4909,10 @@
    "series": "小婦人",
    "series_no": 4,
    "v": 1,
-   "ver": "1bfd6798f6",
-   "size": 3806752,
+   "ver": "5e7aee1069",
+   "size": 3806954,
    "file": "packs/jo-s-boys.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "john-thorndyke-s-cases",
@@ -4935,10 +4935,10 @@
    "series": "桑代克醫生",
    "series_no": 2,
    "v": 1,
-   "ver": "070b52c8fa",
-   "size": 2787840,
+   "ver": "9cf8a039bf",
+   "size": 2787708,
    "file": "packs/john-thorndyke-s-cases.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jungle",
@@ -4959,10 +4959,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "2a8ff5d5a2",
-   "size": 5718431,
+   "ver": "005d2537a9",
+   "size": 5718590,
    "file": "packs/jungle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "jungle-tales-of-tarzan",
@@ -4985,10 +4985,10 @@
    "series": "泰山",
    "series_no": 6,
    "v": 1,
-   "ver": "6d6a7579b9",
-   "size": 2846031,
+   "ver": "369cb18a87",
+   "size": 2846433,
    "file": "packs/jungle-tales-of-tarzan.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "just-david",
@@ -5009,10 +5009,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "3221168290",
-   "size": 2226133,
+   "ver": "065bb9daa0",
+   "size": 2226344,
    "file": "packs/just-david.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "just-patty",
@@ -5035,10 +5035,10 @@
    "series": "佩蒂",
    "series_no": 1,
    "v": 1,
-   "ver": "f5be035342",
-   "size": 1845827,
+   "ver": "7b93169c31",
+   "size": 1845990,
    "file": "packs/just-patty.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "kazan",
@@ -5061,10 +5061,10 @@
    "series": "卡讚",
    "series_no": 1,
    "v": 1,
-   "ver": "1b774218c7",
-   "size": 2654379,
+   "ver": "f64f8477e9",
+   "size": 2655503,
    "file": "packs/kazan.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "kenilworth",
@@ -5087,10 +5087,10 @@
    "series": "威佛利小說",
    "series_no": 4,
    "v": 1,
-   "ver": "11149cb2f4",
-   "size": 6669861,
+   "ver": "547480957d",
+   "size": 6670910,
    "file": "packs/kenilworth.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "kidnapped",
@@ -5113,10 +5113,10 @@
    "series": "綁架",
    "series_no": 1,
    "v": 1,
-   "ver": "e22da4adb4",
-   "size": 3051078,
+   "ver": "4d0a423404",
+   "size": 3051588,
    "file": "packs/kidnapped.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "kilmeny-of-the-orchard",
@@ -5137,10 +5137,10 @@
    "genre": "少女",
    "country": "加拿大",
    "v": 1,
-   "ver": "9eef0d7f8a",
-   "size": 1629105,
+   "ver": "dfd76b2275",
+   "size": 1629100,
    "file": "packs/kilmeny-of-the-orchard.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "king-solomon-s-mines",
@@ -5163,10 +5163,10 @@
    "series": "夸特曼",
    "series_no": 1,
    "v": 1,
-   "ver": "d5bfc0f233",
-   "size": 3119415,
+   "ver": "bf0d13afe7",
+   "size": 3119731,
    "file": "packs/king-solomon-s-mines.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lad-a-dog",
@@ -5189,10 +5189,10 @@
    "series": "萊德",
    "series_no": 1,
    "v": 1,
-   "ver": "f6ef55796f",
-   "size": 2885668,
+   "ver": "fd66b0f355",
+   "size": 2885821,
    "file": "packs/lad-a-dog.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "laddie",
@@ -5213,10 +5213,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "1ec13f2b52",
-   "size": 4858902,
+   "ver": "8406874af1",
+   "size": 4858896,
    "file": "packs/laddie.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "land-of-mist",
@@ -5239,10 +5239,10 @@
    "series": "查林傑教授",
    "series_no": 3,
    "v": 1,
-   "ver": "61f6c41680",
-   "size": 2627858,
+   "ver": "eb5a9d358b",
+   "size": 2627854,
    "file": "packs/land-of-mist.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "land-of-the-blue-flower",
@@ -5289,10 +5289,10 @@
    "series": "皮襪子故事",
    "series_no": 2,
    "v": 1,
-   "ver": "a3aa26ee0f",
-   "size": 5923477,
+   "ver": "0a91fdafaf",
+   "size": 5923153,
    "file": "packs/last-of-the-mohicans.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "last-trail",
@@ -5315,10 +5315,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 3,
    "v": 1,
-   "ver": "2cfba50f01",
-   "size": 2844257,
+   "ver": "6234b52d40",
+   "size": 2844666,
    "file": "packs/last-trail.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "le-morte-d-arthur",
@@ -5339,10 +5339,10 @@
    "genre": "神話",
    "country": "英國",
    "v": 1,
-   "ver": "1eb7559375",
-   "size": 5265963,
+   "ver": "36c7439345",
+   "size": 5265954,
    "file": "packs/le-morte-d-arthur.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "league-of-the-scarlet-pimpernel",
@@ -5365,10 +5365,10 @@
    "series": "紅花俠",
    "series_no": 5,
    "v": 1,
-   "ver": "537ed4702f",
-   "size": 2918458,
+   "ver": "e68436a6ac",
+   "size": 2918036,
    "file": "packs/league-of-the-scarlet-pimpernel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "leave-it-to-psmith",
@@ -5391,10 +5391,10 @@
    "series": "史密斯",
    "series_no": 4,
    "v": 1,
-   "ver": "a0e335137c",
-   "size": 3109896,
+   "ver": "b50868bdc0",
+   "size": 3109898,
    "file": "packs/leave-it-to-psmith.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "legend-of-sleepy-hollow",
@@ -5415,10 +5415,10 @@
    "genre": "驚悚",
    "country": "美國",
    "v": 1,
-   "ver": "17b3240736",
-   "size": 561319,
+   "ver": "d8b34d4301",
+   "size": 561541,
    "file": "packs/legend-of-sleepy-hollow.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "les-mis-rables",
@@ -5439,10 +5439,10 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "635042c492",
-   "size": 22099785,
+   "ver": "16e2a7850e",
+   "size": 22100084,
    "file": "packs/les-mis-rables.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "light-princess",
@@ -5489,10 +5489,10 @@
    "series": "彩色童話",
    "series_no": 10,
    "v": 1,
-   "ver": "1da09a925f",
-   "size": 3584242,
+   "ver": "b27cffb9ee",
+   "size": 3584567,
    "file": "packs/lilac-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel",
@@ -5515,10 +5515,10 @@
    "series": "小上校",
    "series_no": 1,
    "v": 1,
-   "ver": "b0796c860e",
-   "size": 810945,
+   "ver": "b78a653516",
+   "size": 811133,
    "file": "packs/little-colonel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel-at-boarding-school",
@@ -5541,10 +5541,10 @@
    "series": "小上校",
    "series_no": 6,
    "v": 1,
-   "ver": "a84c048884",
-   "size": 2370452,
+   "ver": "3dfce86484",
+   "size": 2370887,
    "file": "packs/little-colonel-at-boarding-school.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel-in-arizona",
@@ -5567,10 +5567,10 @@
    "series": "小上校",
    "series_no": 7,
    "v": 1,
-   "ver": "7a0788a63f",
-   "size": 2506150,
+   "ver": "1391787897",
+   "size": 2506155,
    "file": "packs/little-colonel-in-arizona.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel-s-hero",
@@ -5593,10 +5593,10 @@
    "series": "小上校",
    "series_no": 5,
    "v": 1,
-   "ver": "c201b2a28c",
-   "size": 2065550,
+   "ver": "24aca3ce3e",
+   "size": 2065739,
    "file": "packs/little-colonel-s-hero.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel-s-holidays",
@@ -5619,10 +5619,10 @@
    "series": "小上校",
    "series_no": 4,
    "v": 1,
-   "ver": "88852ae201",
-   "size": 1871962,
+   "ver": "d7a1cafce0",
+   "size": 1872129,
    "file": "packs/little-colonel-s-holidays.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-colonel-s-house-party",
@@ -5645,10 +5645,10 @@
    "series": "小上校",
    "series_no": 3,
    "v": 1,
-   "ver": "dfa427f3bf",
-   "size": 2103918,
+   "ver": "fba1b6b13c",
+   "size": 2104099,
    "file": "packs/little-colonel-s-house-party.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-joe-otter",
@@ -5695,10 +5695,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "964b6f34d1",
-   "size": 1805058,
+   "ver": "dfa65f23c1",
+   "size": 1805294,
    "file": "packs/little-lame-prince.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-lord-fauntleroy",
@@ -5745,10 +5745,10 @@
    "series": "小婦人",
    "series_no": 3,
    "v": 1,
-   "ver": "a27644120f",
-   "size": 3814418,
+   "ver": "41577709e2",
+   "size": 3814407,
    "file": "packs/little-men.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-saint-elizabeth",
@@ -5795,10 +5795,10 @@
    "series": "小婦人",
    "series_no": 1,
    "v": 1,
-   "ver": "86612514f6",
-   "size": 7027162,
+   "ver": "3d17ca7844",
+   "size": 7027104,
    "file": "packs/little-women.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lorna-doone",
@@ -5819,8 +5819,8 @@
    "genre": "歷史",
    "country": "英國",
    "v": 1,
-   "ver": "7c8d51c054",
-   "size": 9931489,
+   "ver": "f49d4f5d13",
+   "size": 9931558,
    "file": "packs/lorna-doone.json",
    "updated": "2026-12-05"
   },
@@ -5843,10 +5843,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "3637074557",
-   "size": 3643200,
+   "ver": "609ff07731",
+   "size": 3643201,
    "file": "packs/lost-prince.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lost-princess-of-oz",
@@ -5869,10 +5869,10 @@
    "series": "綠野仙蹤",
    "series_no": 11,
    "v": 1,
-   "ver": "257a0f65a7",
-   "size": 1974835,
+   "ver": "14810a2b24",
+   "size": 1975314,
    "file": "packs/lost-princess-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lost-world",
@@ -5895,10 +5895,10 @@
    "series": "查林傑教授",
    "series_no": 1,
    "v": 1,
-   "ver": "f20b28fdce",
-   "size": 2939776,
+   "ver": "f429d16a74",
+   "size": 2939774,
    "file": "packs/lost-world.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "louise-de-la-valliere",
@@ -5921,10 +5921,10 @@
    "series": "三劍客",
    "series_no": 5,
    "v": 1,
-   "ver": "bb7b75a5e7",
-   "size": 6148546,
+   "ver": "bddd8bb971",
+   "size": 6148538,
    "file": "packs/louise-de-la-valliere.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lulu-alice-and-jimmie-wibblewobble",
@@ -5971,10 +5971,10 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "794f8220d1",
-   "size": 4724262,
+   "ver": "e82f024446",
+   "size": 4724670,
    "file": "packs/madame-bovary.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "magic-city",
@@ -5995,10 +5995,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "d4c42cd1ba",
-   "size": 1942851,
+   "ver": "e25a9575bf",
+   "size": 1942858,
    "file": "packs/magic-city.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "magic-of-oz",
@@ -6021,10 +6021,10 @@
    "series": "綠野仙蹤",
    "series_no": 13,
    "v": 1,
-   "ver": "4964ae3dcd",
-   "size": 1647165,
+   "ver": "bdcfeea62f",
+   "size": 1647114,
    "file": "packs/magic-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "magic-world",
@@ -6045,10 +6045,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "6d3e22e292",
-   "size": 1940879,
+   "ver": "c1e868586a",
+   "size": 1941254,
    "file": "packs/magic-world.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "man-in-the-iron-mask",
@@ -6071,10 +6071,10 @@
    "series": "三劍客",
    "series_no": 6,
    "v": 1,
-   "ver": "aa86d58395",
-   "size": 6391862,
+   "ver": "c2e58426ea",
+   "size": 6392990,
    "file": "packs/man-in-the-iron-mask.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mansfield-park",
@@ -6095,10 +6095,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "ee3826c33e",
-   "size": 5984203,
+   "ver": "541f15af14",
+   "size": 5984525,
    "file": "packs/mansfield-park.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mark-the-match-boy",
@@ -6121,10 +6121,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 3,
    "v": 1,
-   "ver": "875e2cc81d",
-   "size": 1841920,
+   "ver": "49bd152731",
+   "size": 1842129,
    "file": "packs/mark-the-match-boy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "marvelous-land-of-oz",
@@ -6147,10 +6147,10 @@
    "series": "綠野仙蹤",
    "series_no": 2,
    "v": 1,
-   "ver": "7d49243ed2",
-   "size": 1819485,
+   "ver": "b94943ab4c",
+   "size": 1819520,
    "file": "packs/marvelous-land-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mary-louise",
@@ -6173,10 +6173,10 @@
    "series": "瑪麗・露易絲",
    "series_no": 1,
    "v": 1,
-   "ver": "42f3a60cdd",
-   "size": 2044860,
+   "ver": "164efa7815",
+   "size": 2044867,
    "file": "packs/mary-louise.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mary-louise-in-the-country",
@@ -6199,10 +6199,10 @@
    "series": "瑪麗・露易絲",
    "series_no": 2,
    "v": 1,
-   "ver": "e8d80ea8c3",
-   "size": 2157322,
+   "ver": "c814e523f4",
+   "size": 2157293,
    "file": "packs/mary-louise-in-the-country.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mary-marie",
@@ -6223,10 +6223,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "d254372649",
-   "size": 2165288,
+   "ver": "9c7a123cdc",
+   "size": 2165286,
    "file": "packs/mary-marie.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "master-of-the-world",
@@ -6249,10 +6249,10 @@
    "series": "羅比爾",
    "series_no": 2,
    "v": 1,
-   "ver": "ed184d5e02",
-   "size": 1811056,
+   "ver": "0aacd06b4a",
+   "size": 1811213,
    "file": "packs/master-of-the-world.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "masterman-ready",
@@ -6273,10 +6273,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "7226ab5c31",
-   "size": 4109217,
+   "ver": "813180d938",
+   "size": 4109853,
    "file": "packs/masterman-ready.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-eclectic-primer",
@@ -6324,10 +6324,10 @@
    "series": "麥加菲讀本",
    "series_no": 5,
    "v": 1,
-   "ver": "95192c3c85",
-   "size": 2889923,
+   "ver": "ad9ddfb4e8",
+   "size": 2889653,
    "file": "packs/mcguffey-s-fifth-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-first-eclectic-reader",
@@ -6344,16 +6344,16 @@
     "C1": 97.1,
     "C2": 97.2
    },
-   "refined": 4,
+   "refined": 3,
    "genre": "讀本",
    "country": "美國",
    "series": "麥加菲讀本",
    "series_no": 1,
    "v": 1,
-   "ver": "4639a273ab",
-   "size": 172386,
+   "ver": "02f214206a",
+   "size": 172556,
    "file": "packs/mcguffey-s-first-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-fourth-eclectic-reader",
@@ -6376,10 +6376,10 @@
    "series": "麥加菲讀本",
    "series_no": 4,
    "v": 1,
-   "ver": "b150afa7e2",
-   "size": 2016273,
+   "ver": "e7bd05ad44",
+   "size": 2016272,
    "file": "packs/mcguffey-s-fourth-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-second-eclectic-reader",
@@ -6396,14 +6396,14 @@
     "C1": 96.7,
     "C2": 96.7
    },
-   "refined": 8,
+   "refined": 6,
    "genre": "讀本",
    "country": "美國",
    "series": "麥加菲讀本",
    "series_no": 2,
    "v": 1,
-   "ver": "1bc83abfe6",
-   "size": 536484,
+   "ver": "04d82bee93",
+   "size": 536374,
    "file": "packs/mcguffey-s-second-eclectic-reader.json",
    "updated": "2026-12-05"
   },
@@ -6428,10 +6428,10 @@
    "series": "麥加菲讀本",
    "series_no": 6,
    "v": 1,
-   "ver": "d41760f2a6",
-   "size": 4607475,
+   "ver": "f3a69f94db",
+   "size": 4607476,
    "file": "packs/mcguffey-s-sixth-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-third-eclectic-reader",
@@ -6454,10 +6454,10 @@
    "series": "麥加菲讀本",
    "series_no": 3,
    "v": 1,
-   "ver": "6fa0ab6e11",
-   "size": 954466,
+   "ver": "2c7189f3cf",
+   "size": 954437,
    "file": "packs/mcguffey-s-third-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "memoirs-of-sherlock-holmes",
@@ -6480,10 +6480,10 @@
    "series": "福爾摩斯",
    "series_no": 4,
    "v": 1,
-   "ver": "390955444e",
-   "size": 2999212,
+   "ver": "e5dbc8e698",
+   "size": 2999407,
    "file": "packs/memoirs-of-sherlock-holmes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "metamorphosis",
@@ -6504,10 +6504,10 @@
    "genre": "經典",
    "country": "捷克",
    "v": 1,
-   "ver": "a8d05bc366",
-   "size": 840526,
+   "ver": "82210a1448",
+   "size": 840533,
    "file": "packs/metamorphosis.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "mexican-twins",
@@ -6530,10 +6530,10 @@
    "series": "世界雙胞胎",
    "series_no": 5,
    "v": 1,
-   "ver": "c2e8f060a7",
-   "size": 917590,
+   "ver": "115ca1092a",
+   "size": 917412,
    "file": "packs/mexican-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "michael-brother-of-jerry",
@@ -6556,10 +6556,10 @@
    "series": "傑瑞與麥可",
    "series_no": 2,
    "v": 1,
-   "ver": "b90e2813df",
-   "size": 3866598,
+   "ver": "8027d3fa3e",
+   "size": 3866714,
    "file": "packs/michael-brother-of-jerry.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "michael-o-halloran",
@@ -6580,10 +6580,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "31a2fe91e6",
-   "size": 4476591,
+   "ver": "4cefb993f2",
+   "size": 4476955,
    "file": "packs/michael-o-halloran.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mike",
@@ -6606,10 +6606,10 @@
    "series": "史密斯",
    "series_no": 1,
    "v": 1,
-   "ver": "24d89eb814",
-   "size": 4409229,
+   "ver": "a1854522c4",
+   "size": 4409354,
    "file": "packs/mike.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "miss-billy",
@@ -6632,10 +6632,10 @@
    "series": "比莉小姐",
    "series_no": 1,
    "v": 1,
-   "ver": "a170478ec5",
-   "size": 2436623,
+   "ver": "0dbae187fc",
+   "size": 2437088,
    "file": "packs/miss-billy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "miss-billy-married",
@@ -6658,10 +6658,10 @@
    "series": "比莉小姐",
    "series_no": 3,
    "v": 1,
-   "ver": "df892d5e6f",
-   "size": 2958102,
+   "ver": "1030e31475",
+   "size": 2958228,
    "file": "packs/miss-billy-married.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "miss-billy-s-decision",
@@ -6684,10 +6684,10 @@
    "series": "比莉小姐",
    "series_no": 2,
    "v": 1,
-   "ver": "51ced11f69",
-   "size": 2741720,
+   "ver": "314a28dd41",
+   "size": 2741718,
    "file": "packs/miss-billy-s-decision.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "moni-the-goat-boy",
@@ -6708,10 +6708,10 @@
    "genre": "生活",
    "country": "瑞士",
    "v": 1,
-   "ver": "953376cab5",
-   "size": 405081,
+   "ver": "bb1b88a5f8",
+   "size": 405082,
    "file": "packs/moni-the-goat-boy.json",
-   "updated": "2026-11-24"
+   "updated": "2026-12-05"
   },
   {
    "id": "moonfleet",
@@ -6732,10 +6732,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "f1f5674cd5",
-   "size": 3094795,
+   "ver": "81cbbcabae",
+   "size": 3095014,
    "file": "packs/moonfleet.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "moonstone",
@@ -6756,10 +6756,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "12530f6ff8",
-   "size": 7200998,
+   "ver": "4efbb15311",
+   "size": 7201122,
    "file": "packs/moonstone.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "more-english-fairy-tales",
@@ -6782,10 +6782,10 @@
    "series": "英國童話",
    "series_no": 2,
    "v": 1,
-   "ver": "a34d7dae49",
-   "size": 1847539,
+   "ver": "291f48b45d",
+   "size": 1847826,
    "file": "packs/more-english-fairy-tales.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-goose-in-prose",
@@ -6806,10 +6806,10 @@
    "genre": "童話",
    "country": "美國",
    "v": 1,
-   "ver": "a1e9507249",
-   "size": 1870674,
+   "ver": "e257d72ac7",
+   "size": 1871098,
    "file": "packs/mother-goose-in-prose.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-west-wind-how-stories",
@@ -6832,10 +6832,10 @@
    "series": "西風媽媽",
    "series_no": 6,
    "v": 1,
-   "ver": "5bbe8e3b33",
-   "size": 1124715,
+   "ver": "494eee36a3",
+   "size": 1124969,
    "file": "packs/mother-west-wind-how-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-west-wind-s-animal-friends",
@@ -6884,10 +6884,10 @@
    "series": "西風媽媽",
    "series_no": 2,
    "v": 1,
-   "ver": "0c6e595108",
-   "size": 1176846,
+   "ver": "1e225c77de",
+   "size": 1177002,
    "file": "packs/mother-west-wind-s-children.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-west-wind-when-stories",
@@ -6910,10 +6910,10 @@
    "series": "西風媽媽",
    "series_no": 7,
    "v": 1,
-   "ver": "45f9db1920",
-   "size": 1128022,
+   "ver": "202c1fd60e",
+   "size": 1128210,
    "file": "packs/mother-west-wind-when-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-west-wind-where-stories",
@@ -6936,10 +6936,10 @@
    "series": "西風媽媽",
    "series_no": 8,
    "v": 1,
-   "ver": "40d36d07f2",
-   "size": 1191803,
+   "ver": "8d50cff2da",
+   "size": 1191756,
    "file": "packs/mother-west-wind-where-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mother-west-wind-why-stories",
@@ -6988,10 +6988,10 @@
    "series": "漢內",
    "series_no": 3,
    "v": 1,
-   "ver": "a7cc190a62",
-   "size": 4518243,
+   "ver": "85aa121c79",
+   "size": 4520553,
    "file": "packs/mr-standfast.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mrs-dalloway",
@@ -7012,8 +7012,8 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "c065ca0f49",
-   "size": 2410806,
+   "ver": "4cf0bd8bfb",
+   "size": 2410807,
    "file": "packs/mrs-dalloway.json",
    "updated": "2026-12-05"
   },
@@ -7038,10 +7038,10 @@
    "series": "伯吉斯綠野故事",
    "series_no": 2,
    "v": 1,
-   "ver": "30fe268f8a",
-   "size": 1194864,
+   "ver": "96fa67174d",
+   "size": 1194859,
    "file": "packs/mrs-peter-rabbit.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "my-man-jeeves",
@@ -7064,10 +7064,10 @@
    "series": "吉夫斯",
    "series_no": 1,
    "v": 1,
-   "ver": "a941cfe7dd",
-   "size": 1627491,
+   "ver": "ff3a015487",
+   "size": 1627880,
    "file": "packs/my-man-jeeves.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "my-ntonia",
@@ -7088,10 +7088,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "f641645100",
-   "size": 3639967,
+   "ver": "1b8495c213",
+   "size": 3639698,
    "file": "packs/my-ntonia.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mysterious-island",
@@ -7114,10 +7114,10 @@
    "series": "尼莫船長",
    "series_no": 2,
    "v": 1,
-   "ver": "d9d772e4b6",
-   "size": 7809581,
+   "ver": "7c3e52ee15",
+   "size": 7810332,
    "file": "packs/mysterious-island.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "new-chronicles-of-rebecca",
@@ -7140,10 +7140,10 @@
    "series": "蕾貝卡",
    "series_no": 2,
    "v": 1,
-   "ver": "9d8e630ef3",
-   "size": 2215754,
+   "ver": "85d1400fad",
+   "size": 2215857,
    "file": "packs/new-chronicles-of-rebecca.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "new-treasure-seekers",
@@ -7166,10 +7166,10 @@
    "series": "尋寶的孩子們",
    "series_no": 3,
    "v": 1,
-   "ver": "ff4093bde6",
-   "size": 2207970,
+   "ver": "c5bde57729",
+   "size": 2207966,
    "file": "packs/new-treasure-seekers.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "news-from-nowhere",
@@ -7190,10 +7190,10 @@
    "genre": "科幻",
    "country": "英國",
    "v": 1,
-   "ver": "963db51b71",
-   "size": 3097905,
+   "ver": "3869259fc3",
+   "size": 3098053,
    "file": "packs/news-from-nowhere.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "nine-unlikely-tales",
@@ -7214,10 +7214,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "686c961ffd",
-   "size": 1543139,
+   "ver": "df241357e1",
+   "size": 1543149,
    "file": "packs/nine-unlikely-tales.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "nobody-s-boy",
@@ -7234,12 +7234,12 @@
     "C1": 97.4,
     "C2": 97.4
    },
-   "refined": 29,
+   "refined": 32,
    "genre": "生活",
    "country": "法國",
    "v": 1,
-   "ver": "2d0b6402e0",
-   "size": 3321073,
+   "ver": "3fb3511f3e",
+   "size": 3326983,
    "file": "packs/nobody-s-boy.json",
    "updated": "2026-12-05"
   },
@@ -7262,10 +7262,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "0208012cbc",
-   "size": 1885548,
+   "ver": "f188497774",
+   "size": 1885542,
    "file": "packs/notes-from-the-underground.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "o-pioneers",
@@ -7286,10 +7286,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "3b26a18777",
-   "size": 2347068,
+   "ver": "298151de57",
+   "size": 2347048,
    "file": "packs/o-pioneers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "oh-money-money",
@@ -7310,10 +7310,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "faa35f67b3",
-   "size": 2785600,
+   "ver": "d8a57fd4b0",
+   "size": 2785089,
    "file": "packs/oh-money-money.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "old-fashioned-girl",
@@ -7334,10 +7334,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "224fd7a97a",
-   "size": 3687907,
+   "ver": "9f5a55b4f2",
+   "size": 3688476,
    "file": "packs/old-fashioned-girl.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "old-granny-fox",
@@ -7386,10 +7386,10 @@
    "series": "鮑德溫故事",
    "series_no": 4,
    "v": 1,
-   "ver": "52128cc728",
-   "size": 1656957,
+   "ver": "2fcd7ba696",
+   "size": 1656962,
    "file": "packs/old-greek-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "old-mother-west-wind",
@@ -7406,16 +7406,16 @@
     "C1": 96.9,
     "C2": 96.9
    },
-   "refined": 15,
+   "refined": 13,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 1,
    "v": 1,
-   "ver": "470411650a",
-   "size": 782689,
+   "ver": "1f713d4f56",
+   "size": 782447,
    "file": "packs/old-mother-west-wind.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "olive-fairy-book",
@@ -7438,10 +7438,10 @@
    "series": "彩色童話",
    "series_no": 9,
    "v": 1,
-   "ver": "d0841482dd",
-   "size": 3443093,
+   "ver": "b4120c9bd8",
+   "size": 3443099,
    "file": "packs/olive-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "oliver-twist",
@@ -7462,10 +7462,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "7eb39c8c75",
-   "size": 6228025,
+   "ver": "5340696872",
+   "size": 6228431,
    "file": "packs/oliver-twist.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "orange-fairy-book",
@@ -7488,10 +7488,10 @@
    "series": "彩色童話",
    "series_no": 8,
    "v": 1,
-   "ver": "eefcda40df",
-   "size": 3693383,
+   "ver": "0a0ac2e216",
+   "size": 3693376,
    "file": "packs/orange-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "oswald-bastable-and-others",
@@ -7514,10 +7514,10 @@
    "series": "尋寶的孩子們",
    "series_no": 4,
    "v": 1,
-   "ver": "375d45d972",
-   "size": 2414202,
+   "ver": "2c062c6390",
+   "size": 2414561,
    "file": "packs/oswald-bastable-and-others.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ozma-of-oz",
@@ -7540,10 +7540,10 @@
    "series": "綠野仙蹤",
    "series_no": 3,
    "v": 1,
-   "ver": "974b775eb7",
-   "size": 1627944,
+   "ver": "0fd164f847",
+   "size": 1628152,
    "file": "packs/ozma-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "patchwork-girl-of-oz",
@@ -7566,10 +7566,10 @@
    "series": "綠野仙蹤",
    "series_no": 7,
    "v": 1,
-   "ver": "caec4bcfff",
-   "size": 2263834,
+   "ver": "ca140f62de",
+   "size": 2264028,
    "file": "packs/patchwork-girl-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pathfinder",
@@ -7592,10 +7592,10 @@
    "series": "皮襪子故事",
    "series_no": 3,
    "v": 1,
-   "ver": "e4be9358af",
-   "size": 6229230,
+   "ver": "d1f9bafbce",
+   "size": 6229228,
    "file": "packs/pathfinder.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "patty-at-home",
@@ -7618,10 +7618,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 2,
    "v": 1,
-   "ver": "541ecfa5f2",
-   "size": 1883888,
+   "ver": "356029394a",
+   "size": 1883889,
    "file": "packs/patty-at-home.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "patty-fairfield",
@@ -7644,10 +7644,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 1,
    "v": 1,
-   "ver": "bd5353d810",
-   "size": 1791862,
+   "ver": "392fa191f5",
+   "size": 1791058,
    "file": "packs/patty-fairfield.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "patty-in-the-city",
@@ -7670,10 +7670,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 3,
    "v": 1,
-   "ver": "dc3298065f",
-   "size": 2075713,
+   "ver": "3574b49cb8",
+   "size": 2075901,
    "file": "packs/patty-in-the-city.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "patty-s-summer-days",
@@ -7696,10 +7696,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 4,
    "v": 1,
-   "ver": "94aa76cce2",
-   "size": 2300879,
+   "ver": "9c9dec7dd3",
+   "size": 2301021,
    "file": "packs/patty-s-summer-days.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pellucidar",
@@ -7722,10 +7722,10 @@
    "series": "佩魯西達",
    "series_no": 2,
    "v": 1,
-   "ver": "ad314c0b5c",
-   "size": 2250110,
+   "ver": "9ddc8ead67",
+   "size": 2250260,
    "file": "packs/pellucidar.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "persuasion",
@@ -7746,10 +7746,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "ca8ab81e77",
-   "size": 3176822,
+   "ver": "bb0735eec1",
+   "size": 3177698,
    "file": "packs/persuasion.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "peter-pan-in-kensington-gardens",
@@ -7771,10 +7771,10 @@
    "country": "英國",
    "series": "彼得潘",
    "v": 1,
-   "ver": "bc95c75be1",
-   "size": 606446,
+   "ver": "7f52e5157b",
+   "size": 606444,
    "file": "packs/peter-pan-in-kensington-gardens.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "phantom-of-the-opera",
@@ -7795,10 +7795,10 @@
    "genre": "驚悚",
    "country": "法國",
    "v": 1,
-   "ver": "103eabba19",
-   "size": 3101622,
+   "ver": "25dde2962c",
+   "size": 3101537,
    "file": "packs/phantom-of-the-opera.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "phil-the-fiddler",
@@ -7819,10 +7819,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "6e9a02dba8",
-   "size": 1809978,
+   "ver": "3a199784d8",
+   "size": 1809509,
    "file": "packs/phil-the-fiddler.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "phoenix-and-the-carpet",
@@ -7845,10 +7845,10 @@
    "series": "沙精",
    "series_no": 2,
    "v": 1,
-   "ver": "4795b02746",
-   "size": 2052335,
+   "ver": "3d3314c9c8",
+   "size": 2052333,
    "file": "packs/phoenix-and-the-carpet.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "phronsie-pepper",
@@ -7871,10 +7871,10 @@
    "series": "五個小胡椒",
    "series_no": 4,
    "v": 1,
-   "ver": "7c5bbb6088",
-   "size": 2722295,
+   "ver": "60299248d7",
+   "size": 2722019,
    "file": "packs/phronsie-pepper.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pickwick-papers",
@@ -7895,10 +7895,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "e2d4999c24",
-   "size": 10657904,
+   "ver": "df1635136f",
+   "size": 10659127,
    "file": "packs/pickwick-papers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "picture-of-dorian-gray",
@@ -7945,10 +7945,10 @@
    "series": "彩色童話",
    "series_no": 3.6,
    "v": 1,
-   "ver": "ace291aeca",
-   "size": 3757814,
+   "ver": "5e0b9390db",
+   "size": 3758207,
    "file": "packs/pink-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pioneers",
@@ -7971,10 +7971,10 @@
    "series": "皮襪子故事",
    "series_no": 4,
    "v": 1,
-   "ver": "a7b707a024",
-   "size": 6465243,
+   "ver": "320a3c76db",
+   "size": 6465634,
    "file": "packs/pioneers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "poison-belt",
@@ -7997,10 +7997,10 @@
    "series": "查林傑教授",
    "series_no": 2,
    "v": 1,
-   "ver": "9c2fc6c09a",
-   "size": 1093593,
+   "ver": "a63b7a70c0",
+   "size": 1094026,
    "file": "packs/poison-belt.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pollyanna-grows-up",
@@ -8023,10 +8023,10 @@
    "series": "波麗安娜",
    "series_no": 2,
    "v": 1,
-   "ver": "e105a50cc4",
-   "size": 2791991,
+   "ver": "17515e0df4",
+   "size": 2791989,
    "file": "packs/pollyanna-grows-up.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "prairie",
@@ -8049,10 +8049,10 @@
    "series": "皮襪子故事",
    "series_no": 5,
    "v": 1,
-   "ver": "0a355ed024",
-   "size": 6376493,
+   "ver": "bb8b15ef50",
+   "size": 6376508,
    "file": "packs/prairie.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pride-and-prejudice",
@@ -8073,10 +8073,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "17e1c6476a",
-   "size": 5009969,
+   "ver": "1a6fc23f15",
+   "size": 5009978,
    "file": "packs/pride-and-prejudice.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "princess-and-curdie",
@@ -8099,10 +8099,10 @@
    "series": "公主與哥布林",
    "series_no": 2,
    "v": 1,
-   "ver": "02c9c4ba14",
-   "size": 2476389,
+   "ver": "1532be1f71",
+   "size": 2476768,
    "file": "packs/princess-and-curdie.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "princess-and-goblin",
@@ -8125,10 +8125,10 @@
    "series": "公主與哥布林",
    "series_no": 1,
    "v": 1,
-   "ver": "6e0f3e4373",
-   "size": 2202695,
+   "ver": "c638578a3e",
+   "size": 2202638,
    "file": "packs/princess-and-goblin.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "princess-of-mars",
@@ -8151,10 +8151,10 @@
    "series": "火星",
    "series_no": 1,
    "v": 1,
-   "ver": "8aa9deb269",
-   "size": 3000774,
+   "ver": "b9d92c6cfc",
+   "size": 3000779,
    "file": "packs/princess-of-mars.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "prisoner-of-zenda",
@@ -8177,10 +8177,10 @@
    "series": "曾達的囚徒",
    "series_no": 1,
    "v": 1,
-   "ver": "be40bf9e81",
-   "size": 2028845,
+   "ver": "9d7cc24114",
+   "size": 2029019,
    "file": "packs/prisoner-of-zenda.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "psmith-in-the-city",
@@ -8203,10 +8203,10 @@
    "series": "史密斯",
    "series_no": 2,
    "v": 1,
-   "ver": "d68113a580",
-   "size": 2316263,
+   "ver": "99661d61d1",
+   "size": 2316441,
    "file": "packs/psmith-in-the-city.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "psmith-journalist",
@@ -8229,10 +8229,10 @@
    "series": "史密斯",
    "series_no": 3,
    "v": 1,
-   "ver": "8b9fedeebd",
-   "size": 2381219,
+   "ver": "621f27b77a",
+   "size": 2381222,
    "file": "packs/psmith-journalist.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "puck-of-pook-s-hill",
@@ -8255,10 +8255,10 @@
    "series": "普克山的精靈",
    "series_no": 1,
    "v": 1,
-   "ver": "6b0da3c33e",
-   "size": 1798948,
+   "ver": "15f621cb6c",
+   "size": 1799118,
    "file": "packs/puck-of-pook-s-hill.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "puritan-twins",
@@ -8281,10 +8281,10 @@
    "series": "世界雙胞胎",
    "series_no": 13,
    "v": 1,
-   "ver": "0190172ac6",
-   "size": 953652,
+   "ver": "e0f6b8e2c3",
+   "size": 953654,
    "file": "packs/puritan-twins.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "racketty-packetty-house",
@@ -8305,10 +8305,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "4e37fccc00",
-   "size": 370749,
+   "ver": "769562c400",
+   "size": 370919,
    "file": "packs/racketty-packetty-house.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "raffles-further-adventures-of-the-amateu",
@@ -8331,10 +8331,10 @@
    "series": "萊佛士",
    "series_no": 2,
    "v": 1,
-   "ver": "22a59b9395",
-   "size": 1878774,
+   "ver": "b961797356",
+   "size": 1878951,
    "file": "packs/raffles-further-adventures-of-the-amateu.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ragged-dick",
@@ -8357,10 +8357,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 1,
    "v": 1,
-   "ver": "2742286a8c",
-   "size": 1989258,
+   "ver": "a9a3943b97",
+   "size": 1989196,
    "file": "packs/ragged-dick.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "raggedy-andy-stories",
@@ -8383,10 +8383,10 @@
    "series": "布娃娃",
    "series_no": 2,
    "v": 1,
-   "ver": "ba36140b01",
-   "size": 639125,
+   "ver": "15ce788ea7",
+   "size": 639040,
    "file": "packs/raggedy-andy-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "raggedy-ann-stories",
@@ -8409,10 +8409,10 @@
    "series": "布娃娃",
    "series_no": 1,
    "v": 1,
-   "ver": "eadeb2a63d",
-   "size": 704209,
+   "ver": "12f5ff069e",
+   "size": 703793,
    "file": "packs/raggedy-ann-stories.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "rainbow-trail",
@@ -8435,10 +8435,10 @@
    "series": "紫艾草",
    "series_no": 2,
    "v": 1,
-   "ver": "2e00e41bcc",
-   "size": 3408217,
+   "ver": "c424364197",
+   "size": 3408388,
    "file": "packs/rainbow-trail.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rainbow-valley",
@@ -8461,10 +8461,10 @@
    "series": "清秀佳人",
    "series_no": 6,
    "v": 1,
-   "ver": "6abc1b8471",
-   "size": 3125818,
+   "ver": "23f1805481",
+   "size": 3125825,
    "file": "packs/rainbow-valley.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rebecca-of-sunnybrook-farm",
@@ -8487,10 +8487,10 @@
    "series": "蕾貝卡",
    "series_no": 1,
    "v": 1,
-   "ver": "5dee8d516c",
-   "size": 3076506,
+   "ver": "d3224e7f19",
+   "size": 3076939,
    "file": "packs/rebecca-of-sunnybrook-farm.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "red-fairy-book",
@@ -8513,10 +8513,10 @@
    "series": "彩色童話",
    "series_no": 2,
    "v": 1,
-   "ver": "a9e6dbe4e1",
-   "size": 4312741,
+   "ver": "670ea338f8",
+   "size": 4312941,
    "file": "packs/red-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "red-thumb-mark",
@@ -8539,10 +8539,10 @@
    "series": "桑代克醫生",
    "series_no": 1,
    "v": 1,
-   "ver": "8b48e44ea1",
-   "size": 2666804,
+   "ver": "aeda795c2d",
+   "size": 2666659,
    "file": "packs/red-thumb-mark.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "return-of-sherlock-holmes",
@@ -8565,10 +8565,10 @@
    "series": "福爾摩斯",
    "series_no": 6,
    "v": 1,
-   "ver": "62a8b1c8ad",
-   "size": 3694645,
+   "ver": "287a22017b",
+   "size": 3694834,
    "file": "packs/return-of-sherlock-holmes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "return-of-tarzan",
@@ -8591,10 +8591,10 @@
    "series": "泰山",
    "series_no": 2,
    "v": 1,
-   "ver": "7ac335d016",
-   "size": 3558329,
+   "ver": "8fe7030fb8",
+   "size": 3558180,
    "file": "packs/return-of-tarzan.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rewards-and-fairies",
@@ -8617,10 +8617,10 @@
    "series": "普克山的精靈",
    "series_no": 2,
    "v": 1,
-   "ver": "6664e00d03",
-   "size": 2207747,
+   "ver": "6650b6b36d",
+   "size": 2208266,
    "file": "packs/rewards-and-fairies.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "rico-and-wiseli",
@@ -8637,14 +8637,14 @@
     "C1": 97.2,
     "C2": 97.3
    },
-   "refined": 0,
+   "refined": 10,
    "genre": "生活",
    "country": "瑞士",
    "v": 1,
-   "ver": "a2ed34e2fa",
-   "size": 2539240,
+   "ver": "8b9d7e4058",
+   "size": 2553971,
    "file": "packs/rico-and-wiseli.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "riders-of-the-purple-sage",
@@ -8667,10 +8667,10 @@
    "series": "紫艾草",
    "series_no": 1,
    "v": 1,
-   "ver": "6038e78faa",
-   "size": 3757395,
+   "ver": "3530e11956",
+   "size": 3757399,
    "file": "packs/riders-of-the-purple-sage.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rilla-of-ingleside",
@@ -8693,10 +8693,10 @@
    "series": "清秀佳人",
    "series_no": 8,
    "v": 1,
-   "ver": "260bf7fe1b",
-   "size": 3917672,
+   "ver": "ed98d71ab8",
+   "size": 3917857,
    "file": "packs/rilla-of-ingleside.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rinkitink-in-oz",
@@ -8719,10 +8719,10 @@
    "series": "綠野仙蹤",
    "series_no": 10,
    "v": 1,
-   "ver": "0e45c8b94f",
-   "size": 2129421,
+   "ver": "d6ecb6bfa0",
+   "size": 2129595,
    "file": "packs/rinkitink-in-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "road-to-oz",
@@ -8745,10 +8745,10 @@
    "series": "綠野仙蹤",
    "series_no": 5,
    "v": 1,
-   "ver": "e83f5c7752",
-   "size": 1750204,
+   "ver": "05f6659715",
+   "size": 1750172,
    "file": "packs/road-to-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rob-roy",
@@ -8771,10 +8771,10 @@
    "series": "威佛利小說",
    "series_no": 2,
    "v": 1,
-   "ver": "b3a517c905",
-   "size": 6145363,
+   "ver": "98188eba24",
+   "size": 6144620,
    "file": "packs/rob-roy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "robinson-crusoe",
@@ -8795,10 +8795,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "9c889fd2b0",
-   "size": 4194087,
+   "ver": "cbc8b5d33f",
+   "size": 4194255,
    "file": "packs/robinson-crusoe.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "robur-the-conqueror",
@@ -8821,10 +8821,10 @@
    "series": "羅比爾",
    "series_no": 1,
    "v": 1,
-   "ver": "4393e1315f",
-   "size": 2276569,
+   "ver": "4138f4b384",
+   "size": 2277101,
    "file": "packs/robur-the-conqueror.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rose-in-bloom",
@@ -8847,10 +8847,10 @@
    "series": "八個表兄弟",
    "series_no": 2,
    "v": 1,
-   "ver": "0a25c94f99",
-   "size": 3594258,
+   "ver": "89d4502a8d",
+   "size": 3594450,
    "file": "packs/rose-in-bloom.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rough-and-ready",
@@ -8873,10 +8873,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 4,
    "v": 1,
-   "ver": "9854c5cbad",
-   "size": 1968976,
+   "ver": "41921d115f",
+   "size": 1968953,
    "file": "packs/rough-and-ready.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "round-the-moon",
@@ -8925,10 +8925,10 @@
    "series": "羅孚男孩",
    "series_no": 1,
    "v": 1,
-   "ver": "1b7e5156f1",
-   "size": 1985313,
+   "ver": "6ce641ba5b",
+   "size": 1984974,
    "file": "packs/rover-boys-at-school.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-in-the-jungle",
@@ -8951,10 +8951,10 @@
    "series": "羅孚男孩",
    "series_no": 3,
    "v": 1,
-   "ver": "0b3efe23bb",
-   "size": 1904940,
+   "ver": "c27c0e214c",
+   "size": 1904943,
    "file": "packs/rover-boys-in-the-jungle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-in-the-mountains",
@@ -8977,10 +8977,10 @@
    "series": "羅孚男孩",
    "series_no": 6,
    "v": 1,
-   "ver": "c1d2ce45eb",
-   "size": 1997563,
+   "ver": "5a49227586",
+   "size": 1997625,
    "file": "packs/rover-boys-in-the-mountains.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-on-the-great-lakes",
@@ -9003,10 +9003,10 @@
    "series": "羅孚男孩",
    "series_no": 5,
    "v": 1,
-   "ver": "2a2561096d",
-   "size": 1913357,
+   "ver": "aca3873ba0",
+   "size": 1913651,
    "file": "packs/rover-boys-on-the-great-lakes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-on-the-ocean",
@@ -9029,10 +9029,10 @@
    "series": "羅孚男孩",
    "series_no": 2,
    "v": 1,
-   "ver": "15f650aecc",
-   "size": 1855863,
+   "ver": "b9ca83d3b9",
+   "size": 1856080,
    "file": "packs/rover-boys-on-the-ocean.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-out-west",
@@ -9055,10 +9055,10 @@
    "series": "羅孚男孩",
    "series_no": 4,
    "v": 1,
-   "ver": "65882a94ee",
-   "size": 1986868,
+   "ver": "b526cd8bc1",
+   "size": 1986944,
    "file": "packs/rover-boys-out-west.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rufus-and-rose",
@@ -9081,10 +9081,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 6,
    "v": 1,
-   "ver": "633add4423",
-   "size": 1869165,
+   "ver": "488a86013a",
+   "size": 1869196,
    "file": "packs/rufus-and-rose.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rupert-of-hentzau",
@@ -9107,10 +9107,10 @@
    "series": "曾達的囚徒",
    "series_no": 2,
    "v": 1,
-   "ver": "cde633e5b0",
-   "size": 2945998,
+   "ver": "099fd4ea22",
+   "size": 2946115,
    "file": "packs/rupert-of-hentzau.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sammie-and-susie-littletail",
@@ -9127,16 +9127,16 @@
     "C1": 96.2,
     "C2": 96.3
    },
-   "refined": 26,
+   "refined": 20,
    "genre": "動物",
    "country": "美國",
    "series": "睡前故事",
    "series_no": 1,
    "v": 1,
-   "ver": "2f152b6d5f",
-   "size": 1395927,
+   "ver": "916c94b0f3",
+   "size": 1396581,
    "file": "packs/sammie-and-susie-littletail.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sara-crewe",
@@ -9157,10 +9157,10 @@
    "genre": "少女",
    "country": "英國",
    "v": 1,
-   "ver": "827dc06d12",
-   "size": 592697,
+   "ver": "e8259f00b8",
+   "size": 592695,
    "file": "packs/sara-crewe.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "scarecrow-of-oz",
@@ -9183,10 +9183,10 @@
    "series": "綠野仙蹤",
    "series_no": 9,
    "v": 1,
-   "ver": "609fb9da3c",
-   "size": 1914982,
+   "ver": "8432e731df",
+   "size": 1915174,
    "file": "packs/scarecrow-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "scarlet-pimpernel",
@@ -9209,10 +9209,10 @@
    "series": "紅花俠",
    "series_no": 1,
    "v": 1,
-   "ver": "6a1c40595e",
-   "size": 3482963,
+   "ver": "f8232be282",
+   "size": 3482952,
    "file": "packs/scarlet-pimpernel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "scotch-twins",
@@ -9235,10 +9235,10 @@
    "series": "世界雙胞胎",
    "series_no": 9,
    "v": 1,
-   "ver": "1e9bee6136",
-   "size": 1218759,
+   "ver": "38d18117dd",
+   "size": 1218764,
    "file": "packs/scotch-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sea-fairies",
@@ -9261,10 +9261,10 @@
    "series": "小崔特",
    "series_no": 1,
    "v": 1,
-   "ver": "7536874c56",
-   "size": 1764497,
+   "ver": "5403f2603b",
+   "size": 1764183,
    "file": "packs/sea-fairies.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "second-jungle-book",
@@ -9287,10 +9287,10 @@
    "series": "叢林奇譚",
    "series_no": 2,
    "v": 1,
-   "ver": "e8711446cd",
-   "size": 2110657,
+   "ver": "0ea9c9a8f7",
+   "size": 2110973,
    "file": "packs/second-jungle-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sense-and-sensibility",
@@ -9311,10 +9311,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "0dcde1f9c0",
-   "size": 4804651,
+   "ver": "97eedff2df",
+   "size": 4804785,
    "file": "packs/sense-and-sensibility.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "she",
@@ -9337,10 +9337,10 @@
    "series": "她",
    "series_no": 1,
    "v": 1,
-   "ver": "faf716201e",
-   "size": 4183783,
+   "ver": "879bc0caff",
+   "size": 4183238,
    "file": "packs/she.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "siddhartha",
@@ -9361,10 +9361,10 @@
    "genre": "經典",
    "country": "德國",
    "v": 1,
-   "ver": "cc3b222c57",
-   "size": 1495360,
+   "ver": "5fc43a41a7",
+   "size": 1494948,
    "file": "packs/siddhartha.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "sign-of-the-four",
@@ -9387,10 +9387,10 @@
    "series": "福爾摩斯",
    "series_no": 2,
    "v": 1,
-   "ver": "daba177a1e",
-   "size": 1629817,
+   "ver": "fb38f7403d",
+   "size": 1629535,
    "file": "packs/sign-of-the-four.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sink-or-swim",
@@ -9411,10 +9411,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "df94b6aa6e",
-   "size": 2698546,
+   "ver": "065c356ed3",
+   "size": 2699172,
    "file": "packs/sink-or-swim.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sir-nigel",
@@ -9437,10 +9437,10 @@
    "series": "白色兵團",
    "series_no": 2,
    "v": 1,
-   "ver": "b3c5212ed5",
-   "size": 4593662,
+   "ver": "7c87198af4",
+   "size": 4593444,
    "file": "packs/sir-nigel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sky-island",
@@ -9463,10 +9463,10 @@
    "series": "小崔特",
    "series_no": 2,
    "v": 1,
-   "ver": "b48ab01586",
-   "size": 2297064,
+   "ver": "bfcff07bb8",
+   "size": 2297235,
    "file": "packs/sky-island.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "skylark-of-space",
@@ -9489,10 +9489,10 @@
    "series": "雲雀號",
    "series_no": 1,
    "v": 1,
-   "ver": "9463669786",
-   "size": 3206396,
+   "ver": "47c263fd9a",
+   "size": 3206711,
    "file": "packs/skylark-of-space.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "something-new",
@@ -9515,10 +9515,10 @@
    "series": "布蘭丁斯城堡",
    "series_no": 1,
    "v": 1,
-   "ver": "ea2569f265",
-   "size": 2627256,
+   "ver": "9e1f3d56df",
+   "size": 2627254,
    "file": "packs/something-new.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "son-of-tarzan",
@@ -9541,10 +9541,10 @@
    "series": "泰山",
    "series_no": 4,
    "v": 1,
-   "ver": "9f0f1ea7f1",
-   "size": 3792491,
+   "ver": "98ac851dc6",
+   "size": 3792555,
    "file": "packs/son-of-tarzan.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sorrows-of-young-werther",
@@ -9565,10 +9565,10 @@
    "genre": "經典",
    "country": "德國",
    "v": 1,
-   "ver": "086f206190",
-   "size": 1723886,
+   "ver": "30a93b902b",
+   "size": 1724065,
    "file": "packs/sorrows-of-young-werther.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "spartan-twins",
@@ -9617,10 +9617,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 2,
    "v": 1,
-   "ver": "7a9451bf4c",
-   "size": 3504868,
+   "ver": "a8edfb769f",
+   "size": 3505509,
    "file": "packs/spirit-of-the-border.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "stories-polly-pepper-told",
@@ -9643,10 +9643,10 @@
    "series": "五個小胡椒",
    "series_no": 5,
    "v": 1,
-   "ver": "8a935b2afe",
-   "size": 2905153,
+   "ver": "a0c3625a5a",
+   "size": 2904827,
    "file": "packs/stories-polly-pepper-told.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "story-girl",
@@ -9669,10 +9669,10 @@
    "series": "說故事的女孩",
    "series_no": 1,
    "v": 1,
-   "ver": "eedc8a21a8",
-   "size": 3254943,
+   "ver": "9345fb8dea",
+   "size": 3254866,
    "file": "packs/story-girl.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "story-of-doctor-dolittle",
@@ -9745,10 +9745,10 @@
    "series": "鮑德溫故事",
    "series_no": 6,
    "v": 1,
-   "ver": "ddc60e5256",
-   "size": 2775956,
+   "ver": "7fb0146d3c",
+   "size": 2775955,
    "file": "packs/story-of-siegfried.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "story-of-the-amulet",
@@ -9771,10 +9771,10 @@
    "series": "沙精",
    "series_no": 3,
    "v": 1,
-   "ver": "64d8f34329",
-   "size": 2254667,
+   "ver": "5bb64d5713",
+   "size": 2254886,
    "file": "packs/story-of-the-amulet.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "story-of-the-treasure-seekers",
@@ -9821,10 +9821,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "74fc036247",
-   "size": 2194710,
+   "ver": "6b750c2074",
+   "size": 2194756,
    "file": "packs/struggling-upward.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "study-in-scarlet",
@@ -9847,10 +9847,10 @@
    "series": "福爾摩斯",
    "series_no": 1,
    "v": 1,
-   "ver": "e5d2a202b2",
-   "size": 1779838,
+   "ver": "e9533547a5",
+   "size": 1779835,
    "file": "packs/study-in-scarlet.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "sunshine-sketches-of-a-little-town",
@@ -9871,10 +9871,10 @@
    "genre": "幽默",
    "country": "加拿大",
    "v": 1,
-   "ver": "2387d7730e",
-   "size": 2182604,
+   "ver": "29c2cc3031",
+   "size": 2182607,
    "file": "packs/sunshine-sketches-of-a-little-town.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "swiss-family-robinson",
@@ -9895,10 +9895,10 @@
    "genre": "冒險",
    "country": "瑞士",
    "v": 1,
-   "ver": "e4a715493e",
-   "size": 1136381,
+   "ver": "dae4d125ad",
+   "size": 1136722,
    "file": "packs/swiss-family-robinson.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "swiss-twins",
@@ -9921,10 +9921,10 @@
    "series": "世界雙胞胎",
    "series_no": 11,
    "v": 1,
-   "ver": "6c5b8f42d8",
-   "size": 694026,
+   "ver": "99bbc13db2",
+   "size": 694012,
    "file": "packs/swiss-twins.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "tale-of-two-cities",
@@ -9945,10 +9945,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "f125e6f0d7",
-   "size": 5222108,
+   "ver": "647e990dcd",
+   "size": 5223035,
    "file": "packs/tale-of-two-cities.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tales-from-shakespeare",
@@ -9995,10 +9995,10 @@
    "series": "威佛利小說",
    "series_no": 3,
    "v": 1,
-   "ver": "c9062c2b1f",
-   "size": 4785628,
+   "ver": "0d6749c628",
+   "size": 4785799,
    "file": "packs/talisman.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tanglewood-tales",
@@ -10021,10 +10021,10 @@
    "series": "霍桑神話",
    "series_no": 2,
    "v": 1,
-   "ver": "720ae0c01d",
-   "size": 2411426,
+   "ver": "2bf7dde72a",
+   "size": 2411604,
    "file": "packs/tanglewood-tales.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tarzan-and-the-golden-lion",
@@ -10047,10 +10047,10 @@
    "series": "泰山",
    "series_no": 9,
    "v": 1,
-   "ver": "d69c361887",
-   "size": 3139420,
+   "ver": "8df1c7a6db",
+   "size": 3139612,
    "file": "packs/tarzan-and-the-golden-lion.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tarzan-and-the-jewels-of-opar",
@@ -10073,10 +10073,10 @@
    "series": "泰山",
    "series_no": 5,
    "v": 1,
-   "ver": "e13a904ae6",
-   "size": 2897073,
+   "ver": "0dd3566015",
+   "size": 2897091,
    "file": "packs/tarzan-and-the-jewels-of-opar.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tarzan-of-the-apes",
@@ -10099,10 +10099,10 @@
    "series": "泰山",
    "series_no": 1,
    "v": 1,
-   "ver": "636ff9be67",
-   "size": 3558094,
+   "ver": "9d4737debe",
+   "size": 3557957,
    "file": "packs/tarzan-of-the-apes.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tarzan-the-terrible",
@@ -10125,10 +10125,10 @@
    "series": "泰山",
    "series_no": 8,
    "v": 1,
-   "ver": "f11a0304b8",
-   "size": 3807446,
+   "ver": "c95338ca0d",
+   "size": 3807483,
    "file": "packs/tarzan-the-terrible.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tarzan-the-untamed",
@@ -10151,10 +10151,10 @@
    "series": "泰山",
    "series_no": 7,
    "v": 1,
-   "ver": "cd2c6509f8",
-   "size": 4336910,
+   "ver": "457a796c74",
+   "size": 4336671,
    "file": "packs/tarzan-the-untamed.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "teeth-of-the-tiger",
@@ -10177,10 +10177,10 @@
    "series": "亞森・羅蘋",
    "series_no": 7,
    "v": 1,
-   "ver": "c2c5f3d79a",
-   "size": 4274916,
+   "ver": "28298e4fdc",
+   "size": 4275142,
    "file": "packs/teeth-of-the-tiger.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "ten-years-later",
@@ -10203,10 +10203,10 @@
    "series": "三劍客",
    "series_no": 4,
    "v": 1,
-   "ver": "5d77d1bec6",
-   "size": 6821238,
+   "ver": "23c97b854d",
+   "size": 6821414,
    "file": "packs/ten-years-later.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "thief-in-the-night",
@@ -10229,10 +10229,10 @@
    "series": "萊佛士",
    "series_no": 3,
    "v": 1,
-   "ver": "67444fa33c",
-   "size": 2201713,
+   "ver": "c41faec5d7",
+   "size": 2201709,
    "file": "packs/thief-in-the-night.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "thirty-nine-steps",
@@ -10255,10 +10255,10 @@
    "series": "漢內",
    "series_no": 1,
    "v": 1,
-   "ver": "0182dd3f3c",
-   "size": 1525442,
+   "ver": "ce666fb805",
+   "size": 1525590,
    "file": "packs/thirty-nine-steps.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "id": "three-men-in-a-boat",
@@ -10281,10 +10281,10 @@
    "series": "三人同舟",
    "series_no": 1,
    "v": 1,
-   "ver": "0c5d17b952",
-   "size": 2563217,
+   "ver": "13105f10e7",
+   "size": 2563350,
    "file": "packs/three-men-in-a-boat.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "three-men-on-the-bummel",
@@ -10307,10 +10307,10 @@
    "series": "三人同舟",
    "series_no": 2,
    "v": 1,
-   "ver": "adcb5a42de",
-   "size": 2410847,
+   "ver": "419cab5782",
+   "size": 2411583,
    "file": "packs/three-men-on-the-bummel.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "three-musketeers",
@@ -10333,10 +10333,10 @@
    "series": "三劍客",
    "series_no": 1,
    "v": 1,
-   "ver": "72af2c4181",
-   "size": 8076823,
+   "ver": "b7e8672842",
+   "size": 8076929,
    "file": "packs/three-musketeers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "thuvia-maid-of-mars",
@@ -10385,10 +10385,10 @@
    "series": "綠野仙蹤",
    "series_no": 8,
    "v": 1,
-   "ver": "b1c3f7203a",
-   "size": 2010015,
+   "ver": "d959789ff6",
+   "size": 2010266,
    "file": "packs/tik-tok-of-oz.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tin-woodman-of-oz",
@@ -10435,10 +10435,10 @@
    "genre": "冒險",
    "country": "美國",
    "v": 1,
-   "ver": "143188c484",
-   "size": 1993994,
+   "ver": "bdf7ecac72",
+   "size": 1994506,
    "file": "packs/toby-tyler.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-brown-s-school-days",
@@ -10459,10 +10459,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "addade6fbd",
-   "size": 3881216,
+   "ver": "058abea3c8",
+   "size": 3882058,
    "file": "packs/tom-brown-s-school-days.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-sawyer-abroad",
@@ -10485,10 +10485,10 @@
    "series": "湯姆歷險記",
    "series_no": 3,
    "v": 1,
-   "ver": "b83a3ef722",
-   "size": 1212932,
+   "ver": "17f4d235f1",
+   "size": 1212933,
    "file": "packs/tom-sawyer-abroad.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-sawyer-detective",
@@ -10511,10 +10511,10 @@
    "series": "湯姆歷險記",
    "series_no": 4,
    "v": 1,
-   "ver": "d9468ee139",
-   "size": 872065,
+   "ver": "48337897dc",
+   "size": 871168,
    "file": "packs/tom-sawyer-detective.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-among-the-diamond-makers",
@@ -10537,10 +10537,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 7,
    "v": 1,
-   "ver": "21f50133de",
-   "size": 1751078,
+   "ver": "6658c70ce3",
+   "size": 1751098,
    "file": "packs/tom-swift-among-the-diamond-makers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-air-glider",
@@ -10563,10 +10563,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 12,
    "v": 1,
-   "ver": "3982b8c92f",
-   "size": 1790475,
+   "ver": "23550e1918",
+   "size": 1790698,
    "file": "packs/tom-swift-and-his-air-glider.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-airship",
@@ -10589,10 +10589,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 3,
    "v": 1,
-   "ver": "29fd416bcd",
-   "size": 1841474,
+   "ver": "472c402f45",
+   "size": 1841436,
    "file": "packs/tom-swift-and-his-airship.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-electric-rifle",
@@ -10641,10 +10641,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 5,
    "v": 1,
-   "ver": "9268db8120",
-   "size": 1829456,
+   "ver": "0e907bcb0f",
+   "size": 1829625,
    "file": "packs/tom-swift-and-his-electric-runabout.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-motor-boat",
@@ -10667,10 +10667,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 2,
    "v": 1,
-   "ver": "836ec09760",
-   "size": 1812970,
+   "ver": "47c45ebb44",
+   "size": 1812298,
    "file": "packs/tom-swift-and-his-motor-boat.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-motor-cycle",
@@ -10693,10 +10693,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 1,
    "v": 1,
-   "ver": "c3fdcdf687",
-   "size": 1745419,
+   "ver": "65555f1ce7",
+   "size": 1745526,
    "file": "packs/tom-swift-and-his-motor-cycle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-sky-racer",
@@ -10719,10 +10719,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 9,
    "v": 1,
-   "ver": "65d511ff5d",
-   "size": 1736070,
+   "ver": "18a938b212",
+   "size": 1736068,
    "file": "packs/tom-swift-and-his-sky-racer.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-submarine-boat",
@@ -10745,10 +10745,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 4,
    "v": 1,
-   "ver": "de05aa4924",
-   "size": 1890346,
+   "ver": "d5a4bff048",
+   "size": 1890706,
    "file": "packs/tom-swift-and-his-submarine-boat.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-and-his-wireless-message",
@@ -10771,10 +10771,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 6,
    "v": 1,
-   "ver": "2faee8ed0d",
-   "size": 1773207,
+   "ver": "d9f5c61630",
+   "size": 1773612,
    "file": "packs/tom-swift-and-his-wireless-message.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-in-the-caves-of-ice",
@@ -10797,10 +10797,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 8,
    "v": 1,
-   "ver": "9a70bb3519",
-   "size": 1788443,
+   "ver": "e42e79d4dc",
+   "size": 1789011,
    "file": "packs/tom-swift-in-the-caves-of-ice.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "tom-swift-in-the-city-of-gold",
@@ -10823,10 +10823,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 11,
    "v": 1,
-   "ver": "c06102b383",
-   "size": 1845133,
+   "ver": "c358b84a32",
+   "size": 1845013,
    "file": "packs/tom-swift-in-the-city-of-gold.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "trent-s-last-case",
@@ -10847,10 +10847,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "448cd276a9",
-   "size": 2756512,
+   "ver": "db2e2d9e3a",
+   "size": 2756688,
    "file": "packs/trent-s-last-case.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "turn-of-the-screw",
@@ -10897,10 +10897,10 @@
    "series": "尼莫船長",
    "series_no": 1,
    "v": 1,
-   "ver": "c7bac28074",
-   "size": 4370136,
+   "ver": "74fc8b5819",
+   "size": 4370110,
    "file": "packs/twenty-thousand-leagues-under-the-sea.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "twenty-years-after",
@@ -10923,10 +10923,10 @@
    "series": "三劍客",
    "series_no": 2,
    "v": 1,
-   "ver": "66b301e23d",
-   "size": 8579608,
+   "ver": "2f59e90f68",
+   "size": 8579743,
    "file": "packs/twenty-years-after.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-tom-s-cabin",
@@ -10947,10 +10947,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "2d65ce9049",
-   "size": 6599861,
+   "ver": "4c8bce8fb8",
+   "size": 6600031,
    "file": "packs/uncle-tom-s-cabin.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-in-the-woods",
@@ -10973,10 +10973,10 @@
    "series": "威格利叔叔",
    "series_no": 5,
    "v": 1,
-   "ver": "751a4eb9a8",
-   "size": 1504378,
+   "ver": "b9b571c915",
+   "size": 1504456,
    "file": "packs/uncle-wiggily-in-the-woods.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-s-adventures",
@@ -10999,10 +10999,10 @@
    "series": "威格利叔叔",
    "series_no": 1,
    "v": 1,
-   "ver": "e60ce41de1",
-   "size": 1686694,
+   "ver": "61235b4eae",
+   "size": 1686689,
    "file": "packs/uncle-wiggily-s-adventures.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-s-airship",
@@ -11025,10 +11025,10 @@
    "series": "威格利叔叔",
    "series_no": 4,
    "v": 1,
-   "ver": "df990ae445",
-   "size": 1625768,
+   "ver": "6120e96eec",
+   "size": 1626297,
    "file": "packs/uncle-wiggily-s-airship.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-s-automobile",
@@ -11051,10 +11051,10 @@
    "series": "威格利叔叔",
    "series_no": 3,
    "v": 1,
-   "ver": "6cdd84883c",
-   "size": 975124,
+   "ver": "cb091d28a2",
+   "size": 975464,
    "file": "packs/uncle-wiggily-s-automobile.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-s-fortune",
@@ -11077,10 +11077,10 @@
    "series": "威格利叔叔",
    "series_no": 7,
    "v": 1,
-   "ver": "e2d6a8cd80",
-   "size": 1809071,
+   "ver": "4b35b441c1",
+   "size": 1808413,
    "file": "packs/uncle-wiggily-s-fortune.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uncle-wiggily-s-travels",
@@ -11103,10 +11103,10 @@
    "series": "威格利叔叔",
    "series_no": 2,
    "v": 1,
-   "ver": "e25739e9b9",
-   "size": 1718741,
+   "ver": "671a8fa122",
+   "size": 1718530,
    "file": "packs/uncle-wiggily-s-travels.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "under-drake-s-flag",
@@ -11129,10 +11129,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 2,
    "v": 1,
-   "ver": "d0aa5979c5",
-   "size": 4209058,
+   "ver": "7b938406bd",
+   "size": 4209383,
    "file": "packs/under-drake-s-flag.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "understood-betsy",
@@ -11153,10 +11153,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "54f0cec0d8",
-   "size": 1735258,
+   "ver": "0bae47ec58",
+   "size": 1735263,
    "file": "packs/understood-betsy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "uneasy-money",
@@ -11177,10 +11177,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "37440c2488",
-   "size": 2603151,
+   "ver": "3b580c8db4",
+   "size": 2603157,
    "file": "packs/uneasy-money.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "up-from-slavery",
@@ -11201,10 +11201,10 @@
    "genre": "紀實",
    "country": "美國",
    "v": 1,
-   "ver": "e58ca479a8",
-   "size": 2958265,
+   "ver": "cc61e37c53",
+   "size": 2958266,
    "file": "packs/up-from-slavery.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "valley-of-fear",
@@ -11227,10 +11227,10 @@
    "series": "福爾摩斯",
    "series_no": 7,
    "v": 1,
-   "ver": "2f581d9d59",
-   "size": 2021629,
+   "ver": "7ee8f6ff19",
+   "size": 2021206,
    "file": "packs/valley-of-fear.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "velveteen-rabbit",
@@ -11277,10 +11277,10 @@
    "series": "三劍客",
    "series_no": 3,
    "v": 1,
-   "ver": "fd5f0e02ef",
-   "size": 6969174,
+   "ver": "707c234368",
+   "size": 6969361,
    "file": "packs/vicomte-de-bragelonne.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "violet-fairy-book",
@@ -11303,10 +11303,10 @@
    "series": "彩色童話",
    "series_no": 5,
    "v": 1,
-   "ver": "ac798900e3",
-   "size": 3747639,
+   "ver": "e3b14e7f09",
+   "size": 3748132,
    "file": "packs/violet-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "voyages-of-doctor-dolittle",
@@ -11329,10 +11329,10 @@
    "series": "杜立德醫生",
    "series_no": 2,
    "v": 1,
-   "ver": "5420a99417",
-   "size": 3394512,
+   "ver": "76025c1697",
+   "size": 3395174,
    "file": "packs/voyages-of-doctor-dolittle.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "war-and-peace",
@@ -11353,10 +11353,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "f64fdc4c05",
-   "size": 22906457,
+   "ver": "d789d833a7",
+   "size": 22907391,
    "file": "packs/war-and-peace.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "warlord-of-mars",
@@ -11403,10 +11403,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "21cf17afae",
-   "size": 1926626,
+   "ver": "ed205331a6",
+   "size": 1926801,
    "file": "packs/water-babies.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wet-magic",
@@ -11427,10 +11427,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "a5f9dadb03",
-   "size": 1736319,
+   "ver": "e97d7337d7",
+   "size": 1736483,
    "file": "packs/wet-magic.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "what-katy-did",
@@ -11453,10 +11453,10 @@
    "series": "凱蒂",
    "series_no": 1,
    "v": 1,
-   "ver": "1be88ae6d8",
-   "size": 1773291,
+   "ver": "19846545eb",
+   "size": 1773299,
    "file": "packs/what-katy-did.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "what-katy-did-at-school",
@@ -11479,10 +11479,10 @@
    "series": "凱蒂",
    "series_no": 2,
    "v": 1,
-   "ver": "8e432b9831",
-   "size": 1831023,
+   "ver": "258a42ab2d",
+   "size": 1831197,
    "file": "packs/what-katy-did-at-school.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "what-katy-did-next",
@@ -11505,10 +11505,10 @@
    "series": "凱蒂",
    "series_no": 3,
    "v": 1,
-   "ver": "44e24906d8",
-   "size": 2103948,
+   "ver": "949b56aa59",
+   "size": 2104130,
    "file": "packs/what-katy-did-next.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "when-patty-went-to-college",
@@ -11531,10 +11531,10 @@
    "series": "佩蒂",
    "series_no": 2,
    "v": 1,
-   "ver": "bb856ff581",
-   "size": 1448171,
+   "ver": "c20c3ed887",
+   "size": 1448212,
    "file": "packs/when-patty-went-to-college.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "where-angels-fear-to-tread",
@@ -11555,10 +11555,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "8da81aad89",
-   "size": 1698832,
+   "ver": "fe9d728c15",
+   "size": 1698394,
    "file": "packs/where-angels-fear-to-tread.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "white-company",
@@ -11581,10 +11581,10 @@
    "series": "白色兵團",
    "series_no": 1,
    "v": 1,
-   "ver": "280b96030c",
-   "size": 5458633,
+   "ver": "94092bf850",
+   "size": 5458804,
    "file": "packs/white-company.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "white-fang",
@@ -11605,10 +11605,10 @@
    "genre": "動物",
    "country": "美國",
    "v": 1,
-   "ver": "d0a4a1ddb3",
-   "size": 2899347,
+   "ver": "81401db2d6",
+   "size": 2899930,
    "file": "packs/white-fang.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "white-nights-and-other-stories",
@@ -11629,8 +11629,8 @@
    "genre": "短篇",
    "country": "俄國",
    "v": 1,
-   "ver": "9bad42abd4",
-   "size": 4326622,
+   "ver": "7b855d3881",
+   "size": 4326786,
    "file": "packs/white-nights-and-other-stories.json",
    "updated": "2026-12-05"
   },
@@ -11649,16 +11649,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 27,
+   "refined": 25,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 4,
    "v": 1,
-   "ver": "5edd005d51",
-   "size": 1142071,
+   "ver": "9a042f4967",
+   "size": 1142258,
    "file": "packs/whitefoot-the-wood-mouse.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "whose-body",
@@ -11681,10 +11681,10 @@
    "series": "溫西勳爵",
    "series_no": 1,
    "v": 1,
-   "ver": "c356982758",
-   "size": 2092549,
+   "ver": "0ffaa05e5d",
+   "size": 2092523,
    "file": "packs/whose-body.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wild-animals-i-have-known",
@@ -11707,10 +11707,10 @@
    "series": "西頓動物記",
    "series_no": 1,
    "v": 1,
-   "ver": "da13bb2e70",
-   "size": 1942842,
+   "ver": "ac2b9f64e4",
+   "size": 1943255,
    "file": "packs/wild-animals-i-have-known.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "winnie-the-pooh",
@@ -11759,10 +11759,10 @@
    "series": "布朗神父",
    "series_no": 2,
    "v": 1,
-   "ver": "45be9d2875",
-   "size": 2650064,
+   "ver": "64dfbce7ce",
+   "size": 2650390,
    "file": "packs/wisdom-of-father-brown.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "with-clive-in-india",
@@ -11785,10 +11785,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 1,
    "v": 1,
-   "ver": "85d78950d4",
-   "size": 4742225,
+   "ver": "cf8d6acee8",
+   "size": 4742366,
    "file": "packs/with-clive-in-india.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "with-wolfe-in-canada",
@@ -11811,10 +11811,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 7,
    "v": 1,
-   "ver": "3871d80870",
-   "size": 4372852,
+   "ver": "df98ebbac1",
+   "size": 4373683,
    "file": "packs/with-wolfe-in-canada.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "woman-in-white",
@@ -11835,10 +11835,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "952fb425b5",
-   "size": 9106559,
+   "ver": "476eb3957f",
+   "size": 9108313,
    "file": "packs/woman-in-white.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wonder-book-for-girls-and-boys",
@@ -11861,10 +11861,10 @@
    "series": "霍桑神話",
    "series_no": 1,
    "v": 1,
-   "ver": "692ac1f5fd",
-   "size": 2014904,
+   "ver": "3d5261f790",
+   "size": 2015010,
    "file": "packs/wonder-book-for-girls-and-boys.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wonderful-adventures-of-nils",
@@ -11885,10 +11885,10 @@
    "genre": "奇幻",
    "country": "瑞典",
    "v": 1,
-   "ver": "6af32bdc97",
-   "size": 5878666,
+   "ver": "74264a0a7b",
+   "size": 5879096,
    "file": "packs/wonderful-adventures-of-nils.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wonderful-garden",
@@ -11909,10 +11909,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "770d0474fe",
-   "size": 2485571,
+   "ver": "878034356c",
+   "size": 2485750,
    "file": "packs/wonderful-garden.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wouldbegoods",
@@ -11935,10 +11935,10 @@
    "series": "尋寶的孩子們",
    "series_no": 2,
    "v": 1,
-   "ver": "5ef1a077b7",
-   "size": 2589142,
+   "ver": "45c4fc9c5c",
+   "size": 2589311,
    "file": "packs/wouldbegoods.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wulf-the-saxon",
@@ -11961,10 +11961,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 9,
    "v": 1,
-   "ver": "362947a455",
-   "size": 4547579,
+   "ver": "946d620f36",
+   "size": 4548084,
    "file": "packs/wulf-the-saxon.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "wuthering-heights",
@@ -11985,10 +11985,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "7e22fa07b6",
-   "size": 4424531,
+   "ver": "64d2de9975",
+   "size": 4425193,
    "file": "packs/wuthering-heights.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "yellow-fairy-book",
@@ -12011,10 +12011,10 @@
    "series": "彩色童話",
    "series_no": 3.5,
    "v": 1,
-   "ver": "163a42dc90",
-   "size": 4312903,
+   "ver": "7ba5c1505b",
+   "size": 4313087,
    "file": "packs/yellow-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "yellow-wallpaper",
@@ -12061,10 +12061,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 5,
    "v": 1,
-   "ver": "79ff1f840a",
-   "size": 4511285,
+   "ver": "71dc4fd78f",
+   "size": 4510991,
    "file": "packs/young-carthaginian.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   }
  ]
 }
