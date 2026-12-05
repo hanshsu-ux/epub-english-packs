@@ -354,14 +354,14 @@
     "C1": 96.6,
     "C2": 96.7
    },
-   "refined": 17,
+   "refined": 18,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 12,
    "v": 1,
-   "ver": "9d0e95f507",
-   "size": 881623,
+   "ver": "15c50d9084",
+   "size": 881859,
    "file": "packs/adventures-of-mr-mocker.json",
    "updated": "2026-12-05"
   },
@@ -406,14 +406,14 @@
     "C1": 96.8,
     "C2": 96.9
    },
-   "refined": 17,
+   "refined": 18,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 15,
    "v": 1,
-   "ver": "43e5862fc1",
-   "size": 858953,
+   "ver": "8f99ea485f",
+   "size": 859294,
    "file": "packs/adventures-of-old-mr-toad.json",
    "updated": "2026-12-05"
   },
@@ -970,12 +970,12 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 36,
+   "refined": 37,
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "de3eb6e0c2",
-   "size": 3342668,
+   "ver": "d92c6a0046",
+   "size": 3342718,
    "file": "packs/at-the-back-of-the-north-wind.json",
    "updated": "2026-12-05"
   },
@@ -1818,16 +1818,16 @@
     "C1": 96.3,
     "C2": 96.4
    },
-   "refined": 0,
+   "refined": 17,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 13,
    "v": 1,
-   "ver": "ca3ecd3594",
-   "size": 1607658,
+   "ver": "f358af2809",
+   "size": 1641677,
    "file": "packs/bobbsey-twins-in-the-great-west.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-on-a-houseboat",
@@ -1870,14 +1870,14 @@
     "C1": 97.1,
     "C2": 97.2
    },
-   "refined": 19,
+   "refined": 21,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 10,
    "v": 1,
-   "ver": "265df072b8",
-   "size": 1584148,
+   "ver": "7437aa952a",
+   "size": 1584266,
    "file": "packs/bobbsey-twins-on-blueberry-island.json",
    "updated": "2026-12-05"
   },
@@ -2380,10 +2380,10 @@
    "genre": "童話",
    "country": "中國",
    "v": 1,
-   "ver": "22e71a198d",
-   "size": 3639345,
+   "ver": "ad385b70b5",
+   "size": 3658649,
    "file": "packs/chinese-fairy-book.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "chronicles-of-avonlea",
@@ -3622,10 +3622,10 @@
    "genre": "童話",
    "country": "美國",
    "v": 1,
-   "ver": "a3c49365a7",
-   "size": 1219461,
+   "ver": "bfb075c526",
+   "size": 1222725,
    "file": "packs/flower-fables.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "four-feathers",
@@ -3774,10 +3774,10 @@
    "genre": "驚悚",
    "country": "英國",
    "v": 1,
-   "ver": "12eb5c2bb4",
-   "size": 1649422,
+   "ver": "2491829c66",
+   "size": 1655319,
    "file": "packs/ghost-stories-of-an-antiquary.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "id": "girl-of-the-limberlost",
@@ -4202,10 +4202,10 @@
    "genre": "生活",
    "country": "義大利",
    "v": 1,
-   "ver": "60653945d8",
-   "size": 3642583,
+   "ver": "de77bc9eeb",
+   "size": 3660523,
    "file": "packs/heart.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "her-father-s-daughter",
@@ -4430,10 +4430,10 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "0729203590",
-   "size": 7057242,
+   "ver": "b4515c9546",
+   "size": 7089980,
    "file": "packs/hunchback-of-notre-dame.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "i-will-repay",
@@ -5665,14 +5665,14 @@
     "C1": 97.6,
     "C2": 97.6
    },
-   "refined": 27,
+   "refined": 28,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 7,
    "v": 1,
-   "ver": "49c8a826fb",
-   "size": 1226691,
+   "ver": "a84561f26f",
+   "size": 1226855,
    "file": "packs/little-joe-otter.json",
    "updated": "2026-12-05"
   },
@@ -5819,10 +5819,10 @@
    "genre": "歷史",
    "country": "英國",
    "v": 1,
-   "ver": "34bc083e9d",
-   "size": 9895660,
+   "ver": "7c8d51c054",
+   "size": 9931489,
    "file": "packs/lorna-doone.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "lost-prince",
@@ -7012,10 +7012,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "fe99b1af83",
-   "size": 2400390,
+   "ver": "c065ca0f49",
+   "size": 2410806,
    "file": "packs/mrs-dalloway.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mrs-peter-rabbit",
@@ -7234,14 +7234,14 @@
     "C1": 97.4,
     "C2": 97.4
    },
-   "refined": 0,
+   "refined": 14,
    "genre": "生活",
    "country": "法國",
    "v": 1,
-   "ver": "f58979255e",
-   "size": 3280518,
+   "ver": "243e2657cb",
+   "size": 3300619,
    "file": "packs/nobody-s-boy.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "notes-from-the-underground",
@@ -7919,10 +7919,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "4b75e2176f",
-   "size": 2759146,
+   "ver": "e81e8643ef",
+   "size": 2771976,
    "file": "packs/picture-of-dorian-gray.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "pink-fairy-book",
@@ -8899,10 +8899,10 @@
    "series": "月球",
    "series_no": 2,
    "v": 1,
-   "ver": "ec7e878268",
-   "size": 2126595,
+   "ver": "98a8c3ac17",
+   "size": 2140217,
    "file": "packs/round-the-moon.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "rover-boys-at-school",
@@ -9719,10 +9719,10 @@
    "genre": "紀實",
    "country": "美國",
    "v": 1,
-   "ver": "33baea06ff",
-   "size": 1796523,
+   "ver": "5cad390a8b",
+   "size": 1809693,
    "file": "packs/story-of-my-life.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "story-of-siegfried",
@@ -9791,14 +9791,14 @@
     "C1": 96.6,
     "C2": 96.6
    },
-   "refined": 8,
+   "refined": 15,
    "genre": "生活",
    "country": "英國",
    "series": "尋寶的孩子們",
    "series_no": 1,
    "v": 1,
-   "ver": "d1c228f549",
-   "size": 1804912,
+   "ver": "ac8d27338d",
+   "size": 1818896,
    "file": "packs/story-of-the-treasure-seekers.json",
    "updated": "2026-12-05"
   },
@@ -11379,10 +11379,10 @@
    "series": "火星",
    "series_no": 3,
    "v": 1,
-   "ver": "5b0643195a",
-   "size": 2341941,
+   "ver": "b44762e964",
+   "size": 2350447,
    "file": "packs/warlord-of-mars.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "water-babies",
@@ -11629,10 +11629,10 @@
    "genre": "短篇",
    "country": "俄國",
    "v": 1,
-   "ver": "a4ff100d23",
-   "size": 4310606,
+   "ver": "9bad42abd4",
+   "size": 4326622,
    "file": "packs/white-nights-and-other-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "whitefoot-the-wood-mouse",
