@@ -1818,14 +1818,14 @@
     "C1": 96.3,
     "C2": 96.4
    },
-   "refined": 17,
+   "refined": 21,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 13,
    "v": 1,
-   "ver": "f358af2809",
-   "size": 1641677,
+   "ver": "ef4a72b622",
+   "size": 1641442,
    "file": "packs/bobbsey-twins-in-the-great-west.json",
    "updated": "2026-12-05"
   },
@@ -7234,12 +7234,12 @@
     "C1": 97.4,
     "C2": 97.4
    },
-   "refined": 14,
+   "refined": 29,
    "genre": "生活",
    "country": "法國",
    "v": 1,
-   "ver": "243e2657cb",
-   "size": 3300619,
+   "ver": "2d0b6402e0",
+   "size": 3321073,
    "file": "packs/nobody-s-boy.json",
    "updated": "2026-12-05"
   },
