@@ -354,16 +354,16 @@
     "C1": 96.6,
     "C2": 96.7
    },
-   "refined": 0,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 12,
    "v": 1,
-   "ver": "0242de34f0",
-   "size": 843433,
+   "ver": "bae80b7ac4",
+   "size": 876360,
    "file": "packs/adventures-of-mr-mocker.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-old-man-coyote",
@@ -458,16 +458,16 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 22,
+   "refined": 23,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "2829121b1c",
-   "size": 910921,
+   "ver": "51c86585c7",
+   "size": 910995,
    "file": "packs/adventures-of-peter-cottontail.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-pinocchio",
@@ -4701,16 +4701,16 @@
     "C1": 96.7,
     "C2": 96.7
    },
-   "refined": 0,
+   "refined": 16,
    "genre": "生活",
    "country": "美國",
    "series": "世界雙胞胎",
    "series_no": 4,
    "v": 1,
-   "ver": "9cae381d58",
-   "size": 920775,
+   "ver": "d59fad85c7",
+   "size": 946767,
    "file": "packs/irish-twins.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "italian-twins",
@@ -5941,16 +5941,16 @@
     "C1": 96.4,
     "C2": 96.5
    },
-   "refined": 0,
+   "refined": 24,
    "genre": "動物",
    "country": "美國",
    "series": "睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "a078a8ead3",
-   "size": 1574595,
+   "ver": "29e67324e4",
+   "size": 1619954,
    "file": "packs/lulu-alice-and-jimmie-wibblewobble.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "madame-bovary",
@@ -6396,16 +6396,16 @@
     "C1": 96.7,
     "C2": 96.7
    },
-   "refined": 0,
+   "refined": 8,
    "genre": "讀本",
    "country": "美國",
    "series": "麥加菲讀本",
    "series_no": 2,
    "v": 1,
-   "ver": "f3a48d42f2",
-   "size": 524432,
+   "ver": "1bc83abfe6",
+   "size": 536484,
    "file": "packs/mcguffey-s-second-eclectic-reader.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mcguffey-s-sixth-eclectic-reader",
@@ -6956,16 +6956,16 @@
     "C1": 97.4,
     "C2": 97.5
    },
-   "refined": 0,
+   "refined": 16,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 5,
    "v": 1,
-   "ver": "c61d6a4803",
-   "size": 1111486,
+   "ver": "56937f2c89",
+   "size": 1138897,
    "file": "packs/mother-west-wind-why-stories.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "mr-standfast",
@@ -7354,16 +7354,16 @@
     "C1": 97.3,
     "C2": 97.4
    },
-   "refined": 4,
+   "refined": 25,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯綠野故事",
    "series_no": 4,
    "v": 1,
-   "ver": "71a3ce5d15",
-   "size": 1202970,
+   "ver": "cfe938ab74",
+   "size": 1239049,
    "file": "packs/old-granny-fox.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "old-greek-stories",
