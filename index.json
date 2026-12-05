@@ -328,16 +328,16 @@
     "C1": 97.7,
     "C2": 97.9
    },
-   "refined": 0,
+   "refined": 32,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 2,
    "v": 1,
-   "ver": "13e23bf5fa",
-   "size": 1252752,
+   "ver": "89bdee0f1c",
+   "size": 1307162,
    "file": "packs/adventures-of-lightfoot-the-deer.json",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-mr-mocker",
@@ -360,8 +360,8 @@
    "series": "伯吉斯睡前故事",
    "series_no": 12,
    "v": 1,
-   "ver": "bae80b7ac4",
-   "size": 876360,
+   "ver": "9d0e95f507",
+   "size": 881623,
    "file": "packs/adventures-of-mr-mocker.json",
    "updated": "2026-12-05"
   },
@@ -406,16 +406,16 @@
     "C1": 96.8,
     "C2": 96.9
    },
-   "refined": 0,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 15,
    "v": 1,
-   "ver": "01001347df",
-   "size": 822301,
+   "ver": "43e5862fc1",
+   "size": 858953,
    "file": "packs/adventures-of-old-mr-toad.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "adventures-of-paddy-the-beaver",
@@ -970,14 +970,14 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 32,
+   "refined": 36,
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "469c4aab7d",
-   "size": 3335209,
+   "ver": "de3eb6e0c2",
+   "size": 3342668,
    "file": "packs/at-the-back-of-the-north-wind.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "at-the-earth-s-core",
@@ -1870,16 +1870,16 @@
     "C1": 97.1,
     "C2": 97.2
    },
-   "refined": 0,
+   "refined": 19,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 10,
    "v": 1,
-   "ver": "e6d671389c",
-   "size": 1549487,
+   "ver": "265df072b8",
+   "size": 1584148,
    "file": "packs/bobbsey-twins-on-blueberry-island.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "bobbsey-twins-on-the-deep-blue-sea",
@@ -3410,16 +3410,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 0,
+   "refined": 16,
    "genre": "讀本",
    "country": "美國",
    "series": "鮑德溫故事",
    "series_no": 3,
    "v": 1,
-   "ver": "a46c32d97f",
-   "size": 1130847,
+   "ver": "6806608b80",
+   "size": 1153113,
    "file": "packs/fifty-famous-people.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "fifty-famous-stories-retold",
@@ -5665,16 +5665,16 @@
     "C1": 97.6,
     "C2": 97.6
    },
-   "refined": 21,
+   "refined": 27,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 7,
    "v": 1,
-   "ver": "4dab8b7d38",
-   "size": 1212546,
+   "ver": "49c8a826fb",
+   "size": 1226691,
    "file": "packs/little-joe-otter.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "little-lame-prince",
@@ -5941,14 +5941,14 @@
     "C1": 96.4,
     "C2": 96.5
    },
-   "refined": 24,
+   "refined": 26,
    "genre": "動物",
    "country": "美國",
    "series": "睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "29e67324e4",
-   "size": 1619954,
+   "ver": "b6d2e30185",
+   "size": 1620115,
    "file": "packs/lulu-alice-and-jimmie-wibblewobble.json",
    "updated": "2026-12-05"
   },
@@ -9791,16 +9791,16 @@
     "C1": 96.6,
     "C2": 96.6
    },
-   "refined": 0,
+   "refined": 8,
    "genre": "生活",
    "country": "英國",
    "series": "尋寶的孩子們",
    "series_no": 1,
    "v": 1,
-   "ver": "7003dc5e82",
-   "size": 1791551,
+   "ver": "d1c228f549",
+   "size": 1804912,
    "file": "packs/story-of-the-treasure-seekers.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "id": "struggling-upward",
