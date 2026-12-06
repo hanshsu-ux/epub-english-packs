@@ -42,16 +42,16 @@
     "C1": 98.2,
     "C2": 98.2
    },
-   "refined": 18,
+   "refined": 21,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 18,
    "v": 1,
-   "ver": "2baa85aba5",
-   "size": 896338,
+   "ver": "32fa57cc76",
+   "size": 896647,
    "file": "packs/adventures-of-bob-white.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "adventures-of-bobby-coon",
@@ -94,16 +94,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 16,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 14,
    "v": 1,
-   "ver": "24e3c272da",
-   "size": 886438,
+   "ver": "1321fffa59",
+   "size": 886984,
    "file": "packs/adventures-of-buster-bear.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "adventures-of-chatterer-the-red-squirrel",
@@ -198,16 +198,16 @@
     "C1": 97.6,
     "C2": 97.7
    },
-   "refined": 17,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 10,
    "v": 1,
-   "ver": "bc83d78be5",
-   "size": 957258,
+   "ver": "6e07fa9a0c",
+   "size": 957673,
    "file": "packs/adventures-of-grandfather-frog.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "adventures-of-huckleberry-finn",
@@ -380,16 +380,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 21,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 16,
    "v": 1,
-   "ver": "00b490dc5f",
-   "size": 865371,
+   "ver": "8df9db31b4",
+   "size": 865433,
    "file": "packs/adventures-of-old-man-coyote.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "adventures-of-old-mr-toad",
@@ -432,16 +432,16 @@
     "C1": 97.9,
     "C2": 97.9
    },
-   "refined": 17,
+   "refined": 20,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 1,
    "v": 1,
-   "ver": "10fcd444a1",
-   "size": 899258,
+   "ver": "cafba63fd7",
+   "size": 899651,
    "file": "packs/adventures-of-paddy-the-beaver.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "adventures-of-peter-cottontail",
@@ -1714,16 +1714,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 18,
+   "refined": 21,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 5,
    "v": 1,
-   "ver": "8c15837c78",
-   "size": 1486704,
+   "ver": "451adb1423",
+   "size": 1487098,
    "file": "packs/bobbsey-twins-at-snow-lodge.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "bobbsey-twins-at-the-seashore",
@@ -11649,16 +11649,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 25,
+   "refined": 27,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 4,
    "v": 1,
-   "ver": "9a042f4967",
-   "size": 1142258,
+   "ver": "7226b5e457",
+   "size": 1142421,
    "file": "packs/whitefoot-the-wood-mouse.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "whose-body",
