@@ -198,16 +198,16 @@
     "C1": 97.6,
     "C2": 97.7
    },
-   "refined": 20,
+   "refined": 22,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 10,
    "v": 1,
-   "ver": "9731490e40",
-   "size": 957797,
+   "ver": "1f7f594102",
+   "size": 957957,
    "file": "packs/adventures-of-grandfather-frog.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "adventures-of-huckleberry-finn",
@@ -1844,16 +1844,16 @@
     "C1": 96.3,
     "C2": 96.3
    },
-   "refined": 14,
+   "refined": 22,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 6,
    "v": 1,
-   "ver": "59297a984d",
-   "size": 1542708,
+   "ver": "9d92220d3a",
+   "size": 1543120,
    "file": "packs/bobbsey-twins-on-a-houseboat.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "bobbsey-twins-on-blueberry-island",
@@ -1896,16 +1896,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 20,
+   "refined": 22,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 11,
    "v": 1,
-   "ver": "b97cbbc560",
-   "size": 1641644,
+   "ver": "0c044b55af",
+   "size": 1641816,
    "file": "packs/bobbsey-twins-on-the-deep-blue-sea.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "book-of-dragons",
@@ -1994,16 +1994,16 @@
     "C1": 96.9,
     "C2": 96.9
    },
-   "refined": 0,
+   "refined": 35,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯綠野故事",
    "series_no": 3,
    "v": 1,
-   "ver": "20b5136442",
-   "size": 1275686,
+   "ver": "ae924355dd",
+   "size": 1330075,
    "file": "packs/bowser-the-hound.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "brothers-karamazov",
@@ -5209,14 +5209,14 @@
     "C1": 96.8,
     "C2": 96.9
    },
-   "refined": 0,
+   "refined": 8,
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "c200a26bbf",
-   "size": 4859930,
+   "ver": "29de72a222",
+   "size": 4872771,
    "file": "packs/laddie.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "land-of-mist",
@@ -7234,14 +7234,14 @@
     "C1": 97.4,
     "C2": 97.4
    },
-   "refined": 28,
+   "refined": 32,
    "genre": "生活",
    "country": "法國",
    "v": 1,
-   "ver": "b89e74222e",
-   "size": 3328897,
+   "ver": "97b32e8781",
+   "size": 3329115,
    "file": "packs/nobody-s-boy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "notes-from-the-underground",
