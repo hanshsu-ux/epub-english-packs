@@ -3114,10 +3114,10 @@
    "series": "綠野仙蹤",
    "series_no": 6,
    "v": 1,
-   "ver": "f948ce3499",
-   "size": 2217818,
+   "ver": "676280968f",
+   "size": 2218186,
    "file": "packs/emerald-city-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "emily-of-new-moon",
@@ -3140,10 +3140,10 @@
    "series": "艾蜜莉",
    "series_no": 1,
    "v": 1,
-   "ver": "b457f3ef9d",
-   "size": 4075161,
+   "ver": "7a999b6288",
+   "size": 4092005,
    "file": "packs/emily-of-new-moon.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "emma",
@@ -3164,10 +3164,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "814d3a1641",
-   "size": 5838453,
+   "ver": "d6a707bfc5",
+   "size": 5842500,
    "file": "packs/emma.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "enchanted-april",
@@ -3188,10 +3188,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "1877b78c9b",
-   "size": 2938389,
+   "ver": "0058e124cd",
+   "size": 2946160,
    "file": "packs/enchanted-april.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "enchanted-castle",
@@ -3212,10 +3212,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "1f8d377fe0",
-   "size": 2351880,
+   "ver": "bad1794d28",
+   "size": 2354826,
    "file": "packs/enchanted-castle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "english-fairy-tales",
@@ -3238,10 +3238,10 @@
    "series": "英國童話",
    "series_no": 1,
    "v": 1,
-   "ver": "5a27c63a88",
-   "size": 1967129,
+   "ver": "5f0e860a47",
+   "size": 1967533,
    "file": "packs/english-fairy-tales.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "eskimo-twins",
@@ -3264,10 +3264,10 @@
    "series": "世界雙胞胎",
    "series_no": 3,
    "v": 1,
-   "ver": "06381b93eb",
-   "size": 809084,
+   "ver": "de2e29a2d1",
+   "size": 809082,
    "file": "packs/eskimo-twins.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "exploits-of-brigadier-gerard",
@@ -3290,10 +3290,10 @@
    "series": "傑拉德准將",
    "series_no": 1,
    "v": 1,
-   "ver": "6b19387b72",
-   "size": 2520730,
+   "ver": "b6b5bd4bf4",
+   "size": 2530829,
    "file": "packs/exploits-of-brigadier-gerard.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "eye-of-osiris",
@@ -3316,10 +3316,10 @@
    "series": "桑代克醫生",
    "series_no": 3,
    "v": 1,
-   "ver": "f77a70fa11",
-   "size": 3533495,
+   "ver": "bfdfd7440e",
+   "size": 3560794,
    "file": "packs/eye-of-osiris.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "fairy-tales-of-charles-perrault",
@@ -3340,10 +3340,10 @@
    "genre": "童話",
    "country": "法國",
    "v": 1,
-   "ver": "63654cbbc1",
-   "size": 951445,
+   "ver": "6cdb60afec",
+   "size": 953452,
    "file": "packs/fairy-tales-of-charles-perrault.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "fall-of-the-house-of-usher",
@@ -3364,10 +3364,10 @@
    "genre": "驚悚",
    "country": "美國",
    "v": 1,
-   "ver": "6855164c91",
-   "size": 330653,
+   "ver": "ad22310d71",
+   "size": 334875,
    "file": "packs/fall-of-the-house-of-usher.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "fame-and-fortune",
@@ -3390,10 +3390,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 2,
    "v": 1,
-   "ver": "388fef4eb1",
-   "size": 1709005,
+   "ver": "bf1fb15abf",
+   "size": 1709436,
    "file": "packs/fame-and-fortune.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "fifty-famous-people",
@@ -3410,16 +3410,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 16,
+   "refined": 15,
    "genre": "讀本",
    "country": "美國",
    "series": "鮑德溫故事",
    "series_no": 3,
    "v": 1,
-   "ver": "754ddda164",
-   "size": 1153275,
+   "ver": "69cca815b1",
+   "size": 1153304,
    "file": "packs/fifty-famous-people.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "fifty-famous-stories-retold",
@@ -3468,10 +3468,10 @@
    "series": "沙精",
    "series_no": 1,
    "v": 1,
-   "ver": "bf76af45f5",
-   "size": 1799542,
+   "ver": "a15279273c",
+   "size": 1800640,
    "file": "packs/five-children-and-it.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "five-little-peppers-and-how-they-grew",
@@ -3494,10 +3494,10 @@
    "series": "五個小胡椒",
    "series_no": 1,
    "v": 1,
-   "ver": "4cb64bb7ac",
-   "size": 2571631,
+   "ver": "e9ac4e1239",
+   "size": 2574028,
    "file": "packs/five-little-peppers-and-how-they-grew.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "five-little-peppers-and-their-friends",
@@ -3520,10 +3520,10 @@
    "series": "五個小胡椒",
    "series_no": 7,
    "v": 1,
-   "ver": "249949c101",
-   "size": 3175753,
+   "ver": "1d91901c36",
+   "size": 3175758,
    "file": "packs/five-little-peppers-and-their-friends.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "five-little-peppers-at-school",
@@ -3546,10 +3546,10 @@
    "series": "五個小胡椒",
    "series_no": 6,
    "v": 1,
-   "ver": "20e7f9c3b6",
-   "size": 3050045,
+   "ver": "e67e7c94cf",
+   "size": 3051183,
    "file": "packs/five-little-peppers-at-school.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "five-little-peppers-grown-up",
@@ -3572,10 +3572,10 @@
    "series": "五個小胡椒",
    "series_no": 3,
    "v": 1,
-   "ver": "6ee99b93b1",
-   "size": 2783409,
+   "ver": "6ff6f5f05f",
+   "size": 2785053,
    "file": "packs/five-little-peppers-grown-up.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "five-little-peppers-midway",
@@ -3598,10 +3598,10 @@
    "series": "五個小胡椒",
    "series_no": 2,
    "v": 1,
-   "ver": "241a0417cf",
-   "size": 2575083,
+   "ver": "d83f007d74",
+   "size": 2576977,
    "file": "packs/five-little-peppers-midway.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "flower-fables",
@@ -3622,10 +3622,10 @@
    "genre": "童話",
    "country": "美國",
    "v": 1,
-   "ver": "61b12a1e94",
-   "size": 1222932,
+   "ver": "ac7aa7e070",
+   "size": 1224198,
    "file": "packs/flower-fables.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "four-feathers",
@@ -3646,10 +3646,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "1616eae492",
-   "size": 4002834,
+   "ver": "ca8fbb76c6",
+   "size": 4013321,
    "file": "packs/four-feathers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "french-twins",
@@ -3698,10 +3698,10 @@
    "series": "月球",
    "series_no": 1,
    "v": 1,
-   "ver": "3cbc699132",
-   "size": 2062023,
+   "ver": "eb592be870",
+   "size": 2068177,
    "file": "packs/from-the-earth-to-the-moon.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "further-adventures-of-lad",
@@ -3724,10 +3724,10 @@
    "series": "萊德",
    "series_no": 2,
    "v": 1,
-   "ver": "f8420b8418",
-   "size": 2702722,
+   "ver": "046803e216",
+   "size": 2722472,
    "file": "packs/further-adventures-of-lad.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "further-chronicles-of-avonlea",
@@ -3750,10 +3750,10 @@
    "series": "清秀佳人",
    "series_no": 7,
    "v": 1,
-   "ver": "4c59c095f6",
-   "size": 2411014,
+   "ver": "63f5b195af",
+   "size": 2424772,
    "file": "packs/further-chronicles-of-avonlea.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ghost-stories-of-an-antiquary",
@@ -3774,10 +3774,10 @@
    "genre": "驚悚",
    "country": "英國",
    "v": 1,
-   "ver": "4b1fe828b2",
-   "size": 1655481,
+   "ver": "23f1fecd91",
+   "size": 1667778,
    "file": "packs/ghost-stories-of-an-antiquary.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "girl-of-the-limberlost",
@@ -3798,10 +3798,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "79b534a2db",
-   "size": 3933327,
+   "ver": "246b04485c",
+   "size": 3942398,
    "file": "packs/girl-of-the-limberlost.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "glinda-of-oz",
@@ -3824,10 +3824,10 @@
    "series": "綠野仙蹤",
    "series_no": 14,
    "v": 1,
-   "ver": "b2af473f52",
-   "size": 1749971,
+   "ver": "a7be42c502",
+   "size": 1750143,
    "file": "packs/glinda-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "gods-of-mars",
@@ -3850,10 +3850,10 @@
    "series": "火星",
    "series_no": 2,
    "v": 1,
-   "ver": "833a0f0d97",
-   "size": 3248576,
+   "ver": "0c7be2c419",
+   "size": 3272025,
    "file": "packs/gods-of-mars.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "gold-bat",
@@ -3874,10 +3874,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "355f81f087",
-   "size": 1828931,
+   "ver": "d8f6faf8e6",
+   "size": 1829567,
    "file": "packs/gold-bat.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "golden-age",
@@ -3898,10 +3898,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "57ce23a228",
-   "size": 1679638,
+   "ver": "8be60f154f",
+   "size": 1693110,
    "file": "packs/golden-age.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "golden-road",
@@ -3924,10 +3924,10 @@
    "series": "說故事的女孩",
    "series_no": 2,
    "v": 1,
-   "ver": "bb7d8c6d4d",
-   "size": 2913520,
+   "ver": "d26ed2a392",
+   "size": 2922263,
    "file": "packs/golden-road.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "golden-triangle",
@@ -3950,10 +3950,10 @@
    "series": "亞森・羅蘋",
    "series_no": 8,
    "v": 1,
-   "ver": "87caea3401",
-   "size": 3038523,
+   "ver": "b277ea6bb8",
+   "size": 3050732,
    "file": "packs/golden-triangle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "gorilla-hunters",
@@ -3976,10 +3976,10 @@
    "series": "珊瑚島",
    "series_no": 2,
    "v": 1,
-   "ver": "e77f19d4a8",
-   "size": 3705757,
+   "ver": "d18a5e2e5c",
+   "size": 3718855,
    "file": "packs/gorilla-hunters.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "granny-s-wonderful-chair",
@@ -4000,10 +4000,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "0f9230255c",
-   "size": 843763,
+   "ver": "8c6b1040f0",
+   "size": 843879,
    "file": "packs/granny-s-wonderful-chair.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-09"
   },
   {
    "id": "great-expectations",
@@ -4024,10 +4024,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "edbb09f7d0",
-   "size": 6915148,
+   "ver": "92d375c67d",
+   "size": 6931606,
    "file": "packs/great-expectations.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "green-fairy-book",
@@ -4050,10 +4050,10 @@
    "series": "彩色童話",
    "series_no": 3,
    "v": 1,
-   "ver": "9aec9be5e8",
-   "size": 4525993,
+   "ver": "5368cf3205",
+   "size": 4535624,
    "file": "packs/green-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "greenmantle",
@@ -4076,10 +4076,10 @@
    "series": "漢內",
    "series_no": 2,
    "v": 1,
-   "ver": "c39a219de6",
-   "size": 3557857,
+   "ver": "8be39dde0c",
+   "size": 3574990,
    "file": "packs/greenmantle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "grey-fairy-book",
@@ -4102,10 +4102,10 @@
    "series": "彩色童話",
    "series_no": 4,
    "v": 1,
-   "ver": "55d86c9123",
-   "size": 3652246,
+   "ver": "44e4c7d07f",
+   "size": 3654725,
    "file": "packs/grey-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "happy-jack",
