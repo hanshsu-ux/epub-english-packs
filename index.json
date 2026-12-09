@@ -10229,10 +10229,10 @@
    "series": "萊佛士",
    "series_no": 3,
    "v": 1,
-   "ver": "850b80066d",
-   "size": 2201701,
+   "ver": "fc6783d178",
+   "size": 2216910,
    "file": "packs/thief-in-the-night.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "thirty-nine-steps",
@@ -10255,10 +10255,10 @@
    "series": "漢內",
    "series_no": 1,
    "v": 1,
-   "ver": "ce666fb805",
-   "size": 1525590,
+   "ver": "02b3e2d1bf",
+   "size": 1530602,
    "file": "packs/thirty-nine-steps.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "three-men-in-a-boat",
@@ -10281,10 +10281,10 @@
    "series": "三人同舟",
    "series_no": 1,
    "v": 1,
-   "ver": "93ed10a5c5",
-   "size": 2563078,
+   "ver": "5fa562c53a",
+   "size": 2571959,
    "file": "packs/three-men-in-a-boat.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "three-men-on-the-bummel",
@@ -10307,10 +10307,10 @@
    "series": "三人同舟",
    "series_no": 2,
    "v": 1,
-   "ver": "491a3a962a",
-   "size": 2411575,
+   "ver": "9d44f3451e",
+   "size": 2423468,
    "file": "packs/three-men-on-the-bummel.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "three-musketeers",
@@ -10333,10 +10333,10 @@
    "series": "三劍客",
    "series_no": 1,
    "v": 1,
-   "ver": "289f139ef5",
-   "size": 8078880,
+   "ver": "e6dc6c64ec",
+   "size": 8093138,
    "file": "packs/three-musketeers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "thuvia-maid-of-mars",
@@ -10359,10 +10359,10 @@
    "series": "火星",
    "series_no": 4,
    "v": 1,
-   "ver": "bb453497e2",
-   "size": 1838318,
+   "ver": "954e4352a2",
+   "size": 1852625,
    "file": "packs/thuvia-maid-of-mars.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tik-tok-of-oz",
@@ -10385,10 +10385,10 @@
    "series": "綠野仙蹤",
    "series_no": 8,
    "v": 1,
-   "ver": "bb21007632",
-   "size": 2010291,
+   "ver": "2807ea1f6d",
+   "size": 2011121,
    "file": "packs/tik-tok-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tin-woodman-of-oz",
@@ -10411,10 +10411,10 @@
    "series": "綠野仙蹤",
    "series_no": 12,
    "v": 1,
-   "ver": "2f36b5e1ad",
-   "size": 1825474,
+   "ver": "d7469095b6",
+   "size": 1825936,
    "file": "packs/tin-woodman-of-oz.json",
-   "updated": "2026-11-28"
+   "updated": "2026-12-09"
   },
   {
    "id": "toby-tyler",
@@ -10435,10 +10435,10 @@
    "genre": "冒險",
    "country": "美國",
    "v": 1,
-   "ver": "75c8789dd9",
-   "size": 1994915,
+   "ver": "21561b680f",
+   "size": 1995149,
    "file": "packs/toby-tyler.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-brown-s-school-days",
@@ -10459,10 +10459,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "9e3e490fd7",
-   "size": 3882589,
+   "ver": "326a762880",
+   "size": 3898248,
    "file": "packs/tom-brown-s-school-days.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-sawyer-abroad",
@@ -10485,10 +10485,10 @@
    "series": "湯姆歷險記",
    "series_no": 3,
    "v": 1,
-   "ver": "1cd5c657d5",
-   "size": 1212925,
+   "ver": "eaa3205f17",
+   "size": 1213096,
    "file": "packs/tom-sawyer-abroad.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-sawyer-detective",
@@ -10511,10 +10511,10 @@
    "series": "湯姆歷險記",
    "series_no": 4,
    "v": 1,
-   "ver": "7ecd9d4930",
-   "size": 871171,
+   "ver": "e7ce911c40",
+   "size": 871315,
    "file": "packs/tom-sawyer-detective.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-among-the-diamond-makers",
@@ -10537,10 +10537,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 7,
    "v": 1,
-   "ver": "3b4d887ce9",
-   "size": 1751716,
+   "ver": "dc770ea2fa",
+   "size": 1751988,
    "file": "packs/tom-swift-among-the-diamond-makers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-air-glider",
@@ -10563,10 +10563,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 12,
    "v": 1,
-   "ver": "ab2b9cc9f6",
-   "size": 1790544,
+   "ver": "b0848c40f8",
+   "size": 1790840,
    "file": "packs/tom-swift-and-his-air-glider.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-airship",
@@ -10589,10 +10589,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 3,
    "v": 1,
-   "ver": "638f7efbbc",
-   "size": 1842626,
+   "ver": "683b4b7be2",
+   "size": 1842993,
    "file": "packs/tom-swift-and-his-airship.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-electric-rifle",
@@ -10615,10 +10615,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 10,
    "v": 1,
-   "ver": "a622ca8ee1",
-   "size": 1870537,
+   "ver": "bcfbae609a",
+   "size": 1871028,
    "file": "packs/tom-swift-and-his-electric-rifle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-electric-runabout",
@@ -10641,10 +10641,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 5,
    "v": 1,
-   "ver": "6929f355d0",
-   "size": 1830246,
+   "ver": "f6705541bb",
+   "size": 1830816,
    "file": "packs/tom-swift-and-his-electric-runabout.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-motor-boat",
@@ -10667,10 +10667,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 2,
    "v": 1,
-   "ver": "a48b4bcea3",
-   "size": 1812339,
+   "ver": "82a5680073",
+   "size": 1811548,
    "file": "packs/tom-swift-and-his-motor-boat.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-motor-cycle",
@@ -10693,10 +10693,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 1,
    "v": 1,
-   "ver": "c0cdef086e",
-   "size": 1745778,
+   "ver": "e8ea156285",
+   "size": 1746328,
    "file": "packs/tom-swift-and-his-motor-cycle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-sky-racer",
@@ -10719,10 +10719,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 9,
    "v": 1,
-   "ver": "1712f9c64b",
-   "size": 1735997,
+   "ver": "3708c50a13",
+   "size": 1736001,
    "file": "packs/tom-swift-and-his-sky-racer.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-submarine-boat",
@@ -10745,10 +10745,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 4,
    "v": 1,
-   "ver": "7c1659db60",
-   "size": 1891054,
+   "ver": "d54b18a9df",
+   "size": 1891442,
    "file": "packs/tom-swift-and-his-submarine-boat.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-and-his-wireless-message",
@@ -10771,10 +10771,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 6,
    "v": 1,
-   "ver": "c995e0d655",
-   "size": 1774204,
+   "ver": "5c2ccce14e",
+   "size": 1774120,
    "file": "packs/tom-swift-and-his-wireless-message.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-in-the-caves-of-ice",
@@ -10797,10 +10797,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 8,
    "v": 1,
-   "ver": "c0a3bd6773",
-   "size": 1789686,
+   "ver": "740d1bd489",
+   "size": 1789575,
    "file": "packs/tom-swift-in-the-caves-of-ice.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tom-swift-in-the-city-of-gold",
@@ -10823,10 +10823,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 11,
    "v": 1,
-   "ver": "cd42ef6a67",
-   "size": 1845125,
+   "ver": "9ac4938e06",
+   "size": 1845525,
    "file": "packs/tom-swift-in-the-city-of-gold.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "trent-s-last-case",
@@ -10847,10 +10847,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "f16bb81a67",
-   "size": 2756849,
+   "ver": "15baf80936",
+   "size": 2772640,
    "file": "packs/trent-s-last-case.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "turn-of-the-screw",
@@ -10871,10 +10871,10 @@
    "genre": "驚悚",
    "country": "美國",
    "v": 1,
-   "ver": "cb4fbb5384",
-   "size": 1916458,
+   "ver": "b2ef94a9ec",
+   "size": 1924814,
    "file": "packs/turn-of-the-screw.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-09"
   },
   {
    "id": "twenty-thousand-leagues-under-the-sea",
@@ -10897,10 +10897,10 @@
    "series": "尼莫船長",
    "series_no": 1,
    "v": 1,
-   "ver": "644e9749bc",
-   "size": 4371085,
+   "ver": "f62e8c0ea0",
+   "size": 4380915,
    "file": "packs/twenty-thousand-leagues-under-the-sea.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "twenty-years-after",
@@ -10923,10 +10923,10 @@
    "series": "三劍客",
    "series_no": 2,
    "v": 1,
-   "ver": "f1dd8f55d7",
-   "size": 8581266,
+   "ver": "a03e69118f",
+   "size": 8590260,
    "file": "packs/twenty-years-after.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "uncle-tom-s-cabin",
@@ -10947,10 +10947,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "3c77e6b19f",
-   "size": 6600909,
+   "ver": "58f0bda6c7",
+   "size": 6628390,
    "file": "packs/uncle-tom-s-cabin.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "uncle-wiggily-in-the-woods",
@@ -10973,10 +10973,10 @@
    "series": "威格利叔叔",
    "series_no": 5,
    "v": 1,
-   "ver": "e2bcac0397",
-   "size": 1504493,
+   "ver": "779a3e9a63",
+   "size": 1504436,
    "file": "packs/uncle-wiggily-in-the-woods.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "uncle-wiggily-s-adventures",
@@ -11103,10 +11103,10 @@
    "series": "威格利叔叔",
    "series_no": 2,
    "v": 1,
-   "ver": "6e447742c1",
-   "size": 1718707,
+   "ver": "a1637605bd",
+   "size": 1718024,
    "file": "packs/uncle-wiggily-s-travels.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "under-drake-s-flag",
@@ -11129,10 +11129,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 2,
    "v": 1,
-   "ver": "e7925b738d",
-   "size": 4210733,
+   "ver": "e92cc11969",
+   "size": 4227965,
    "file": "packs/under-drake-s-flag.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "understood-betsy",
@@ -11153,10 +11153,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "0339641532",
-   "size": 1735599,
+   "ver": "7bdba1f96a",
+   "size": 1738000,
    "file": "packs/understood-betsy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "uneasy-money",
@@ -11177,10 +11177,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "5b7c463415",
-   "size": 2603156,
+   "ver": "dd2d495383",
+   "size": 2616718,
    "file": "packs/uneasy-money.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "up-from-slavery",
@@ -11201,10 +11201,10 @@
    "genre": "紀實",
    "country": "美國",
    "v": 1,
-   "ver": "0246016ea5",
-   "size": 2959267,
+   "ver": "a49adb717c",
+   "size": 2963176,
    "file": "packs/up-from-slavery.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "valley-of-fear",
@@ -11227,10 +11227,10 @@
    "series": "福爾摩斯",
    "series_no": 7,
    "v": 1,
-   "ver": "88fdaedd72",
-   "size": 2021528,
+   "ver": "8506e79bee",
+   "size": 2029597,
    "file": "packs/valley-of-fear.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "velveteen-rabbit",
