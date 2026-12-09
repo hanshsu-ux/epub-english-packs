@@ -8177,10 +8177,10 @@
    "series": "曾達的囚徒",
    "series_no": 1,
    "v": 1,
-   "ver": "c9e4e3511c",
-   "size": 2029181,
+   "ver": "a039615bed",
+   "size": 2032543,
    "file": "packs/prisoner-of-zenda.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "psmith-in-the-city",
@@ -8203,10 +8203,10 @@
    "series": "史密斯",
    "series_no": 2,
    "v": 1,
-   "ver": "e5fa8782f5",
-   "size": 2316326,
+   "ver": "3916a336ff",
+   "size": 2322842,
    "file": "packs/psmith-in-the-city.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "psmith-journalist",
@@ -8229,10 +8229,10 @@
    "series": "史密斯",
    "series_no": 3,
    "v": 1,
-   "ver": "cdcb737b1b",
-   "size": 2381158,
+   "ver": "d735b66bc1",
+   "size": 2386043,
    "file": "packs/psmith-journalist.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "puck-of-pook-s-hill",
@@ -8255,10 +8255,10 @@
    "series": "普克山的精靈",
    "series_no": 1,
    "v": 1,
-   "ver": "6d88804bbb",
-   "size": 1799278,
+   "ver": "e23c247771",
+   "size": 1804594,
    "file": "packs/puck-of-pook-s-hill.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "puritan-twins",
@@ -8281,10 +8281,10 @@
    "series": "世界雙胞胎",
    "series_no": 13,
    "v": 1,
-   "ver": "c20625dfb3",
-   "size": 953978,
+   "ver": "c7f52fa34f",
+   "size": 957364,
    "file": "packs/puritan-twins.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "racketty-packetty-house",
@@ -8305,10 +8305,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "5d90cc81dc",
-   "size": 370926,
+   "ver": "84b63031f7",
+   "size": 371108,
    "file": "packs/racketty-packetty-house.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "raffles-further-adventures-of-the-amateu",
@@ -8331,10 +8331,10 @@
    "series": "萊佛士",
    "series_no": 2,
    "v": 1,
-   "ver": "d85f01660e",
-   "size": 1879128,
+   "ver": "081d02d5f1",
+   "size": 1890933,
    "file": "packs/raffles-further-adventures-of-the-amateu.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ragged-dick",
@@ -8383,10 +8383,10 @@
    "series": "布娃娃",
    "series_no": 2,
    "v": 1,
-   "ver": "3ada8886db",
-   "size": 639210,
+   "ver": "d455ab38f1",
+   "size": 639393,
    "file": "packs/raggedy-andy-stories.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "raggedy-ann-stories",
@@ -8409,10 +8409,10 @@
    "series": "布娃娃",
    "series_no": 1,
    "v": 1,
-   "ver": "393fb16b5d",
-   "size": 703310,
+   "ver": "e69664a939",
+   "size": 703263,
    "file": "packs/raggedy-ann-stories.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rainbow-trail",
@@ -8435,10 +8435,10 @@
    "series": "紫艾草",
    "series_no": 2,
    "v": 1,
-   "ver": "42cd500a64",
-   "size": 3409075,
+   "ver": "e89376406e",
+   "size": 3428524,
    "file": "packs/rainbow-trail.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rainbow-valley",
@@ -8461,10 +8461,10 @@
    "series": "清秀佳人",
    "series_no": 6,
    "v": 1,
-   "ver": "081fd9024a",
-   "size": 3126356,
+   "ver": "bbe8312d68",
+   "size": 3131648,
    "file": "packs/rainbow-valley.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rebecca-of-sunnybrook-farm",
@@ -8487,10 +8487,10 @@
    "series": "蕾貝卡",
    "series_no": 1,
    "v": 1,
-   "ver": "71859b5829",
-   "size": 3077607,
+   "ver": "57bc3540fe",
+   "size": 3083621,
    "file": "packs/rebecca-of-sunnybrook-farm.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "red-fairy-book",
@@ -8513,10 +8513,10 @@
    "series": "彩色童話",
    "series_no": 2,
    "v": 1,
-   "ver": "e0a17b1943",
-   "size": 4313668,
+   "ver": "f469fb129f",
+   "size": 4316617,
    "file": "packs/red-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "red-thumb-mark",
@@ -8539,10 +8539,10 @@
    "series": "桑代克醫生",
    "series_no": 1,
    "v": 1,
-   "ver": "26039fb295",
-   "size": 2666983,
+   "ver": "b7fed0bded",
+   "size": 2682217,
    "file": "packs/red-thumb-mark.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "return-of-sherlock-holmes",
@@ -8565,10 +8565,10 @@
    "series": "福爾摩斯",
    "series_no": 6,
    "v": 1,
-   "ver": "1985af8f7d",
-   "size": 3695659,
+   "ver": "46943c1760",
+   "size": 3714243,
    "file": "packs/return-of-sherlock-holmes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "return-of-tarzan",
@@ -8591,10 +8591,10 @@
    "series": "泰山",
    "series_no": 2,
    "v": 1,
-   "ver": "4ab5d2633f",
-   "size": 3558612,
+   "ver": "17eb86c814",
+   "size": 3582179,
    "file": "packs/return-of-tarzan.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rewards-and-fairies",
@@ -8617,10 +8617,10 @@
    "series": "普克山的精靈",
    "series_no": 2,
    "v": 1,
-   "ver": "0901371ed4",
-   "size": 2208849,
+   "ver": "01b71c2508",
+   "size": 2214848,
    "file": "packs/rewards-and-fairies.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rico-and-wiseli",
@@ -8641,10 +8641,10 @@
    "genre": "生活",
    "country": "瑞士",
    "v": 1,
-   "ver": "83ed3b6866",
-   "size": 2582308,
+   "ver": "36616b6d3d",
+   "size": 2582977,
    "file": "packs/rico-and-wiseli.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "riders-of-the-purple-sage",
@@ -8667,10 +8667,10 @@
    "series": "紫艾草",
    "series_no": 1,
    "v": 1,
-   "ver": "731edcdc7a",
-   "size": 3757294,
+   "ver": "8c67ccddec",
+   "size": 3778311,
    "file": "packs/riders-of-the-purple-sage.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rilla-of-ingleside",
@@ -8693,10 +8693,10 @@
    "series": "清秀佳人",
    "series_no": 8,
    "v": 1,
-   "ver": "a45d9f70fd",
-   "size": 3918549,
+   "ver": "1c460c609f",
+   "size": 3932599,
    "file": "packs/rilla-of-ingleside.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rinkitink-in-oz",
@@ -8719,10 +8719,10 @@
    "series": "綠野仙蹤",
    "series_no": 10,
    "v": 1,
-   "ver": "189ca319db",
-   "size": 2129383,
+   "ver": "988d465482",
+   "size": 2131437,
    "file": "packs/rinkitink-in-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "road-to-oz",
@@ -8745,10 +8745,10 @@
    "series": "綠野仙蹤",
    "series_no": 5,
    "v": 1,
-   "ver": "a3a44ef586",
-   "size": 1751495,
+   "ver": "27b5365cf6",
+   "size": 1750823,
    "file": "packs/road-to-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rob-roy",
@@ -8771,10 +8771,10 @@
    "series": "威佛利小說",
    "series_no": 2,
    "v": 1,
-   "ver": "ac3210aa7b",
-   "size": 6145654,
+   "ver": "b5b084c6db",
+   "size": 6181562,
    "file": "packs/rob-roy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "robinson-crusoe",
@@ -8795,10 +8795,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "334fcf175c",
-   "size": 4194445,
+   "ver": "a9239e923b",
+   "size": 4204224,
    "file": "packs/robinson-crusoe.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "robur-the-conqueror",
@@ -8821,10 +8821,10 @@
    "series": "羅比爾",
    "series_no": 1,
    "v": 1,
-   "ver": "c18ded59cb",
-   "size": 2277565,
+   "ver": "2878f3ce11",
+   "size": 2287594,
    "file": "packs/robur-the-conqueror.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rose-in-bloom",
@@ -8847,10 +8847,10 @@
    "series": "八個表兄弟",
    "series_no": 2,
    "v": 1,
-   "ver": "a014cc9bc2",
-   "size": 3595227,
+   "ver": "7a9ba69b36",
+   "size": 3612878,
    "file": "packs/rose-in-bloom.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rough-and-ready",
@@ -8873,10 +8873,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 4,
    "v": 1,
-   "ver": "525c755bc4",
-   "size": 1969025,
+   "ver": "a4563af192",
+   "size": 1969577,
    "file": "packs/rough-and-ready.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "round-the-moon",
@@ -8899,10 +8899,10 @@
    "series": "月球",
    "series_no": 2,
    "v": 1,
-   "ver": "dbb7a85012",
-   "size": 2141200,
+   "ver": "c129a126fe",
+   "size": 2148785,
    "file": "packs/round-the-moon.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rover-boys-at-school",
@@ -8925,10 +8925,10 @@
    "series": "羅孚男孩",
    "series_no": 1,
    "v": 1,
-   "ver": "7ce7bca7ca",
-   "size": 1986040,
+   "ver": "e77da7a1ed",
+   "size": 1986183,
    "file": "packs/rover-boys-at-school.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rover-boys-in-the-jungle",
@@ -8977,10 +8977,10 @@
    "series": "羅孚男孩",
    "series_no": 6,
    "v": 1,
-   "ver": "bd830bc790",
-   "size": 1997828,
+   "ver": "8156b1841e",
+   "size": 1997841,
    "file": "packs/rover-boys-in-the-mountains.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rover-boys-on-the-great-lakes",
@@ -9003,10 +9003,10 @@
    "series": "羅孚男孩",
    "series_no": 5,
    "v": 1,
-   "ver": "274316f717",
-   "size": 1913981,
+   "ver": "a0e31a0bc5",
+   "size": 1913702,
    "file": "packs/rover-boys-on-the-great-lakes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rover-boys-on-the-ocean",
@@ -9055,10 +9055,10 @@
    "series": "羅孚男孩",
    "series_no": 4,
    "v": 1,
-   "ver": "af5857ae15",
-   "size": 1987741,
+   "ver": "cb160081af",
+   "size": 1987733,
    "file": "packs/rover-boys-out-west.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rufus-and-rose",
@@ -9081,10 +9081,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 6,
    "v": 1,
-   "ver": "f23530f493",
-   "size": 1869194,
+   "ver": "b3ad9776f1",
+   "size": 1869978,
    "file": "packs/rufus-and-rose.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "rupert-of-hentzau",
@@ -9107,10 +9107,10 @@
    "series": "曾達的囚徒",
    "series_no": 2,
    "v": 1,
-   "ver": "5086eb8253",
-   "size": 2946447,
+   "ver": "a498b1abd5",
+   "size": 2957153,
    "file": "packs/rupert-of-hentzau.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sammie-and-susie-littletail",
@@ -9157,10 +9157,10 @@
    "genre": "少女",
    "country": "英國",
    "v": 1,
-   "ver": "c3892b5c60",
-   "size": 592723,
+   "ver": "e6823929ef",
+   "size": 593963,
    "file": "packs/sara-crewe.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "scarecrow-of-oz",
@@ -9183,10 +9183,10 @@
    "series": "綠野仙蹤",
    "series_no": 9,
    "v": 1,
-   "ver": "5aa069133d",
-   "size": 1915566,
+   "ver": "b4425354f8",
+   "size": 1915925,
    "file": "packs/scarecrow-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "scarlet-pimpernel",
