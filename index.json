@@ -11277,10 +11277,10 @@
    "series": "三劍客",
    "series_no": 3,
    "v": 1,
-   "ver": "133d607eb3",
-   "size": 6970146,
+   "ver": "e33ca8707e",
+   "size": 6981356,
    "file": "packs/vicomte-de-bragelonne.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "violet-fairy-book",
@@ -11303,10 +11303,10 @@
    "series": "彩色童話",
    "series_no": 5,
    "v": 1,
-   "ver": "86c80c0a23",
-   "size": 3749184,
+   "ver": "60f47bfd66",
+   "size": 3749660,
    "file": "packs/violet-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "voyages-of-doctor-dolittle",
@@ -11329,10 +11329,10 @@
    "series": "杜立德醫生",
    "series_no": 2,
    "v": 1,
-   "ver": "825d7bd8da",
-   "size": 3396406,
+   "ver": "dba1848900",
+   "size": 3396864,
    "file": "packs/voyages-of-doctor-dolittle.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "war-and-peace",
@@ -11353,10 +11353,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "291536a89d",
-   "size": 22909004,
+   "ver": "4b6e357750",
+   "size": 22913444,
    "file": "packs/war-and-peace.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "warlord-of-mars",
@@ -11379,10 +11379,10 @@
    "series": "火星",
    "series_no": 3,
    "v": 1,
-   "ver": "f85db48ad3",
-   "size": 2350869,
+   "ver": "d38f9d8179",
+   "size": 2369131,
    "file": "packs/warlord-of-mars.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "water-babies",
@@ -11403,10 +11403,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "9d4e07b036",
-   "size": 1926808,
+   "ver": "b34c8637eb",
+   "size": 1930635,
    "file": "packs/water-babies.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wet-magic",
@@ -11427,10 +11427,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "0d0969c0a1",
-   "size": 1736957,
+   "ver": "2a01e3c30c",
+   "size": 1741341,
    "file": "packs/wet-magic.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "what-katy-did",
@@ -11453,10 +11453,10 @@
    "series": "凱蒂",
    "series_no": 1,
    "v": 1,
-   "ver": "cb7e7c4a28",
-   "size": 1773505,
+   "ver": "064c08dd58",
+   "size": 1775261,
    "file": "packs/what-katy-did.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "what-katy-did-at-school",
@@ -11479,10 +11479,10 @@
    "series": "凱蒂",
    "series_no": 2,
    "v": 1,
-   "ver": "668d5165f4",
-   "size": 1831358,
+   "ver": "ef14506ea5",
+   "size": 1834761,
    "file": "packs/what-katy-did-at-school.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "what-katy-did-next",
@@ -11505,10 +11505,10 @@
    "series": "凱蒂",
    "series_no": 3,
    "v": 1,
-   "ver": "ee04e639d7",
-   "size": 2104457,
+   "ver": "1226081cba",
+   "size": 2114217,
    "file": "packs/what-katy-did-next.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "when-patty-went-to-college",
@@ -11531,10 +11531,10 @@
    "series": "佩蒂",
    "series_no": 2,
    "v": 1,
-   "ver": "cc1e3ba49f",
-   "size": 1448539,
+   "ver": "bb13f2fa5d",
+   "size": 1451956,
    "file": "packs/when-patty-went-to-college.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "where-angels-fear-to-tread",
@@ -11555,10 +11555,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "4ebe7ecf16",
-   "size": 1698392,
+   "ver": "b6619b557f",
+   "size": 1709515,
    "file": "packs/where-angels-fear-to-tread.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "white-company",
@@ -11581,10 +11581,10 @@
    "series": "白色兵團",
    "series_no": 1,
    "v": 1,
-   "ver": "b1bbaf77cc",
-   "size": 5459833,
+   "ver": "2e77343a93",
+   "size": 5476009,
    "file": "packs/white-company.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "white-fang",
@@ -11605,10 +11605,10 @@
    "genre": "動物",
    "country": "美國",
    "v": 1,
-   "ver": "01a5627049",
-   "size": 2900876,
+   "ver": "846883df01",
+   "size": 2917531,
    "file": "packs/white-fang.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "white-nights-and-other-stories",
@@ -11629,10 +11629,10 @@
    "genre": "短篇",
    "country": "俄國",
    "v": 1,
-   "ver": "cf99eb1e1f",
-   "size": 4327484,
+   "ver": "d69790f0d6",
+   "size": 4351009,
    "file": "packs/white-nights-and-other-stories.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "whitefoot-the-wood-mouse",
@@ -11681,10 +11681,10 @@
    "series": "溫西勳爵",
    "series_no": 1,
    "v": 1,
-   "ver": "317ffdfaac",
-   "size": 2092519,
+   "ver": "e5dd42d517",
+   "size": 2103759,
    "file": "packs/whose-body.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wild-animals-i-have-known",
@@ -11707,10 +11707,10 @@
    "series": "西頓動物記",
    "series_no": 1,
    "v": 1,
-   "ver": "c699872279",
-   "size": 1944023,
+   "ver": "c28740f6ad",
+   "size": 1956258,
    "file": "packs/wild-animals-i-have-known.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "winnie-the-pooh",
@@ -11759,10 +11759,10 @@
    "series": "布朗神父",
    "series_no": 2,
    "v": 1,
-   "ver": "b84b7082fc",
-   "size": 2650870,
+   "ver": "297a3890e3",
+   "size": 2669514,
    "file": "packs/wisdom-of-father-brown.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "with-clive-in-india",
@@ -11785,10 +11785,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 1,
    "v": 1,
-   "ver": "cd45aa382c",
-   "size": 4744366,
+   "ver": "04ae126f24",
+   "size": 4754483,
    "file": "packs/with-clive-in-india.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "with-wolfe-in-canada",
@@ -11811,10 +11811,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 7,
    "v": 1,
-   "ver": "1801b48eb4",
-   "size": 4373699,
+   "ver": "7978aee1d5",
+   "size": 4384024,
    "file": "packs/with-wolfe-in-canada.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "woman-in-white",
@@ -11835,10 +11835,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "c6b7c755bb",
-   "size": 9108320,
+   "ver": "e2dcd6617f",
+   "size": 9126005,
    "file": "packs/woman-in-white.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wonder-book-for-girls-and-boys",
@@ -11861,10 +11861,10 @@
    "series": "霍桑神話",
    "series_no": 1,
    "v": 1,
-   "ver": "3d5261f790",
-   "size": 2015010,
+   "ver": "3d975e9ca0",
+   "size": 2023356,
    "file": "packs/wonder-book-for-girls-and-boys.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "wonderful-adventures-of-nils",
@@ -11885,10 +11885,10 @@
    "genre": "奇幻",
    "country": "瑞典",
    "v": 1,
-   "ver": "0951e23a55",
-   "size": 5881245,
+   "ver": "98ae3d7e5c",
+   "size": 5890887,
    "file": "packs/wonderful-adventures-of-nils.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wonderful-garden",
@@ -11909,10 +11909,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "0e64e9b098",
-   "size": 2486080,
+   "ver": "8ee0a139a8",
+   "size": 2487316,
    "file": "packs/wonderful-garden.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wouldbegoods",
@@ -11935,10 +11935,10 @@
    "series": "尋寶的孩子們",
    "series_no": 2,
    "v": 1,
-   "ver": "b1301bb5de",
-   "size": 2589476,
+   "ver": "85bd8f3b57",
+   "size": 2594264,
    "file": "packs/wouldbegoods.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wulf-the-saxon",
@@ -11961,10 +11961,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 9,
    "v": 1,
-   "ver": "2827d887ad",
-   "size": 4549681,
+   "ver": "d3339b6c8b",
+   "size": 4560174,
    "file": "packs/wulf-the-saxon.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "wuthering-heights",
@@ -11985,10 +11985,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "66a62c5a5d",
-   "size": 4425538,
+   "ver": "6df8a00cd5",
+   "size": 4448971,
    "file": "packs/wuthering-heights.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "yellow-fairy-book",
@@ -12011,10 +12011,10 @@
    "series": "彩色童話",
    "series_no": 3.5,
    "v": 1,
-   "ver": "8574b30d01",
-   "size": 4313683,
+   "ver": "c0f2b00880",
+   "size": 4315473,
    "file": "packs/yellow-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "yellow-wallpaper",
@@ -12035,10 +12035,10 @@
    "genre": "驚悚",
    "country": "美國",
    "v": 1,
-   "ver": "002b3371bb",
-   "size": 249229,
+   "ver": "c4827b368f",
+   "size": 249638,
    "file": "packs/yellow-wallpaper.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-09"
   },
   {
    "id": "young-carthaginian",
@@ -12061,10 +12061,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 5,
    "v": 1,
-   "ver": "7ac36dfcda",
-   "size": 4512335,
+   "ver": "0958a72dc1",
+   "size": 4534447,
    "file": "packs/young-carthaginian.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   }
  ]
 }
