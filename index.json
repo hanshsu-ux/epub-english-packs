@@ -1078,10 +1078,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 6,
    "v": 1,
-   "ver": "27a34a1787",
-   "size": 1879309,
+   "ver": "a8322ac6ff",
+   "size": 1883202,
    "file": "packs/aunt-jane-s-nieces-and-uncle-john.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-at-millville",
@@ -1104,10 +1104,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 3,
    "v": 1,
-   "ver": "a0a1ef1bc9",
-   "size": 2148610,
+   "ver": "587d3bf9d0",
+   "size": 2154895,
    "file": "packs/aunt-jane-s-nieces-at-millville.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-at-work",
@@ -1130,10 +1130,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 4,
    "v": 1,
-   "ver": "6231c4442d",
-   "size": 1931747,
+   "ver": "ca6cb7d2c7",
+   "size": 1934892,
    "file": "packs/aunt-jane-s-nieces-at-work.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-in-society",
@@ -1156,10 +1156,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 5,
    "v": 1,
-   "ver": "4b937aef57",
-   "size": 1979677,
+   "ver": "1729a58aff",
+   "size": 1986074,
    "file": "packs/aunt-jane-s-nieces-in-society.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-on-the-ranch",
@@ -1182,10 +1182,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 8,
    "v": 1,
-   "ver": "aabdc08fc1",
-   "size": 1876875,
+   "ver": "f0cf9c1072",
+   "size": 1881154,
    "file": "packs/aunt-jane-s-nieces-on-the-ranch.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-on-vacation",
@@ -1208,10 +1208,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 7,
    "v": 1,
-   "ver": "886e15fe8e",
-   "size": 2119388,
+   "ver": "ef15ee77d1",
+   "size": 2123324,
    "file": "packs/aunt-jane-s-nieces-on-vacation.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jo-s-scrap-bag",
@@ -1232,10 +1232,10 @@
    "genre": "短篇",
    "country": "美國",
    "v": 1,
-   "ver": "e6fd64ea95",
-   "size": 1638474,
+   "ver": "c6995055cf",
+   "size": 1641053,
    "file": "packs/aunt-jo-s-scrap-bag.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ayesha-the-return-of-she",
@@ -1258,10 +1258,10 @@
    "series": "她",
    "series_no": 2,
    "v": 1,
-   "ver": "bdf38601dd",
-   "size": 4097888,
+   "ver": "e495c854b0",
+   "size": 4111545,
    "file": "packs/ayesha-the-return-of-she.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "baree-son-of-kazan",
@@ -1284,10 +1284,10 @@
    "series": "卡讚",
    "series_no": 2,
    "v": 1,
-   "ver": "62e1fde2d7",
-   "size": 2707984,
+   "ver": "a7a5a61c48",
+   "size": 2710836,
    "file": "packs/baree-son-of-kazan.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "beasts-of-tarzan",
@@ -1310,10 +1310,10 @@
    "series": "泰山",
    "series_no": 3,
    "v": 1,
-   "ver": "1e3f0a9c29",
-   "size": 2751471,
+   "ver": "6a77b3b2dc",
+   "size": 2773180,
    "file": "packs/beasts-of-tarzan.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "beautiful-joe",
@@ -1334,10 +1334,10 @@
    "genre": "動物",
    "country": "加拿大",
    "v": 1,
-   "ver": "b1e8b7e9cf",
-   "size": 3451147,
+   "ver": "bcc9799428",
+   "size": 3452219,
    "file": "packs/beautiful-joe.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "belgian-twins",
@@ -1360,10 +1360,10 @@
    "series": "世界雙胞胎",
    "series_no": 6,
    "v": 1,
-   "ver": "e6db74bb08",
-   "size": 995090,
+   "ver": "22dce9df05",
+   "size": 995272,
    "file": "packs/belgian-twins.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ben-pepper",
@@ -1386,10 +1386,10 @@
    "series": "五個小胡椒",
    "series_no": 8,
    "v": 1,
-   "ver": "4c24c631f5",
-   "size": 3168475,
+   "ver": "2022c37332",
+   "size": 3170701,
    "file": "packs/ben-pepper.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ben-the-luggage-boy",
@@ -1412,10 +1412,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 5,
    "v": 1,
-   "ver": "fe383d2cbc",
-   "size": 1997370,
+   "ver": "2913ad6db2",
+   "size": 1998076,
    "file": "packs/ben-the-luggage-boy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "beric-the-briton",
@@ -1438,10 +1438,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 8,
    "v": 1,
-   "ver": "786d69b2d2",
-   "size": 5125128,
+   "ver": "ef911601f5",
+   "size": 5139159,
    "file": "packs/beric-the-briton.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "betrothed",
@@ -1462,10 +1462,10 @@
    "genre": "經典",
    "country": "義大利",
    "v": 1,
-   "ver": "e30d864230",
-   "size": 6208412,
+   "ver": "c62d057b0b",
+   "size": 6235070,
    "file": "packs/betrothed.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "betty-zane",
@@ -1488,10 +1488,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 1,
    "v": 1,
-   "ver": "9b09f8e871",
-   "size": 3442631,
+   "ver": "60897a9956",
+   "size": 3463057,
    "file": "packs/betty-zane.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "billy-mink",
@@ -1564,10 +1564,10 @@
    "genre": "童話",
    "country": "比利時",
    "v": 1,
-   "ver": "dc3740e3e4",
-   "size": 1036187,
+   "ver": "f7a887f740",
+   "size": 1038343,
    "file": "packs/blue-bird.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "blue-fairy-book",
@@ -1590,10 +1590,10 @@
    "series": "彩色童話",
    "series_no": 1,
    "v": 1,
-   "ver": "10b9e7e055",
-   "size": 4997655,
+   "ver": "c8231c25d4",
+   "size": 5003993,
    "file": "packs/blue-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bobbsey-twins",
@@ -1668,10 +1668,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 7,
    "v": 1,
-   "ver": "20e3484031",
-   "size": 1556952,
+   "ver": "33a211a95c",
+   "size": 1557222,
    "file": "packs/bobbsey-twins-at-meadow-brook.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bobbsey-twins-at-school",
@@ -1766,16 +1766,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 21,
+   "refined": 19,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 9,
    "v": 1,
-   "ver": "2d6d36438c",
-   "size": 1644096,
+   "ver": "0b0b2bd6e9",
+   "size": 1643403,
    "file": "packs/bobbsey-twins-in-a-great-city.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bobbsey-twins-in-the-country",
@@ -1798,10 +1798,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 2,
    "v": 1,
-   "ver": "58167f8767",
-   "size": 1673134,
+   "ver": "3704bb6f05",
+   "size": 1673327,
    "file": "packs/bobbsey-twins-in-the-country.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bobbsey-twins-in-the-great-west",
@@ -1876,10 +1876,10 @@
    "series": "鮑伯西雙胞胎",
    "series_no": 10,
    "v": 1,
-   "ver": "c5eabd1766",
-   "size": 1584431,
+   "ver": "989f0721d3",
+   "size": 1584488,
    "file": "packs/bobbsey-twins-on-blueberry-island.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bobbsey-twins-on-the-deep-blue-sea",
@@ -1926,10 +1926,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "26e0651230",
-   "size": 1439540,
+   "ver": "dccbb9b382",
+   "size": 1440514,
    "file": "packs/book-of-dragons.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "book-of-myths",
@@ -1950,10 +1950,10 @@
    "genre": "神話",
    "country": "英國",
    "v": 1,
-   "ver": "16722cec60",
-   "size": 3605657,
+   "ver": "7cf6c9d77d",
+   "size": 3618612,
    "file": "packs/book-of-myths.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "botchan",
@@ -1974,10 +1974,10 @@
    "genre": "經典",
    "country": "日本",
    "v": 1,
-   "ver": "03ef54e793",
-   "size": 1720719,
+   "ver": "4ee4f3381c",
+   "size": 1724761,
    "file": "packs/botchan.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bowser-the-hound",
@@ -2024,10 +2024,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "75e045e29f",
-   "size": 12294674,
+   "ver": "87cb2327a9",
+   "size": 12322729,
    "file": "packs/brothers-karamazov.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "brown-fairy-book",
@@ -2050,10 +2050,10 @@
    "series": "彩色童話",
    "series_no": 7,
    "v": 1,
-   "ver": "ca8cc4ae50",
-   "size": 3696684,
+   "ver": "5e562c3646",
+   "size": 3700683,
    "file": "packs/brown-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "buddy-and-brighteyes-pigg",
@@ -2076,10 +2076,10 @@
    "series": "睡前故事",
    "series_no": 5,
    "v": 1,
-   "ver": "140b1dab2d",
-   "size": 1632098,
+   "ver": "a0634d5d23",
+   "size": 1632127,
    "file": "packs/buddy-and-brighteyes-pigg.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "bulfinch-s-mythology-the-age-of-fable",
