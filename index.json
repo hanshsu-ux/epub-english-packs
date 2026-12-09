@@ -7166,10 +7166,10 @@
    "series": "尋寶的孩子們",
    "series_no": 3,
    "v": 1,
-   "ver": "7723c6bdcc",
-   "size": 2208237,
+   "ver": "bc59332c34",
+   "size": 2212459,
    "file": "packs/new-treasure-seekers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "news-from-nowhere",
@@ -7190,10 +7190,10 @@
    "genre": "科幻",
    "country": "英國",
    "v": 1,
-   "ver": "1cb62b4230",
-   "size": 3098224,
+   "ver": "3b0da1e88b",
+   "size": 3103808,
    "file": "packs/news-from-nowhere.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "nine-unlikely-tales",
@@ -7214,10 +7214,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "af19981f45",
-   "size": 1543502,
+   "ver": "92a1128121",
+   "size": 1544137,
    "file": "packs/nine-unlikely-tales.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "nobody-s-boy",
@@ -7238,10 +7238,10 @@
    "genre": "生活",
    "country": "法國",
    "v": 1,
-   "ver": "97b32e8781",
-   "size": 3329115,
+   "ver": "efe0b56760",
+   "size": 3330875,
    "file": "packs/nobody-s-boy.json",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "notes-from-the-underground",
@@ -7262,10 +7262,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "aa823ddc22",
-   "size": 1885534,
+   "ver": "12fadd1e36",
+   "size": 1892455,
    "file": "packs/notes-from-the-underground.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "o-pioneers",
@@ -7286,10 +7286,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "1c87b088d9",
-   "size": 2347375,
+   "ver": "f2a6ce0e7d",
+   "size": 2349455,
    "file": "packs/o-pioneers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "oh-money-money",
@@ -7310,10 +7310,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "d017b780d5",
-   "size": 2785330,
+   "ver": "c47a4a24e3",
+   "size": 2787785,
    "file": "packs/oh-money-money.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "old-fashioned-girl",
@@ -7334,10 +7334,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "8f7ebfaf2c",
-   "size": 3689007,
+   "ver": "4a5a6aa59e",
+   "size": 3703040,
    "file": "packs/old-fashioned-girl.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "old-granny-fox",
@@ -7386,10 +7386,10 @@
    "series": "鮑德溫故事",
    "series_no": 4,
    "v": 1,
-   "ver": "6cf94b82d7",
-   "size": 1657359,
+   "ver": "86e75b5c6f",
+   "size": 1657616,
    "file": "packs/old-greek-stories.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "old-mother-west-wind",
@@ -7412,10 +7412,10 @@
    "series": "西風媽媽",
    "series_no": 1,
    "v": 1,
-   "ver": "099405c072",
-   "size": 782149,
+   "ver": "fc2c59dd0b",
+   "size": 781895,
    "file": "packs/old-mother-west-wind.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "olive-fairy-book",
@@ -7438,10 +7438,10 @@
    "series": "彩色童話",
    "series_no": 9,
    "v": 1,
-   "ver": "b62dcc1897",
-   "size": 3444002,
+   "ver": "b6a645fff5",
+   "size": 3444579,
    "file": "packs/olive-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "oliver-twist",
@@ -7462,10 +7462,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "3986e2a4f4",
-   "size": 6227963,
+   "ver": "7699c9800f",
+   "size": 6245893,
    "file": "packs/oliver-twist.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "orange-fairy-book",
@@ -7488,10 +7488,10 @@
    "series": "彩色童話",
    "series_no": 8,
    "v": 1,
-   "ver": "54b3f20eac",
-   "size": 3693810,
+   "ver": "eb1caf7dc4",
+   "size": 3695904,
    "file": "packs/orange-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "oswald-bastable-and-others",
@@ -7514,10 +7514,10 @@
    "series": "尋寶的孩子們",
    "series_no": 4,
    "v": 1,
-   "ver": "2c062c6390",
-   "size": 2414561,
+   "ver": "93cfe802d6",
+   "size": 2416846,
    "file": "packs/oswald-bastable-and-others.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "ozma-of-oz",
@@ -7540,10 +7540,10 @@
    "series": "綠野仙蹤",
    "series_no": 3,
    "v": 1,
-   "ver": "6e7f04ac23",
-   "size": 1628303,
+   "ver": "450b2a4d87",
+   "size": 1628301,
    "file": "packs/ozma-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "patchwork-girl-of-oz",
@@ -7566,10 +7566,10 @@
    "series": "綠野仙蹤",
    "series_no": 7,
    "v": 1,
-   "ver": "31c91e8c5e",
-   "size": 2264402,
+   "ver": "25731344fe",
+   "size": 2264759,
    "file": "packs/patchwork-girl-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pathfinder",
@@ -7592,10 +7592,10 @@
    "series": "皮襪子故事",
    "series_no": 3,
    "v": 1,
-   "ver": "6610ec659e",
-   "size": 6230680,
+   "ver": "9af8ac6b92",
+   "size": 6256757,
    "file": "packs/pathfinder.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "patty-at-home",
@@ -7618,10 +7618,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 2,
    "v": 1,
-   "ver": "69ca4f6343",
-   "size": 1884019,
+   "ver": "eb0961335d",
+   "size": 1884990,
    "file": "packs/patty-at-home.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "patty-fairfield",
@@ -7644,10 +7644,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 1,
    "v": 1,
-   "ver": "f5d7148472",
-   "size": 1792068,
+   "ver": "8814a34de5",
+   "size": 1793559,
    "file": "packs/patty-fairfield.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "patty-in-the-city",
@@ -7670,10 +7670,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 3,
    "v": 1,
-   "ver": "73ffe49bc9",
-   "size": 2075507,
+   "ver": "de8761bd4b",
+   "size": 2078075,
    "file": "packs/patty-in-the-city.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "patty-s-summer-days",
@@ -7696,10 +7696,10 @@
    "series": "佩蒂・費爾菲德",
    "series_no": 4,
    "v": 1,
-   "ver": "61ece751e6",
-   "size": 2301598,
+   "ver": "ff6f0cdd1c",
+   "size": 2304612,
    "file": "packs/patty-s-summer-days.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pellucidar",
@@ -7722,10 +7722,10 @@
    "series": "佩魯西達",
    "series_no": 2,
    "v": 1,
-   "ver": "ad606d749d",
-   "size": 2250425,
+   "ver": "e29f98e5e4",
+   "size": 2270589,
    "file": "packs/pellucidar.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "persuasion",
@@ -7746,10 +7746,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "0999af1427",
-   "size": 3177865,
+   "ver": "02618ba4f9",
+   "size": 3187082,
    "file": "packs/persuasion.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "peter-pan-in-kensington-gardens",
@@ -7771,10 +7771,10 @@
    "country": "英國",
    "series": "彼得潘",
    "v": 1,
-   "ver": "5a0eabc996",
-   "size": 606606,
+   "ver": "511a1718b9",
+   "size": 607700,
    "file": "packs/peter-pan-in-kensington-gardens.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "phantom-of-the-opera",
@@ -7795,10 +7795,10 @@
    "genre": "驚悚",
    "country": "法國",
    "v": 1,
-   "ver": "82decd122c",
-   "size": 3102240,
+   "ver": "dae68dad43",
+   "size": 3109871,
    "file": "packs/phantom-of-the-opera.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "phil-the-fiddler",
@@ -7819,10 +7819,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "205a661698",
-   "size": 1809831,
+   "ver": "0cbacf7d82",
+   "size": 1810338,
    "file": "packs/phil-the-fiddler.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "phoenix-and-the-carpet",
@@ -7845,10 +7845,10 @@
    "series": "沙精",
    "series_no": 2,
    "v": 1,
-   "ver": "73b0d499a0",
-   "size": 2052347,
+   "ver": "1447b49daf",
+   "size": 2054931,
    "file": "packs/phoenix-and-the-carpet.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "phronsie-pepper",
@@ -7871,10 +7871,10 @@
    "series": "五個小胡椒",
    "series_no": 4,
    "v": 1,
-   "ver": "644f8fbe70",
-   "size": 2721939,
+   "ver": "2d6d62e939",
+   "size": 2723687,
    "file": "packs/phronsie-pepper.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pickwick-papers",
@@ -7895,10 +7895,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "ebaf691485",
-   "size": 10660335,
+   "ver": "16fe863a4d",
+   "size": 10699709,
    "file": "packs/pickwick-papers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "picture-of-dorian-gray",
@@ -7919,10 +7919,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "e81e8643ef",
-   "size": 2771976,
+   "ver": "898b3aedf3",
+   "size": 2784197,
    "file": "packs/picture-of-dorian-gray.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "pink-fairy-book",
@@ -7945,10 +7945,10 @@
    "series": "彩色童話",
    "series_no": 3.6,
    "v": 1,
-   "ver": "46e86436d7",
-   "size": 3758857,
+   "ver": "f10029b3af",
+   "size": 3758965,
    "file": "packs/pink-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pioneers",
@@ -7971,10 +7971,10 @@
    "series": "皮襪子故事",
    "series_no": 4,
    "v": 1,
-   "ver": "9c4aba4483",
-   "size": 6466620,
+   "ver": "611819dbcc",
+   "size": 6497615,
    "file": "packs/pioneers.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "poison-belt",
@@ -7997,10 +7997,10 @@
    "series": "查林傑教授",
    "series_no": 2,
    "v": 1,
-   "ver": "29397e051d",
-   "size": 1094222,
+   "ver": "c1fe8ccb22",
+   "size": 1104397,
    "file": "packs/poison-belt.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pollyanna-grows-up",
@@ -8023,10 +8023,10 @@
    "series": "波麗安娜",
    "series_no": 2,
    "v": 1,
-   "ver": "ab20abc7cf",
-   "size": 2792095,
+   "ver": "2a82e18324",
+   "size": 2793758,
    "file": "packs/pollyanna-grows-up.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "prairie",
@@ -8049,10 +8049,10 @@
    "series": "皮襪子故事",
    "series_no": 5,
    "v": 1,
-   "ver": "3fcd083bd4",
-   "size": 6377627,
+   "ver": "2a5d2f870b",
+   "size": 6411471,
    "file": "packs/prairie.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "pride-and-prejudice",
@@ -8073,10 +8073,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "318c7ee4f5",
-   "size": 5010433,
+   "ver": "a6ebf77fa2",
+   "size": 5013815,
    "file": "packs/pride-and-prejudice.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "princess-and-curdie",
@@ -8099,10 +8099,10 @@
    "series": "公主與哥布林",
    "series_no": 2,
    "v": 1,
-   "ver": "6862ed6253",
-   "size": 2477042,
+   "ver": "befcb417f1",
+   "size": 2479816,
    "file": "packs/princess-and-curdie.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "princess-and-goblin",
@@ -8125,10 +8125,10 @@
    "series": "公主與哥布林",
    "series_no": 1,
    "v": 1,
-   "ver": "fc4468bb67",
-   "size": 2203252,
+   "ver": "3bb109fcb2",
+   "size": 2203556,
    "file": "packs/princess-and-goblin.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "princess-of-mars",
@@ -8151,10 +8151,10 @@
    "series": "火星",
    "series_no": 1,
    "v": 1,
-   "ver": "d82252e042",
-   "size": 3001009,
+   "ver": "6938834a31",
+   "size": 3015164,
    "file": "packs/princess-of-mars.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "prisoner-of-zenda",
