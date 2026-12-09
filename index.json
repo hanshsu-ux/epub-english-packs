@@ -9209,10 +9209,10 @@
    "series": "紅花俠",
    "series_no": 1,
    "v": 1,
-   "ver": "634c3726a1",
-   "size": 3483998,
+   "ver": "59e8dabbe5",
+   "size": 3495235,
    "file": "packs/scarlet-pimpernel.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "scotch-twins",
@@ -9235,10 +9235,10 @@
    "series": "世界雙胞胎",
    "series_no": 9,
    "v": 1,
-   "ver": "8c817c24e9",
-   "size": 1218673,
+   "ver": "bc2b772b6f",
+   "size": 1219196,
    "file": "packs/scotch-twins.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sea-fairies",
@@ -9261,10 +9261,10 @@
    "series": "小崔特",
    "series_no": 1,
    "v": 1,
-   "ver": "796c8da394",
-   "size": 1764732,
+   "ver": "0a993494b2",
+   "size": 1764911,
    "file": "packs/sea-fairies.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "second-jungle-book",
@@ -9287,10 +9287,10 @@
    "series": "叢林奇譚",
    "series_no": 2,
    "v": 1,
-   "ver": "834e2f37ff",
-   "size": 2110980,
+   "ver": "f0718dbfd7",
+   "size": 2117858,
    "file": "packs/second-jungle-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sense-and-sensibility",
@@ -9311,10 +9311,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "2040dfa781",
-   "size": 4805789,
+   "ver": "3a328f5b37",
+   "size": 4812303,
    "file": "packs/sense-and-sensibility.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "she",
@@ -9337,10 +9337,10 @@
    "series": "她",
    "series_no": 1,
    "v": 1,
-   "ver": "ad21e50a18",
-   "size": 4183536,
+   "ver": "29f4192632",
+   "size": 4196210,
    "file": "packs/she.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "siddhartha",
@@ -9361,10 +9361,10 @@
    "genre": "經典",
    "country": "德國",
    "v": 1,
-   "ver": "d327292a0d",
-   "size": 1495116,
+   "ver": "19fd9f6acc",
+   "size": 1498086,
    "file": "packs/siddhartha.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sign-of-the-four",
@@ -9387,10 +9387,10 @@
    "series": "福爾摩斯",
    "series_no": 2,
    "v": 1,
-   "ver": "b9e8e8b689",
-   "size": 1629708,
+   "ver": "82e271bdd8",
+   "size": 1635299,
    "file": "packs/sign-of-the-four.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sink-or-swim",
@@ -9411,10 +9411,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "48e987e8f1",
-   "size": 2699649,
+   "ver": "5793b92c2a",
+   "size": 2702376,
    "file": "packs/sink-or-swim.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sir-nigel",
@@ -9437,10 +9437,10 @@
    "series": "白色兵團",
    "series_no": 2,
    "v": 1,
-   "ver": "b58511f902",
-   "size": 4594034,
+   "ver": "339e2b84d6",
+   "size": 4612165,
    "file": "packs/sir-nigel.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sky-island",
@@ -9463,10 +9463,10 @@
    "series": "小崔特",
    "series_no": 2,
    "v": 1,
-   "ver": "21597a9a5d",
-   "size": 2298052,
+   "ver": "0a4a1a408d",
+   "size": 2298389,
    "file": "packs/sky-island.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "skylark-of-space",
@@ -9489,10 +9489,10 @@
    "series": "雲雀號",
    "series_no": 1,
    "v": 1,
-   "ver": "020a5b49fc",
-   "size": 3208033,
+   "ver": "a48a5eda23",
+   "size": 3219760,
    "file": "packs/skylark-of-space.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "something-new",
@@ -9515,10 +9515,10 @@
    "series": "布蘭丁斯城堡",
    "series_no": 1,
    "v": 1,
-   "ver": "119e50baf9",
-   "size": 2627462,
+   "ver": "a1556f7b8a",
+   "size": 2645222,
    "file": "packs/something-new.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "son-of-tarzan",
@@ -9541,10 +9541,10 @@
    "series": "泰山",
    "series_no": 4,
    "v": 1,
-   "ver": "99749ff649",
-   "size": 3793559,
+   "ver": "b076bd3140",
+   "size": 3821809,
    "file": "packs/son-of-tarzan.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sorrows-of-young-werther",
@@ -9565,10 +9565,10 @@
    "genre": "經典",
    "country": "德國",
    "v": 1,
-   "ver": "25672404a9",
-   "size": 1724233,
+   "ver": "4f27063262",
+   "size": 1736933,
    "file": "packs/sorrows-of-young-werther.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "spartan-twins",
@@ -9591,10 +9591,10 @@
    "series": "世界雙胞胎",
    "series_no": 8,
    "v": 1,
-   "ver": "2ee01144dc",
-   "size": 745758,
+   "ver": "d606eb938c",
+   "size": 746985,
    "file": "packs/spartan-twins.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "spirit-of-the-border",
@@ -9617,10 +9617,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 2,
    "v": 1,
-   "ver": "3f673d65a8",
-   "size": 3506469,
+   "ver": "fb83440912",
+   "size": 3528807,
    "file": "packs/spirit-of-the-border.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "stories-polly-pepper-told",
@@ -9643,10 +9643,10 @@
    "series": "五個小胡椒",
    "series_no": 5,
    "v": 1,
-   "ver": "5c8da22598",
-   "size": 2904575,
+   "ver": "1db46b263f",
+   "size": 2904027,
    "file": "packs/stories-polly-pepper-told.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-girl",
@@ -9669,10 +9669,10 @@
    "series": "說故事的女孩",
    "series_no": 1,
    "v": 1,
-   "ver": "7207edda77",
-   "size": 3255008,
+   "ver": "a621cf47da",
+   "size": 3264379,
    "file": "packs/story-girl.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-of-doctor-dolittle",
@@ -9695,10 +9695,10 @@
    "series": "杜立德醫生",
    "series_no": 1,
    "v": 1,
-   "ver": "534d87b0c6",
-   "size": 1151413,
+   "ver": "c7075749a5",
+   "size": 1151490,
    "file": "packs/story-of-doctor-dolittle.json",
-   "updated": "2026-11-30"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-of-my-life",
@@ -9719,10 +9719,10 @@
    "genre": "紀實",
    "country": "美國",
    "v": 1,
-   "ver": "b211fd4e18",
-   "size": 1810130,
+   "ver": "72c1d47b08",
+   "size": 1814940,
    "file": "packs/story-of-my-life.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-of-siegfried",
@@ -9745,10 +9745,10 @@
    "series": "鮑德溫故事",
    "series_no": 6,
    "v": 1,
-   "ver": "2738ae3bec",
-   "size": 2777699,
+   "ver": "c0886f0151",
+   "size": 2782856,
    "file": "packs/story-of-siegfried.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-of-the-amulet",
@@ -9771,10 +9771,10 @@
    "series": "沙精",
    "series_no": 3,
    "v": 1,
-   "ver": "894fafbd4e",
-   "size": 2256074,
+   "ver": "236f420a82",
+   "size": 2257337,
    "file": "packs/story-of-the-amulet.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "story-of-the-treasure-seekers",
@@ -9797,10 +9797,10 @@
    "series": "尋寶的孩子們",
    "series_no": 1,
    "v": 1,
-   "ver": "ac8d27338d",
-   "size": 1818896,
+   "ver": "2ef22f95c3",
+   "size": 1819735,
    "file": "packs/story-of-the-treasure-seekers.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "struggling-upward",
@@ -9821,10 +9821,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "d818bb8941",
-   "size": 2195076,
+   "ver": "ac779a85a6",
+   "size": 2195342,
    "file": "packs/struggling-upward.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "study-in-scarlet",
@@ -9847,10 +9847,10 @@
    "series": "福爾摩斯",
    "series_no": 1,
    "v": 1,
-   "ver": "c3d2dffe0c",
-   "size": 1780189,
+   "ver": "ce7569a10d",
+   "size": 1790964,
    "file": "packs/study-in-scarlet.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "sunshine-sketches-of-a-little-town",
@@ -9871,10 +9871,10 @@
    "genre": "幽默",
    "country": "加拿大",
    "v": 1,
-   "ver": "6527ab6a08",
-   "size": 2184098,
+   "ver": "e3bb019613",
+   "size": 2193417,
    "file": "packs/sunshine-sketches-of-a-little-town.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "swiss-family-robinson",
@@ -9945,10 +9945,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "24a4a929d7",
-   "size": 5223367,
+   "ver": "0d23a058a0",
+   "size": 5243648,
    "file": "packs/tale-of-two-cities.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tales-from-shakespeare",
@@ -9969,10 +9969,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "bb09065e73",
-   "size": 3758096,
+   "ver": "ece01c6b10",
+   "size": 3777842,
    "file": "packs/tales-from-shakespeare.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "talisman",
@@ -9995,10 +9995,10 @@
    "series": "威佛利小說",
    "series_no": 3,
    "v": 1,
-   "ver": "0d8b9d8877",
-   "size": 4787035,
+   "ver": "7d1ea5469c",
+   "size": 4814840,
    "file": "packs/talisman.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tanglewood-tales",
@@ -10021,10 +10021,10 @@
    "series": "霍桑神話",
    "series_no": 2,
    "v": 1,
-   "ver": "240ae83647",
-   "size": 2411769,
+   "ver": "1f1d546920",
+   "size": 2423441,
    "file": "packs/tanglewood-tales.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tarzan-and-the-golden-lion",
@@ -10047,10 +10047,10 @@
    "series": "泰山",
    "series_no": 9,
    "v": 1,
-   "ver": "59a0fa4373",
-   "size": 3140106,
+   "ver": "845edb82bc",
+   "size": 3157707,
    "file": "packs/tarzan-and-the-golden-lion.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tarzan-and-the-jewels-of-opar",
@@ -10073,10 +10073,10 @@
    "series": "泰山",
    "series_no": 5,
    "v": 1,
-   "ver": "0dd3566015",
-   "size": 2897091,
+   "ver": "eb6912037c",
+   "size": 2923112,
    "file": "packs/tarzan-and-the-jewels-of-opar.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "tarzan-of-the-apes",
@@ -10099,10 +10099,10 @@
    "series": "泰山",
    "series_no": 1,
    "v": 1,
-   "ver": "f061c453ff",
-   "size": 3558672,
+   "ver": "0d1319b564",
+   "size": 3581668,
    "file": "packs/tarzan-of-the-apes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tarzan-the-terrible",
@@ -10125,10 +10125,10 @@
    "series": "泰山",
    "series_no": 8,
    "v": 1,
-   "ver": "a95810e2e8",
-   "size": 3810111,
+   "ver": "fef74f787e",
+   "size": 3844367,
    "file": "packs/tarzan-the-terrible.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "tarzan-the-untamed",
@@ -10151,10 +10151,10 @@
    "series": "泰山",
    "series_no": 7,
    "v": 1,
-   "ver": "04707daf12",
-   "size": 4336709,
+   "ver": "4b2a4ed29f",
+   "size": 4367698,
    "file": "packs/tarzan-the-untamed.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "teeth-of-the-tiger",
@@ -10177,10 +10177,10 @@
    "series": "亞森・羅蘋",
    "series_no": 7,
    "v": 1,
-   "ver": "56080d2b9f",
-   "size": 4275069,
+   "ver": "19a488a717",
+   "size": 4293642,
    "file": "packs/teeth-of-the-tiger.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ten-years-later",
@@ -10203,10 +10203,10 @@
    "series": "三劍客",
    "series_no": 4,
    "v": 1,
-   "ver": "77e8b910af",
-   "size": 6822943,
+   "ver": "d7eb35bb70",
+   "size": 6835822,
    "file": "packs/ten-years-later.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "thief-in-the-night",
