@@ -5137,10 +5137,10 @@
    "genre": "少女",
    "country": "加拿大",
    "v": 1,
-   "ver": "fb7ad43029",
-   "size": 1629524,
+   "ver": "824ad1318f",
+   "size": 1633031,
    "file": "packs/kilmeny-of-the-orchard.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "king-solomon-s-mines",
@@ -5163,10 +5163,10 @@
    "series": "夸特曼",
    "series_no": 1,
    "v": 1,
-   "ver": "26c4b1f421",
-   "size": 3120674,
+   "ver": "8c2a7ee68b",
+   "size": 3128666,
    "file": "packs/king-solomon-s-mines.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lad-a-dog",
@@ -5189,10 +5189,10 @@
    "series": "萊德",
    "series_no": 1,
    "v": 1,
-   "ver": "8837eb94ed",
-   "size": 2886081,
+   "ver": "5e4a7e9bd5",
+   "size": 2907174,
    "file": "packs/lad-a-dog.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "laddie",
@@ -5213,10 +5213,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "29de72a222",
-   "size": 4872771,
+   "ver": "c9f5ff3edb",
+   "size": 4880520,
    "file": "packs/laddie.json",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "land-of-mist",
@@ -5239,10 +5239,10 @@
    "series": "查林傑教授",
    "series_no": 3,
    "v": 1,
-   "ver": "1dbf818948",
-   "size": 2628182,
+   "ver": "ae2dbbb7b9",
+   "size": 2647108,
    "file": "packs/land-of-mist.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "land-of-the-blue-flower",
@@ -5263,10 +5263,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "d626de3a11",
-   "size": 282526,
+   "ver": "cc8e9b4174",
+   "size": 283440,
    "file": "packs/land-of-the-blue-flower.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "last-of-the-mohicans",
@@ -5289,10 +5289,10 @@
    "series": "皮襪子故事",
    "series_no": 2,
    "v": 1,
-   "ver": "7463980f5d",
-   "size": 5924511,
+   "ver": "1f7503a64f",
+   "size": 5958584,
    "file": "packs/last-of-the-mohicans.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "last-trail",
@@ -5315,10 +5315,10 @@
    "series": "俄亥俄河三部曲",
    "series_no": 3,
    "v": 1,
-   "ver": "c91f6ae1f8",
-   "size": 2845143,
+   "ver": "bba362a06b",
+   "size": 2857418,
    "file": "packs/last-trail.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "le-morte-d-arthur",
@@ -5339,10 +5339,10 @@
    "genre": "神話",
    "country": "英國",
    "v": 1,
-   "ver": "f812af41f0",
-   "size": 5266347,
+   "ver": "e85e2d6025",
+   "size": 5266618,
    "file": "packs/le-morte-d-arthur.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "league-of-the-scarlet-pimpernel",
@@ -5365,10 +5365,10 @@
    "series": "紅花俠",
    "series_no": 5,
    "v": 1,
-   "ver": "c418b855c1",
-   "size": 2918193,
+   "ver": "6b7e470033",
+   "size": 2934956,
    "file": "packs/league-of-the-scarlet-pimpernel.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "leave-it-to-psmith",
@@ -5391,10 +5391,10 @@
    "series": "史密斯",
    "series_no": 4,
    "v": 1,
-   "ver": "3d632aa54a",
-   "size": 3110068,
+   "ver": "1967c3f28d",
+   "size": 3130163,
    "file": "packs/leave-it-to-psmith.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "legend-of-sleepy-hollow",
@@ -5415,10 +5415,10 @@
    "genre": "驚悚",
    "country": "美國",
    "v": 1,
-   "ver": "8f526d57a1",
-   "size": 561533,
+   "ver": "f1a58e81fa",
+   "size": 567767,
    "file": "packs/legend-of-sleepy-hollow.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "les-mis-rables",
@@ -5439,10 +5439,10 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "1bf5623539",
-   "size": 22102459,
+   "ver": "7699829895",
+   "size": 22127702,
    "file": "packs/les-mis-rables.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "light-princess",
@@ -5463,10 +5463,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "dee18bc88a",
-   "size": 772372,
+   "ver": "7f59566030",
+   "size": 773076,
    "file": "packs/light-princess.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lilac-fairy-book",
@@ -5489,10 +5489,10 @@
    "series": "彩色童話",
    "series_no": 10,
    "v": 1,
-   "ver": "37914b53c2",
-   "size": 3585128,
+   "ver": "c2ebdd5534",
+   "size": 3585628,
    "file": "packs/lilac-fairy-book.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel",
@@ -5515,10 +5515,10 @@
    "series": "小上校",
    "series_no": 1,
    "v": 1,
-   "ver": "75377914fb",
-   "size": 811458,
+   "ver": "fcb4c881c6",
+   "size": 811847,
    "file": "packs/little-colonel.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel-at-boarding-school",
@@ -5541,10 +5541,10 @@
    "series": "小上校",
    "series_no": 6,
    "v": 1,
-   "ver": "37801579ed",
-   "size": 2371046,
+   "ver": "0d6fec2cc6",
+   "size": 2378645,
    "file": "packs/little-colonel-at-boarding-school.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel-in-arizona",
@@ -5567,10 +5567,10 @@
    "series": "小上校",
    "series_no": 7,
    "v": 1,
-   "ver": "63c149a403",
-   "size": 2506369,
+   "ver": "d032865752",
+   "size": 2512392,
    "file": "packs/little-colonel-in-arizona.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel-s-hero",
@@ -5593,10 +5593,10 @@
    "series": "小上校",
    "series_no": 5,
    "v": 1,
-   "ver": "a711c7e544",
-   "size": 2066198,
+   "ver": "1abe393878",
+   "size": 2070003,
    "file": "packs/little-colonel-s-hero.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel-s-holidays",
@@ -5619,10 +5619,10 @@
    "series": "小上校",
    "series_no": 4,
    "v": 1,
-   "ver": "c086acb886",
-   "size": 1872996,
+   "ver": "15bd9cf812",
+   "size": 1875870,
    "file": "packs/little-colonel-s-holidays.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-colonel-s-house-party",
@@ -5645,10 +5645,10 @@
    "series": "小上校",
    "series_no": 3,
    "v": 1,
-   "ver": "cf7334dccf",
-   "size": 2104264,
+   "ver": "194a6f4250",
+   "size": 2108787,
    "file": "packs/little-colonel-s-house-party.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-joe-otter",
@@ -5695,10 +5695,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "8393878948",
-   "size": 1805632,
+   "ver": "69a3621d6f",
+   "size": 1808310,
    "file": "packs/little-lame-prince.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-lord-fauntleroy",
@@ -5719,10 +5719,10 @@
    "genre": "生活",
    "country": "英國",
    "v": 1,
-   "ver": "ec06dc12d9",
-   "size": 2078344,
+   "ver": "ef6e9b949c",
+   "size": 2082282,
    "file": "packs/little-lord-fauntleroy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-men",
@@ -5745,10 +5745,10 @@
    "series": "小婦人",
    "series_no": 3,
    "v": 1,
-   "ver": "e1519740e5",
-   "size": 3815792,
+   "ver": "03c764b044",
+   "size": 3829652,
    "file": "packs/little-men.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-saint-elizabeth",
@@ -5769,10 +5769,10 @@
    "genre": "短篇",
    "country": "英國",
    "v": 1,
-   "ver": "f0207fbb71",
-   "size": 915344,
+   "ver": "38dada4bb5",
+   "size": 916196,
    "file": "packs/little-saint-elizabeth.json",
-   "updated": "2026-12-02"
+   "updated": "2026-12-09"
   },
   {
    "id": "little-women",
@@ -5795,10 +5795,10 @@
    "series": "小婦人",
    "series_no": 1,
    "v": 1,
-   "ver": "738bf0e0b8",
-   "size": 7028221,
+   "ver": "a40b2b2cc4",
+   "size": 7050166,
    "file": "packs/little-women.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lorna-doone",
@@ -5819,10 +5819,10 @@
    "genre": "歷史",
    "country": "英國",
    "v": 1,
-   "ver": "276a057f64",
-   "size": 9932242,
+   "ver": "481d4611d2",
+   "size": 9942572,
    "file": "packs/lorna-doone.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lost-prince",
@@ -5843,10 +5843,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "95b5c0635a",
-   "size": 3644007,
+   "ver": "a441a06d29",
+   "size": 3647998,
    "file": "packs/lost-prince.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lost-princess-of-oz",
@@ -5869,10 +5869,10 @@
    "series": "綠野仙蹤",
    "series_no": 11,
    "v": 1,
-   "ver": "f832ce81aa",
-   "size": 1975476,
+   "ver": "b2b14ed3e7",
+   "size": 1975616,
    "file": "packs/lost-princess-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lost-world",
@@ -5895,10 +5895,10 @@
    "series": "查林傑教授",
    "series_no": 1,
    "v": 1,
-   "ver": "43e445c5bd",
-   "size": 2940115,
+   "ver": "e3902ec92b",
+   "size": 2961658,
    "file": "packs/lost-world.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "louise-de-la-valliere",
@@ -5921,10 +5921,10 @@
    "series": "三劍客",
    "series_no": 5,
    "v": 1,
-   "ver": "ddd0b4303e",
-   "size": 6149184,
+   "ver": "78dbfdc3d8",
+   "size": 6155344,
    "file": "packs/louise-de-la-valliere.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "lulu-alice-and-jimmie-wibblewobble",
@@ -5941,16 +5941,16 @@
     "C1": 96.4,
     "C2": 96.5
    },
-   "refined": 28,
+   "refined": 29,
    "genre": "動物",
    "country": "美國",
    "series": "睡前故事",
    "series_no": 3,
    "v": 1,
-   "ver": "22a255cdbc",
-   "size": 1620266,
+   "ver": "8c4e866a99",
+   "size": 1620252,
    "file": "packs/lulu-alice-and-jimmie-wibblewobble.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "madame-bovary",
@@ -5971,10 +5971,10 @@
    "genre": "經典",
    "country": "法國",
    "v": 1,
-   "ver": "6dc2948976",
-   "size": 4725696,
+   "ver": "b125b6b9cd",
+   "size": 4750987,
    "file": "packs/madame-bovary.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "magic-city",
@@ -5995,10 +5995,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "df212371bc",
-   "size": 1942854,
+   "ver": "7b9a0a006e",
+   "size": 1944246,
    "file": "packs/magic-city.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "magic-of-oz",
@@ -6021,10 +6021,10 @@
    "series": "綠野仙蹤",
    "series_no": 13,
    "v": 1,
-   "ver": "df0d9f4c99",
-   "size": 1647417,
+   "ver": "d9a603c56d",
+   "size": 1647653,
    "file": "packs/magic-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "magic-world",
@@ -6045,10 +6045,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "ecf12ee67c",
-   "size": 1941416,
+   "ver": "7ef1db8a26",
+   "size": 1943901,
    "file": "packs/magic-world.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "man-in-the-iron-mask",
@@ -6071,10 +6071,10 @@
    "series": "三劍客",
    "series_no": 6,
    "v": 1,
-   "ver": "73d45572f9",
-   "size": 6393919,
+   "ver": "3a9fb5cf9d",
+   "size": 6405181,
    "file": "packs/man-in-the-iron-mask.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mansfield-park",
@@ -6095,10 +6095,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "2932a60c54",
-   "size": 5985517,
+   "ver": "eb91f5b2b3",
+   "size": 5992521,
    "file": "packs/mansfield-park.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mark-the-match-boy",
@@ -6121,10 +6121,10 @@
    "series": "衣衫襤褸的迪克",
    "series_no": 3,
    "v": 1,
-   "ver": "626c4bb26d",
-   "size": 1842291,
+   "ver": "b7becd57f6",
+   "size": 1842764,
    "file": "packs/mark-the-match-boy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "marvelous-land-of-oz",
