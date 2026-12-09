@@ -6147,10 +6147,10 @@
    "series": "綠野仙蹤",
    "series_no": 2,
    "v": 1,
-   "ver": "87a38c175d",
-   "size": 1820106,
+   "ver": "2b0d3bd8f4",
+   "size": 1820674,
    "file": "packs/marvelous-land-of-oz.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mary-louise",
@@ -6173,10 +6173,10 @@
    "series": "瑪麗・露易絲",
    "series_no": 1,
    "v": 1,
-   "ver": "164efa7815",
-   "size": 2044867,
+   "ver": "9dce93291f",
+   "size": 2047187,
    "file": "packs/mary-louise.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "mary-louise-in-the-country",
@@ -6199,10 +6199,10 @@
    "series": "瑪麗・露易絲",
    "series_no": 2,
    "v": 1,
-   "ver": "778710fcfc",
-   "size": 2158421,
+   "ver": "d909512e5b",
+   "size": 2162031,
    "file": "packs/mary-louise-in-the-country.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mary-marie",
@@ -6223,10 +6223,10 @@
    "genre": "少女",
    "country": "美國",
    "v": 1,
-   "ver": "8fb9b03fa4",
-   "size": 2165951,
+   "ver": "3372426089",
+   "size": 2168623,
    "file": "packs/mary-marie.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "master-of-the-world",
@@ -6249,10 +6249,10 @@
    "series": "羅比爾",
    "series_no": 2,
    "v": 1,
-   "ver": "7d28534118",
-   "size": 1811666,
+   "ver": "044cb6d725",
+   "size": 1817340,
    "file": "packs/master-of-the-world.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "masterman-ready",
@@ -6273,10 +6273,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "f5795f7319",
-   "size": 4110191,
+   "ver": "2f332bc84a",
+   "size": 4110467,
    "file": "packs/masterman-ready.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mcguffey-s-eclectic-primer",
@@ -6324,10 +6324,10 @@
    "series": "麥加菲讀本",
    "series_no": 5,
    "v": 1,
-   "ver": "0fc370ef24",
-   "size": 2890767,
+   "ver": "94791b78bb",
+   "size": 2907693,
    "file": "packs/mcguffey-s-fifth-eclectic-reader.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mcguffey-s-first-eclectic-reader",
@@ -6376,10 +6376,10 @@
    "series": "麥加菲讀本",
    "series_no": 4,
    "v": 1,
-   "ver": "78e405b544",
-   "size": 2016615,
+   "ver": "6e1a6909e1",
+   "size": 2023544,
    "file": "packs/mcguffey-s-fourth-eclectic-reader.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mcguffey-s-second-eclectic-reader",
@@ -6428,10 +6428,10 @@
    "series": "麥加菲讀本",
    "series_no": 6,
    "v": 1,
-   "ver": "ef5aa219a0",
-   "size": 4607783,
+   "ver": "cca129a3bd",
+   "size": 4647723,
    "file": "packs/mcguffey-s-sixth-eclectic-reader.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mcguffey-s-third-eclectic-reader",
@@ -6480,10 +6480,10 @@
    "series": "福爾摩斯",
    "series_no": 4,
    "v": 1,
-   "ver": "357b840463",
-   "size": 2999890,
+   "ver": "76c93c8460",
+   "size": 3014128,
    "file": "packs/memoirs-of-sherlock-holmes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "metamorphosis",
@@ -6504,10 +6504,10 @@
    "genre": "經典",
    "country": "捷克",
    "v": 1,
-   "ver": "4af47f5ddb",
-   "size": 840529,
+   "ver": "c569b9cafe",
+   "size": 844355,
    "file": "packs/metamorphosis.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mexican-twins",
@@ -6556,10 +6556,10 @@
    "series": "傑瑞與麥可",
    "series_no": 2,
    "v": 1,
-   "ver": "3704f1a7d2",
-   "size": 3867417,
+   "ver": "36dfad337b",
+   "size": 3880613,
    "file": "packs/michael-brother-of-jerry.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "michael-o-halloran",
@@ -6580,10 +6580,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "fe0d6de8de",
-   "size": 4476958,
+   "ver": "09c422a0cf",
+   "size": 4485974,
    "file": "packs/michael-o-halloran.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mike",
@@ -6606,10 +6606,10 @@
    "series": "史密斯",
    "series_no": 1,
    "v": 1,
-   "ver": "2db3b9cee1",
-   "size": 4409817,
+   "ver": "9542792fb1",
+   "size": 4412829,
    "file": "packs/mike.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "miss-billy",
@@ -6632,10 +6632,10 @@
    "series": "比莉小姐",
    "series_no": 1,
    "v": 1,
-   "ver": "0dbae187fc",
-   "size": 2437088,
+   "ver": "002d02eb0c",
+   "size": 2437350,
    "file": "packs/miss-billy.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "miss-billy-married",
@@ -6658,10 +6658,10 @@
    "series": "比莉小姐",
    "series_no": 3,
    "v": 1,
-   "ver": "b929dc5deb",
-   "size": 2958575,
+   "ver": "44eab25f81",
+   "size": 2963240,
    "file": "packs/miss-billy-married.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "miss-billy-s-decision",
@@ -6684,10 +6684,10 @@
    "series": "比莉小姐",
    "series_no": 2,
    "v": 1,
-   "ver": "314a28dd41",
-   "size": 2741718,
+   "ver": "ae48a7e6b4",
+   "size": 2743425,
    "file": "packs/miss-billy-s-decision.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "moni-the-goat-boy",
@@ -6708,10 +6708,10 @@
    "genre": "生活",
    "country": "瑞士",
    "v": 1,
-   "ver": "8179a41cf8",
-   "size": 405080,
+   "ver": "e56bdd4133",
+   "size": 405093,
    "file": "packs/moni-the-goat-boy.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "moonfleet",
@@ -6732,10 +6732,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "b609682488",
-   "size": 3095344,
+   "ver": "0d55b9967a",
+   "size": 3102067,
    "file": "packs/moonfleet.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "moonstone",
@@ -6756,10 +6756,10 @@
    "genre": "偵探",
    "country": "英國",
    "v": 1,
-   "ver": "1044bc6609",
-   "size": 7201129,
+   "ver": "8ed9e7abc6",
+   "size": 7217479,
    "file": "packs/moonstone.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "more-english-fairy-tales",
@@ -6782,10 +6782,10 @@
    "series": "英國童話",
    "series_no": 2,
    "v": 1,
-   "ver": "d9bc90cbac",
-   "size": 1847940,
+   "ver": "ed38e5cb10",
+   "size": 1848124,
    "file": "packs/more-english-fairy-tales.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mother-goose-in-prose",
@@ -6806,10 +6806,10 @@
    "genre": "童話",
    "country": "美國",
    "v": 1,
-   "ver": "0aedb4eece",
-   "size": 1871662,
+   "ver": "76c536ae84",
+   "size": 1872901,
    "file": "packs/mother-goose-in-prose.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mother-west-wind-how-stories",
@@ -6910,10 +6910,10 @@
    "series": "西風媽媽",
    "series_no": 7,
    "v": 1,
-   "ver": "202c1fd60e",
-   "size": 1128210,
+   "ver": "1371e453d2",
+   "size": 1128202,
    "file": "packs/mother-west-wind-when-stories.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "mother-west-wind-where-stories",
@@ -6936,10 +6936,10 @@
    "series": "西風媽媽",
    "series_no": 8,
    "v": 1,
-   "ver": "c977f05617",
-   "size": 1191947,
+   "ver": "57c2152b3c",
+   "size": 1191960,
    "file": "packs/mother-west-wind-where-stories.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mother-west-wind-why-stories",
@@ -6988,10 +6988,10 @@
    "series": "漢內",
    "series_no": 3,
    "v": 1,
-   "ver": "236bd25282",
-   "size": 4521046,
+   "ver": "e966e6c5eb",
+   "size": 4547210,
    "file": "packs/mr-standfast.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mrs-dalloway",
@@ -7012,10 +7012,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "4b01ea5a8a",
-   "size": 2410969,
+   "ver": "9e2255f2fd",
+   "size": 2432328,
    "file": "packs/mrs-dalloway.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mrs-peter-rabbit",
@@ -7064,10 +7064,10 @@
    "series": "吉夫斯",
    "series_no": 1,
    "v": 1,
-   "ver": "f931c62349",
-   "size": 1628070,
+   "ver": "08108d1742",
+   "size": 1633914,
    "file": "packs/my-man-jeeves.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "my-ntonia",
@@ -7088,10 +7088,10 @@
    "genre": "經典",
    "country": "美國",
    "v": 1,
-   "ver": "97e8783b4d",
-   "size": 3640054,
+   "ver": "172731111c",
+   "size": 3644100,
    "file": "packs/my-ntonia.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "mysterious-island",
@@ -7114,10 +7114,10 @@
    "series": "尼莫船長",
    "series_no": 2,
    "v": 1,
-   "ver": "ed03f2ad4b",
-   "size": 7811312,
+   "ver": "74ef2d08d4",
+   "size": 7830485,
    "file": "packs/mysterious-island.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "new-chronicles-of-rebecca",
@@ -7140,10 +7140,10 @@
    "series": "蕾貝卡",
    "series_no": 2,
    "v": 1,
-   "ver": "7253008fa7",
-   "size": 2216031,
+   "ver": "1947b98d5e",
+   "size": 2230382,
    "file": "packs/new-chronicles-of-rebecca.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "new-treasure-seekers",
