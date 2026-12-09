@@ -120,16 +120,16 @@
     "C1": 97.9,
     "C2": 98.0
    },
-   "refined": 20,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 9,
    "v": 1,
-   "ver": "03e0dcddef",
-   "size": 911343,
+   "ver": "6c0dd2cc4a",
+   "size": 911265,
    "file": "packs/adventures-of-chatterer-the-red-squirrel.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-danny-meadow-mouse",
@@ -152,10 +152,10 @@
    "series": "伯吉斯睡前故事",
    "series_no": 5,
    "v": 1,
-   "ver": "b7bb5da4c7",
-   "size": 872431,
+   "ver": "cb0cdf426a",
+   "size": 872437,
    "file": "packs/adventures-of-danny-meadow-mouse.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-gerard",
@@ -178,10 +178,10 @@
    "series": "傑拉德准將",
    "series_no": 2,
    "v": 1,
-   "ver": "813d68e3f2",
-   "size": 2264207,
+   "ver": "8fbe4d0162",
+   "size": 2272436,
    "file": "packs/adventures-of-gerard.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-grandfather-frog",
@@ -230,10 +230,10 @@
    "series": "湯姆歷險記",
    "series_no": 2,
    "v": 1,
-   "ver": "8489220f5b",
-   "size": 3868699,
+   "ver": "dece148632",
+   "size": 3869535,
    "file": "packs/adventures-of-huckleberry-finn.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-jerry-muskrat",
@@ -354,16 +354,16 @@
     "C1": 96.6,
     "C2": 96.7
    },
-   "refined": 18,
+   "refined": 17,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 12,
    "v": 1,
-   "ver": "15c50d9084",
-   "size": 881859,
+   "ver": "1615c1d2ed",
+   "size": 881583,
    "file": "packs/adventures-of-mr-mocker.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-old-man-coyote",
@@ -488,10 +488,10 @@
    "genre": "童話",
    "country": "義大利",
    "v": 1,
-   "ver": "ca0bb223c1",
-   "size": 1782862,
+   "ver": "b2255a2e96",
+   "size": 1782878,
    "file": "packs/adventures-of-pinocchio.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-poor-mrs-quack",
@@ -618,10 +618,10 @@
    "series": "福爾摩斯",
    "series_no": 3,
    "v": 1,
-   "ver": "aacf8e880d",
-   "size": 3482224,
+   "ver": "e1e0837a9b",
+   "size": 3498637,
    "file": "packs/adventures-of-sherlock-holmes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-tom-sawyer",
@@ -644,10 +644,10 @@
    "series": "湯姆歷險記",
    "series_no": 1,
    "v": 1,
-   "ver": "1cd4f25de0",
-   "size": 2945723,
+   "ver": "e29632649e",
+   "size": 2954081,
    "file": "packs/adventures-of-tom-sawyer.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "adventures-of-unc-billy-possum",
@@ -694,10 +694,10 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "795710f763",
-   "size": 2722277,
+   "ver": "f171308a6c",
+   "size": 2734456,
    "file": "packs/agnes-grey.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "allan-quatermain",
@@ -720,10 +720,10 @@
    "series": "夸特曼",
    "series_no": 2,
    "v": 1,
-   "ver": "004ca46bd7",
-   "size": 4005255,
+   "ver": "8b637affe7",
+   "size": 4020444,
    "file": "packs/allan-quatermain.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "allan-s-wife",
@@ -746,10 +746,10 @@
    "series": "夸特曼",
    "series_no": 3,
    "v": 1,
-   "ver": "22051a895b",
-   "size": 1930571,
+   "ver": "77282b56c4",
+   "size": 1933670,
    "file": "packs/allan-s-wife.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "amateur-cracksman",
@@ -772,10 +772,10 @@
    "series": "萊佛士",
    "series_no": 1,
    "v": 1,
-   "ver": "f7f0f3a987",
-   "size": 1766400,
+   "ver": "1dd48c5352",
+   "size": 1778192,
    "file": "packs/amateur-cracksman.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "animal-heroes",
@@ -798,10 +798,10 @@
    "series": "西頓動物記",
    "series_no": 3,
    "v": 1,
-   "ver": "c199d204e2",
-   "size": 2054335,
+   "ver": "4f6652fcc6",
+   "size": 2066827,
    "file": "packs/animal-heroes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "anna-karenina",
@@ -822,10 +822,10 @@
    "genre": "經典",
    "country": "俄國",
    "v": 1,
-   "ver": "7288a7089e",
-   "size": 14513027,
+   "ver": "73a3f46824",
+   "size": 14515894,
    "file": "packs/anna-karenina.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "anne-of-avonlea",
@@ -848,10 +848,10 @@
    "series": "清秀佳人",
    "series_no": 2,
    "v": 1,
-   "ver": "8d23b941b6",
-   "size": 3320036,
+   "ver": "cbe4e5d08a",
+   "size": 3327063,
    "file": "packs/anne-of-avonlea.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "anne-of-the-island",
@@ -874,10 +874,10 @@
    "series": "清秀佳人",
    "series_no": 3,
    "v": 1,
-   "ver": "d9d40db10a",
-   "size": 3111751,
+   "ver": "9104338e5f",
+   "size": 3119060,
    "file": "packs/anne-of-the-island.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "anne-s-house-of-dreams",
@@ -900,10 +900,10 @@
    "series": "清秀佳人",
    "series_no": 5,
    "v": 1,
-   "ver": "2326b1a660",
-   "size": 3159201,
+   "ver": "93b3471e69",
+   "size": 3163058,
    "file": "packs/anne-s-house-of-dreams.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "arabian-nights-entertainments",
@@ -924,10 +924,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "09c59dcf27",
-   "size": 4314753,
+   "ver": "2c348b9218",
+   "size": 4320741,
    "file": "packs/arabian-nights-entertainments.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "ars-ne-lupin-versus-herlock-sholmes",
@@ -950,10 +950,10 @@
    "series": "亞森・羅蘋",
    "series_no": 2,
    "v": 1,
-   "ver": "ed39f1bdd4",
-   "size": 1927333,
+   "ver": "94d7246aa2",
+   "size": 1936455,
    "file": "packs/ars-ne-lupin-versus-herlock-sholmes.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "at-the-back-of-the-north-wind",
@@ -974,10 +974,10 @@
    "genre": "奇幻",
    "country": "英國",
    "v": 1,
-   "ver": "48bb881e89",
-   "size": 3343113,
+   "ver": "f7315e685a",
+   "size": 3344218,
    "file": "packs/at-the-back-of-the-north-wind.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "at-the-earth-s-core",
@@ -1000,10 +1000,10 @@
    "series": "佩魯西達",
    "series_no": 1,
    "v": 1,
-   "ver": "1507eccbdb",
-   "size": 2043706,
+   "ver": "b5d3e8acc2",
+   "size": 2059215,
    "file": "packs/at-the-earth-s-core.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces",
@@ -1026,10 +1026,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 1,
    "v": 1,
-   "ver": "aeae583145",
-   "size": 2201277,
+   "ver": "d212e47a60",
+   "size": 2203280,
    "file": "packs/aunt-jane-s-nieces.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-abroad",
@@ -1052,10 +1052,10 @@
    "series": "珍姑媽的姪女們",
    "series_no": 2,
    "v": 1,
-   "ver": "bf20d05390",
-   "size": 2565218,
+   "ver": "6108cf4ad7",
+   "size": 2571473,
    "file": "packs/aunt-jane-s-nieces-abroad.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "id": "aunt-jane-s-nieces-and-uncle-john",
