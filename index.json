@@ -120,16 +120,16 @@
     "C1": 97.9,
     "C2": 98.0
    },
-   "refined": 17,
+   "refined": 20,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 9,
    "v": 1,
-   "ver": "6c0dd2cc4a",
-   "size": 911265,
+   "ver": "e66daee211",
+   "size": 911472,
    "file": "packs/adventures-of-chatterer-the-red-squirrel.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "adventures-of-danny-meadow-mouse",
@@ -354,16 +354,16 @@
     "C1": 96.6,
     "C2": 96.7
    },
-   "refined": 17,
+   "refined": 18,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 12,
    "v": 1,
-   "ver": "1615c1d2ed",
-   "size": 881583,
+   "ver": "b3a3e80665",
+   "size": 881672,
    "file": "packs/adventures-of-mr-mocker.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "adventures-of-old-man-coyote",
@@ -560,16 +560,16 @@
     "C1": 96.6,
     "C2": 96.7
    },
-   "refined": 0,
+   "refined": 20,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯睡前故事",
    "series_no": 1,
    "v": 1,
-   "ver": "9e4318803a",
-   "size": 839060,
+   "ver": "b28b026613",
+   "size": 878083,
    "file": "packs/adventures-of-reddy-fox.json",
-   "updated": "2026-12-07"
+   "updated": "2026-12-26"
   },
   {
    "id": "adventures-of-sammy-jay",
@@ -1508,16 +1508,16 @@
     "C1": 97.4,
     "C2": 97.4
    },
-   "refined": 0,
+   "refined": 32,
    "genre": "動物",
    "country": "美國",
    "series": "伯吉斯動物故事",
    "series_no": 6,
    "v": 1,
-   "ver": "a3759b0cda",
-   "size": 1246298,
+   "ver": "db073bd0e8",
+   "size": 1300033,
    "file": "packs/billy-mink.json",
-   "updated": "2026-12-05"
+   "updated": "2026-12-26"
   },
   {
    "id": "blacky-the-crow",
@@ -1766,16 +1766,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 19,
+   "refined": 21,
    "genre": "生活",
    "country": "美國",
    "series": "鮑伯西雙胞胎",
    "series_no": 9,
    "v": 1,
-   "ver": "0b0b2bd6e9",
-   "size": 1643403,
+   "ver": "3ec8f242dd",
+   "size": 1643542,
    "file": "packs/bobbsey-twins-in-a-great-city.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "bobbsey-twins-in-the-country",
@@ -3410,16 +3410,16 @@
     "C1": 97.3,
     "C2": 97.3
    },
-   "refined": 15,
+   "refined": 16,
    "genre": "讀本",
    "country": "美國",
    "series": "鮑德溫故事",
    "series_no": 3,
    "v": 1,
-   "ver": "69cca815b1",
-   "size": 1153304,
+   "ver": "5afd6cce3f",
+   "size": 1153408,
    "file": "packs/fifty-famous-people.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "fifty-famous-stories-retold",
@@ -5209,14 +5209,14 @@
     "C1": 96.8,
     "C2": 96.9
    },
-   "refined": 8,
+   "refined": 18,
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "c9f5ff3edb",
-   "size": 4880520,
+   "ver": "f0c0ac7782",
+   "size": 4896546,
    "file": "packs/laddie.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "land-of-mist",
@@ -7406,16 +7406,16 @@
     "C1": 96.9,
     "C2": 96.9
    },
-   "refined": 15,
+   "refined": 16,
    "genre": "動物",
    "country": "美國",
    "series": "西風媽媽",
    "series_no": 1,
    "v": 1,
-   "ver": "fc2c59dd0b",
-   "size": 781895,
+   "ver": "bb788b295d",
+   "size": 781939,
    "file": "packs/old-mother-west-wind.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "olive-fairy-book",
@@ -9689,16 +9689,16 @@
     "C1": 97.5,
     "C2": 97.5
    },
-   "refined": 19,
+   "refined": 20,
    "genre": "奇幻",
    "country": "英國",
    "series": "杜立德醫生",
    "series_no": 1,
    "v": 1,
-   "ver": "c7075749a5",
-   "size": 1151490,
+   "ver": "e69cec0a17",
+   "size": 1151567,
    "file": "packs/story-of-doctor-dolittle.json",
-   "updated": "2026-12-09"
+   "updated": "2026-12-26"
   },
   {
    "id": "story-of-my-life",
