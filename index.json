@@ -2406,8 +2406,8 @@
    "series": "清秀佳人",
    "series_no": 7,
    "v": 1,
-   "ver": "2ba035f4b6",
-   "size": 2345633,
+   "ver": "4baadaeb24",
+   "size": 2345648,
    "file": "packs/chronicles-of-avonlea.json",
    "updated": "2026-12-27"
   },
@@ -6606,8 +6606,8 @@
    "series": "史密斯",
    "series_no": 1,
    "v": 1,
-   "ver": "9f2918c947",
-   "size": 4505109,
+   "ver": "6ebd089249",
+   "size": 4505106,
    "file": "packs/mike.json",
    "updated": "2026-12-27"
   },
@@ -6684,8 +6684,8 @@
    "series": "比莉小姐",
    "series_no": 2,
    "v": 1,
-   "ver": "d0f40700b4",
-   "size": 2801674,
+   "ver": "803cbab9af",
+   "size": 2801668,
    "file": "packs/miss-billy-s-decision.json",
    "updated": "2026-12-27"
   },
@@ -7462,8 +7462,8 @@
    "genre": "經典",
    "country": "英國",
    "v": 1,
-   "ver": "b5f58903e4",
-   "size": 6333368,
+   "ver": "e16e72eca0",
+   "size": 6333362,
    "file": "packs/oliver-twist.json",
    "updated": "2026-12-27"
   },
@@ -8925,7 +8925,7 @@
    "series": "羅孚男孩",
    "series_no": 1,
    "v": 1,
-   "ver": "07158554e1",
+   "ver": "16d81b7b86",
    "size": 2030974,
    "file": "packs/rover-boys-at-school.json",
    "updated": "2026-12-27"
