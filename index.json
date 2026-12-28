@@ -22,10 +22,10 @@
    "series": "亞森・羅蘋",
    "series_no": 4,
    "v": 1,
-   "ver": "887c18fbdc",
-   "size": 3497962,
+   "ver": "9215fc9ced",
+   "size": 3497959,
    "file": "packs/813.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "adventures-of-bob-white",
@@ -618,10 +618,10 @@
    "series": "福爾摩斯",
    "series_no": 3,
    "v": 1,
-   "ver": "eb004acce6",
-   "size": 3518423,
+   "ver": "d99d64269c",
+   "size": 3518417,
    "file": "packs/adventures-of-sherlock-holmes.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "adventures-of-tom-sawyer",
@@ -720,10 +720,10 @@
    "series": "夸特曼",
    "series_no": 2,
    "v": 1,
-   "ver": "29a99f31e7",
-   "size": 4064995,
+   "ver": "5b150edc6e",
+   "size": 4064986,
    "file": "packs/allan-quatermain.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "allan-s-wife",
@@ -746,10 +746,10 @@
    "series": "夸特曼",
    "series_no": 3,
    "v": 1,
-   "ver": "06fecc17a5",
-   "size": 1958692,
+   "ver": "a628b08e6b",
+   "size": 1958695,
    "file": "packs/allan-s-wife.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "amateur-cracksman",
@@ -1462,10 +1462,10 @@
    "genre": "經典",
    "country": "義大利",
    "v": 1,
-   "ver": "dce40964f7",
-   "size": 6293952,
+   "ver": "4f9a1ca17a",
+   "size": 6293940,
    "file": "packs/betrothed.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "betty-zane",
@@ -3494,10 +3494,10 @@
    "series": "五個小胡椒",
    "series_no": 1,
    "v": 1,
-   "ver": "8c02a506f5",
-   "size": 2618879,
+   "ver": "46e955da41",
+   "size": 2618885,
    "file": "packs/five-little-peppers-and-how-they-grew.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "five-little-peppers-and-their-friends",
@@ -3598,10 +3598,10 @@
    "series": "五個小胡椒",
    "series_no": 2,
    "v": 1,
-   "ver": "a3e4dfca28",
+   "ver": "e2b4710cbe",
    "size": 2618693,
    "file": "packs/five-little-peppers-midway.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "flower-fables",
@@ -4506,10 +4506,10 @@
    "series": "韓蒂歷史冒險",
    "series_no": 4,
    "v": 1,
-   "ver": "5eb8605723",
-   "size": 4547854,
+   "ver": "4be594ea74",
+   "size": 4547860,
    "file": "packs/in-freedom-s-cause.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "in-search-of-the-castaways",
@@ -4605,10 +4605,10 @@
    "genre": "童話",
    "country": "英國",
    "v": 1,
-   "ver": "be5521f86c",
-   "size": 2088187,
+   "ver": "3323ad52dc",
+   "size": 2088196,
    "file": "packs/indian-fairy-tales.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "inimitable-jeeves",
@@ -5745,10 +5745,10 @@
    "series": "小婦人",
    "series_no": 3,
    "v": 1,
-   "ver": "6a954828a1",
-   "size": 3867375,
+   "ver": "f54984e7fa",
+   "size": 3867384,
    "file": "packs/little-men.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "little-saint-elizabeth",
@@ -5843,10 +5843,10 @@
    "genre": "冒險",
    "country": "英國",
    "v": 1,
-   "ver": "a4898fc972",
-   "size": 3706069,
+   "ver": "ec043eb043",
+   "size": 3706060,
    "file": "packs/lost-prince.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "lost-princess-of-oz",
@@ -6173,10 +6173,10 @@
    "series": "瑪麗・露易絲",
    "series_no": 1,
    "v": 1,
-   "ver": "401e7cf982",
-   "size": 2095156,
+   "ver": "1ecc1a1576",
+   "size": 2095162,
    "file": "packs/mary-louise.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "mary-louise-in-the-country",
@@ -6606,10 +6606,10 @@
    "series": "史密斯",
    "series_no": 1,
    "v": 1,
-   "ver": "526223ab37",
-   "size": 4505112,
+   "ver": "322f22c65d",
+   "size": 4505121,
    "file": "packs/mike.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "miss-billy",
@@ -6684,10 +6684,10 @@
    "series": "比莉小姐",
    "series_no": 2,
    "v": 1,
-   "ver": "0a6b0fffc9",
-   "size": 2801659,
+   "ver": "eb9db2158b",
+   "size": 2801620,
    "file": "packs/miss-billy-s-decision.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "moni-the-goat-boy",
@@ -7795,10 +7795,10 @@
    "genre": "驚悚",
    "country": "法國",
    "v": 1,
-   "ver": "7b260f354f",
-   "size": 3154709,
+   "ver": "d7a91ae11e",
+   "size": 3154712,
    "file": "packs/phantom-of-the-opera.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "phil-the-fiddler",
@@ -9821,10 +9821,10 @@
    "genre": "生活",
    "country": "美國",
    "v": 1,
-   "ver": "3d9b56f514",
-   "size": 2259222,
+   "ver": "84d158a176",
+   "size": 2259228,
    "file": "packs/struggling-upward.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "study-in-scarlet",
@@ -10151,10 +10151,10 @@
    "series": "泰山",
    "series_no": 7,
    "v": 1,
-   "ver": "1470fb2370",
-   "size": 4413859,
+   "ver": "e125972c96",
+   "size": 4413850,
    "file": "packs/tarzan-the-untamed.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "teeth-of-the-tiger",
@@ -10771,10 +10771,10 @@
    "series": "湯姆・史威夫特",
    "series_no": 6,
    "v": 1,
-   "ver": "65ba223fc7",
-   "size": 1813486,
+   "ver": "bedcc1df9a",
+   "size": 1813489,
    "file": "packs/tom-swift-and-his-wireless-message.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "tom-swift-in-the-caves-of-ice",
@@ -11025,10 +11025,10 @@
    "series": "威格利叔叔",
    "series_no": 4,
    "v": 1,
-   "ver": "142821d80e",
+   "ver": "738a6e8c8c",
    "size": 1677489,
    "file": "packs/uncle-wiggily-s-airship.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "uncle-wiggily-s-automobile",
@@ -11177,10 +11177,10 @@
    "genre": "幽默",
    "country": "英國",
    "v": 1,
-   "ver": "52af0b470f",
+   "ver": "2b79bc63be",
    "size": 2656738,
    "file": "packs/uneasy-money.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "up-from-slavery",
@@ -11629,10 +11629,10 @@
    "genre": "短篇",
    "country": "俄國",
    "v": 1,
-   "ver": "ba9145791e",
-   "size": 4395470,
+   "ver": "60affe9fe0",
+   "size": 4395473,
    "file": "packs/white-nights-and-other-stories.json",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "whitefoot-the-wood-mouse",
