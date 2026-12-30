@@ -778,6 +778,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "american-fairy-tales",
+   "title": "American Fairy Tales",
+   "zh_title": "美國童話",
+   "author": "L. Frank Baum",
+   "chapters": 12,
+   "words": 168,
+   "coverage": {
+    "A1": 77.8,
+    "A2": 86.9,
+    "B1": 92.3,
+    "B2": 95.0,
+    "C1": 95.2,
+    "C2": 95.4
+   },
+   "refined": 0,
+   "genre": "童話",
+   "country": "美國",
+   "v": 1,
+   "ver": "80bfb29df2",
+   "size": 1304131,
+   "file": "packs/american-fairy-tales.json",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "animal-heroes",
    "title": "Animal Heroes",
    "zh_title": "動物英雄",
@@ -2338,6 +2362,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "child-s-history-of-england",
+   "title": "A Child's History of England",
+   "zh_title": "兒童英國史",
+   "author": "Charles Dickens",
+   "chapters": 37,
+   "words": 518,
+   "coverage": {
+    "A1": 76.7,
+    "A2": 86.2,
+    "B1": 92.1,
+    "B2": 94.8,
+    "C1": 95.2,
+    "C2": 95.4
+   },
+   "refined": 0,
+   "genre": "歷史",
+   "country": "英國",
+   "v": 1,
+   "ver": "fcecbfa263",
+   "size": 6326278,
+   "file": "packs/child-s-history-of-england.json",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "children-of-the-new-forest",
    "title": "The Children of the New Forest",
    "zh_title": "新森林的孩子們",
@@ -3218,6 +3266,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "enchanted-island-of-yew",
+   "title": "The Enchanted Island of Yew",
+   "zh_title": "紫杉魔法島",
+   "author": "L. Frank Baum",
+   "chapters": 27,
+   "words": 378,
+   "coverage": {
+    "A1": 76.2,
+    "A2": 86.3,
+    "B1": 92.1,
+    "B2": 95.2,
+    "C1": 95.4,
+    "C2": 95.5
+   },
+   "refined": 0,
+   "genre": "奇幻",
+   "country": "美國",
+   "v": 1,
+   "ver": "d104984dac",
+   "size": 1754963,
+   "file": "packs/enchanted-island-of-yew.json",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "english-fairy-tales",
    "title": "English Fairy Tales",
    "zh_title": "英國童話",
@@ -3780,6 +3852,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "gift-of-the-magi",
+   "title": "The Gift of the Magi",
+   "zh_title": "聖誕禮物",
+   "author": "O. Henry",
+   "chapters": 1,
+   "words": 14,
+   "coverage": {
+    "A1": 79.0,
+    "A2": 87.1,
+    "B1": 92.0,
+    "B2": 94.4,
+    "C1": 94.8,
+    "C2": 95.1
+   },
+   "refined": 0,
+   "genre": "短篇",
+   "country": "美國",
+   "v": 1,
+   "ver": "9d09938bf6",
+   "size": 87229,
+   "file": "packs/gift-of-the-magi.json",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "girl-of-the-limberlost",
    "title": "A Girl of the Limberlost",
    "zh_title": "林中女孩",
@@ -4028,6 +4124,30 @@
    "size": 7036673,
    "file": "packs/great-expectations.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "great-gatsby",
+   "title": "The Great Gatsby",
+   "zh_title": "大亨小傳",
+   "author": "F. Scott Fitzgerald",
+   "chapters": 9,
+   "words": 126,
+   "coverage": {
+    "A1": 80.1,
+    "A2": 87.7,
+    "B1": 92.5,
+    "B2": 95.0,
+    "C1": 95.4,
+    "C2": 95.6
+   },
+   "refined": 0,
+   "genre": "經典",
+   "country": "美國",
+   "v": 1,
+   "ver": "7259659580",
+   "size": 1805796,
+   "file": "packs/great-gatsby.json",
+   "updated": "2026-12-30"
   },
   {
    "id": "green-fairy-book",
@@ -5445,6 +5565,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "life-and-adventures-of-santa-claus",
+   "title": "The Life and Adventures of Santa Claus",
+   "zh_title": "聖誕老人的一生",
+   "author": "L. Frank Baum",
+   "chapters": 22,
+   "words": 308,
+   "coverage": {
+    "A1": 77.4,
+    "A2": 86.5,
+    "B1": 91.7,
+    "B2": 95.1,
+    "C1": 95.4,
+    "C2": 95.5
+   },
+   "refined": 0,
+   "genre": "童話",
+   "country": "美國",
+   "v": 1,
+   "ver": "a65f01ab0c",
+   "size": 1453567,
+   "file": "packs/life-and-adventures-of-santa-claus.json",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "light-princess",
    "title": "The Light Princess",
    "zh_title": "輕輕公主",
@@ -6049,6 +6193,30 @@
    "size": 1963450,
    "file": "packs/magic-world.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "man-in-lower-ten",
+   "title": "The Man in Lower Ten",
+   "zh_title": "下鋪十號的男人",
+   "author": "Mary Roberts Rinehart",
+   "chapters": 31,
+   "words": 434,
+   "coverage": {
+    "A1": 79.5,
+    "A2": 87.4,
+    "B1": 92.7,
+    "B2": 95.1,
+    "C1": 95.4,
+    "C2": 95.6
+   },
+   "refined": 0,
+   "genre": "偵探",
+   "country": "美國",
+   "v": 1,
+   "ver": "20698c67d5",
+   "size": 2619721,
+   "file": "packs/man-in-lower-ten.json",
+   "updated": "2026-12-30"
   },
   {
    "id": "man-in-the-iron-mask",
@@ -6786,6 +6954,30 @@
    "size": 1883566,
    "file": "packs/more-english-fairy-tales.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "mother-carey-s-chickens",
+   "title": "Mother Carey's Chickens",
+   "zh_title": "凱莉媽媽的孩子們",
+   "author": "Kate Douglas Wiggin",
+   "chapters": 35,
+   "words": 490,
+   "coverage": {
+    "A1": 79.4,
+    "A2": 87.4,
+    "B1": 92.3,
+    "B2": 94.5,
+    "C1": 94.9,
+    "C2": 95.0
+   },
+   "refined": 0,
+   "genre": "生活",
+   "country": "美國",
+   "v": 1,
+   "ver": "f32094c237",
+   "size": 3078707,
+   "file": "packs/mother-carey-s-chickens.json",
+   "updated": "2026-12-30"
   },
   {
    "id": "mother-goose-in-prose",
@@ -8825,6 +9017,30 @@
    "size": 2329132,
    "file": "packs/robur-the-conqueror.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "room-with-a-view",
+   "title": "A Room with a View",
+   "zh_title": "窗外有藍天",
+   "author": "E. M. Forster",
+   "chapters": 20,
+   "words": 280,
+   "coverage": {
+    "A1": 79.0,
+    "A2": 87.4,
+    "B1": 92.5,
+    "B2": 94.9,
+    "C1": 95.3,
+    "C2": 95.5
+   },
+   "refined": 0,
+   "genre": "經典",
+   "country": "英國",
+   "v": 1,
+   "ver": "b64033dddd",
+   "size": 2413700,
+   "file": "packs/room-with-a-view.json",
+   "updated": "2026-12-30"
   },
   {
    "id": "rose-in-bloom",
@@ -10927,6 +11143,30 @@
    "size": 8727561,
    "file": "packs/twenty-years-after.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "two-years-before-the-mast",
+   "title": "Two Years Before the Mast",
+   "zh_title": "航海兩年",
+   "author": "Richard Henry Dana",
+   "chapters": 38,
+   "words": 532,
+   "coverage": {
+    "A1": 77.7,
+    "A2": 86.6,
+    "B1": 91.4,
+    "B2": 94.2,
+    "C1": 94.5,
+    "C2": 94.7
+   },
+   "refined": 0,
+   "genre": "紀實",
+   "country": "美國",
+   "v": 1,
+   "ver": "b24ae17559",
+   "size": 6352948,
+   "file": "packs/two-years-before-the-mast.json",
+   "updated": "2026-12-30"
   },
   {
    "id": "uncle-tom-s-cabin",
