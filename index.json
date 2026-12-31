@@ -1262,6 +1262,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "autobiography-of-benjamin-franklin",
+   "title": "The Autobiography of Benjamin Franklin",
+   "zh_title": "富蘭克林自傳",
+   "author": "Benjamin Franklin",
+   "chapters": 23,
+   "words": 322,
+   "coverage": {
+    "A1": 75.7,
+    "A2": 85.4,
+    "B1": 91.7,
+    "B2": 94.6,
+    "C1": 95.1,
+    "C2": 95.4
+   },
+   "refined": 0,
+   "genre": "紀實",
+   "country": "美國",
+   "v": 1,
+   "ver": "79caf92b23",
+   "size": 2713735,
+   "file": "packs/autobiography-of-benjamin-franklin.json",
+   "updated": "2026-12-31"
+  },
+  {
    "id": "ayesha-the-return-of-she",
    "title": "Ayesha: The Return of She",
    "zh_title": "她的歸來",
@@ -1566,6 +1590,30 @@
    "size": 1300033,
    "file": "packs/billy-mink.json",
    "updated": "2026-12-26"
+  },
+  {
+   "id": "black-tulip",
+   "title": "The Black Tulip",
+   "zh_title": "黑色鬱金香",
+   "author": "Alexandre Dumas",
+   "chapters": 33,
+   "words": 462,
+   "coverage": {
+    "A1": 76.4,
+    "A2": 85.6,
+    "B1": 91.4,
+    "B2": 94.4,
+    "C1": 94.9,
+    "C2": 95.1
+   },
+   "refined": 0,
+   "genre": "歷史",
+   "country": "法國",
+   "v": 1,
+   "ver": "b882d1357b",
+   "size": 2962960,
+   "file": "packs/black-tulip.json",
+   "updated": "2026-12-31"
   },
   {
    "id": "blacky-the-crow",
@@ -2958,6 +3006,30 @@
    "size": 2816452,
    "file": "packs/doctor-dolittle-s-post-office.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "dog-of-flanders",
+   "title": "A Dog of Flanders",
+   "zh_title": "龍龍與忠狗",
+   "author": "Ouida",
+   "chapters": 5,
+   "words": 70,
+   "coverage": {
+    "A1": 76.6,
+    "A2": 84.3,
+    "B1": 90.0,
+    "B2": 92.9,
+    "C1": 93.4,
+    "C2": 93.6
+   },
+   "refined": 0,
+   "genre": "動物",
+   "country": "英國",
+   "v": 1,
+   "ver": "84f9fb6147",
+   "size": 581005,
+   "file": "packs/dog-of-flanders.json",
+   "updated": "2026-12-31"
   },
   {
    "id": "don-quixote",
@@ -5709,6 +5781,30 @@
    "updated": "2026-12-30"
   },
   {
+   "id": "life-on-the-mississippi",
+   "title": "Life on the Mississippi",
+   "zh_title": "密西西比河上的生活",
+   "author": "Mark Twain",
+   "chapters": 64,
+   "words": 896,
+   "coverage": {
+    "A1": 76.3,
+    "A2": 85.3,
+    "B1": 91.2,
+    "B2": 94.0,
+    "C1": 94.4,
+    "C2": 94.6
+   },
+   "refined": 0,
+   "genre": "紀實",
+   "country": "美國",
+   "v": 1,
+   "ver": "dadd02d139",
+   "size": 6105468,
+   "file": "packs/life-on-the-mississippi.json",
+   "updated": "2026-12-31"
+  },
+  {
    "id": "light-princess",
    "title": "The Light Princess",
    "zh_title": "輕輕公主",
@@ -6922,6 +7018,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "middlemarch",
+   "title": "Middlemarch",
+   "zh_title": "米德鎮的春天",
+   "author": "George Eliot",
+   "chapters": 88,
+   "words": 1232,
+   "coverage": {
+    "A1": 77.0,
+    "A2": 86.0,
+    "B1": 91.8,
+    "B2": 94.4,
+    "C1": 94.9,
+    "C2": 95.2
+   },
+   "refined": 0,
+   "genre": "經典",
+   "country": "英國",
+   "v": 1,
+   "ver": "5521c756f9",
+   "size": 12272000,
+   "file": "packs/middlemarch.json",
+   "updated": "2027-01-01"
+  },
+  {
    "id": "mike",
    "title": "Mike",
    "zh_title": "麥克",
@@ -7504,6 +7624,30 @@
    "updated": "2026-12-31"
   },
   {
+   "id": "new-arabian-nights",
+   "title": "New Arabian Nights",
+   "zh_title": "新天方夜譚",
+   "author": "Robert Louis Stevenson",
+   "chapters": 24,
+   "words": 336,
+   "coverage": {
+    "A1": 75.5,
+    "A2": 85.2,
+    "B1": 91.3,
+    "B2": 94.1,
+    "C1": 94.6,
+    "C2": 94.9
+   },
+   "refined": 0,
+   "genre": "短篇",
+   "country": "英國",
+   "v": 1,
+   "ver": "55ee40a542",
+   "size": 3936126,
+   "file": "packs/new-arabian-nights.json",
+   "updated": "2026-12-31"
+  },
+  {
    "id": "new-chronicles-of-rebecca",
    "title": "New Chronicles of Rebecca",
    "zh_title": "蕾貝卡新紀事",
@@ -7700,6 +7844,30 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "old-curiosity-shop",
+   "title": "The Old Curiosity Shop",
+   "zh_title": "老古玩店",
+   "author": "Charles Dickens",
+   "chapters": 73,
+   "words": 1022,
+   "coverage": {
+    "A1": 76.4,
+    "A2": 85.6,
+    "B1": 91.3,
+    "B2": 94.2,
+    "C1": 94.6,
+    "C2": 94.9
+   },
+   "refined": 0,
+   "genre": "經典",
+   "country": "英國",
+   "v": 1,
+   "ver": "dbff50ff49",
+   "size": 8629188,
+   "file": "packs/old-curiosity-shop.json",
+   "updated": "2027-01-01"
+  },
+  {
    "id": "old-fashioned-girl",
    "title": "An Old-Fashioned Girl",
    "zh_title": "舊式女孩",
@@ -7774,6 +7942,30 @@
    "size": 1683543,
    "file": "packs/old-greek-stories.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "old-man-in-the-corner",
+   "title": "The Old Man in the Corner",
+   "zh_title": "角落裡的老人",
+   "author": "Baroness Orczy",
+   "chapters": 36,
+   "words": 504,
+   "coverage": {
+    "A1": 75.7,
+    "A2": 86.0,
+    "B1": 92.2,
+    "B2": 94.9,
+    "C1": 95.3,
+    "C2": 95.4
+   },
+   "refined": 0,
+   "genre": "偵探",
+   "country": "英國",
+   "v": 1,
+   "ver": "6bee85579e",
+   "size": 3176925,
+   "file": "packs/old-man-in-the-corner.json",
+   "updated": "2026-12-31"
   },
   {
    "id": "old-mother-west-wind",
@@ -10157,6 +10349,30 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "story-of-mankind",
+   "title": "The Story of Mankind",
+   "zh_title": "人類的故事",
+   "author": "Hendrik Willem van Loon",
+   "chapters": 64,
+   "words": 890,
+   "coverage": {
+    "A1": 73.6,
+    "A2": 84.9,
+    "B1": 91.4,
+    "B2": 94.6,
+    "C1": 95.0,
+    "C2": 95.2
+   },
+   "refined": 0,
+   "genre": "知識",
+   "country": "美國",
+   "v": 1,
+   "ver": "6c9d8c3c26",
+   "size": 5985768,
+   "file": "packs/story-of-mankind.json",
+   "updated": "2026-12-31"
+  },
+  {
    "id": "story-of-my-life",
    "title": "The Story of My Life",
    "zh_title": "海倫・凱勒自傳",
@@ -10663,6 +10879,30 @@
    "size": 6933799,
    "file": "packs/ten-years-later.json",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "tess-of-the-d-urbervilles",
+   "title": "Tess of the d'Urbervilles",
+   "zh_title": "黛絲姑娘",
+   "author": "Thomas Hardy",
+   "chapters": 59,
+   "words": 826,
+   "coverage": {
+    "A1": 75.5,
+    "A2": 84.7,
+    "B1": 90.2,
+    "B2": 92.8,
+    "C1": 93.4,
+    "C2": 93.7
+   },
+   "refined": 0,
+   "genre": "經典",
+   "country": "英國",
+   "v": 1,
+   "ver": "5bdb109a76",
+   "size": 6258366,
+   "file": "packs/tess-of-the-d-urbervilles.json",
+   "updated": "2026-12-31"
   },
   {
    "id": "thief-in-the-night",
